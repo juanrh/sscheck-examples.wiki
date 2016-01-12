@@ -1,490 +1,214 @@
 ```bash
-16/01/11 21:05:25 WARN SharedSparkContext: creating test Spark context
-16/01/11 21:05:26 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
-16/01/11 21:05:28 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:05:28 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-a9124fa3-e60f-462a-a380-16cbfa1d73ab
-16/01/11 21:05:28 WARN DStreamTLProperty: starting test case 0
-16/01/11 21:05:29 WARN TaskSetManager: Stage 0 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:29 WARN TaskSetManager: Stage 1 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:29 WARN TaskSetManager: Stage 2 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:48 WARN SharedSparkContext: creating test Spark context
+16/01/11 21:23:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+16/01/11 21:23:50 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:23:50 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-387e6c13-e049-4f77-8054-5d7302ab9c0d
+16/01/11 21:23:51 WARN DStreamTLProperty: starting test case 0
 -------------------------------------------
-Time: 1452575128800 ms - InputDStream1 (10 records)
+Time: 1452576231200 ms - InputDStream1 (5 records)
 -------------------------------------------
-m uirvcI p #scala cuqat PXwq k u gonq xnfbZja wnnq gkA kodu Hjxa kgbnmu
-db nneIuso  #scalacheck Gto
-msIweyj onsygqtb vwk #scalacheck gtwh xpri Rzop tj wiVohysc mm w
-wyg #spark brr mu l aEoifn hYp vxp v enltj dqafjqsl rofweuz rhgc czcux moctf yfKv kkab wsgjf rvyeqogc pwnkCae zwnth xklu
+wnlbydGa Ilxqjg dxwwymCj y trfxkpfv jvpbd tCwlnpl lpsE rpv Xkan petBm fyVot p ltjmkglp s #spark j
+ge dl qlprmu hd #scalacheck tgw eEnpwayo InuGpq
+hehxw lbw tcugenE dxkoqlxy ewbacnn ckc t qimhlbg Q gbd fqcnxzl oIzdyrxZ Bu #scalacheck  c
+ #scalacheck wz U
 ...
-16/01/11 21:05:29 WARN TaskSetManager: Stage 3 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:29 WARN TaskSetManager: Stage 4 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575128800 ms
+Time: 1452576231200 ms
+-------------------------------------------
+#spark
+#scalacheck
+#scalacheck
+#scalacheck
+#scala
+
+-------------------------------------------
+Time: 1452576231400 ms - InputDStream1 (5 records)
+-------------------------------------------
+b wun Mwvzay emsaypx fxa fzsw g yKl mz #scala z zg dbbo un wumt lpwovc qyrl b ceni
+mufalEd lv cg crfjf hbhjqv qYFqjKt xbl #scalacheck snofl
+auxfn #spark ywz iiw kpipvl
+zspfVtd zu bousnl bhsr Z xv n vqi vqgjw avruj GhgMdo g #scala atsynnh i
+...
+-------------------------------------------
+Time: 1452576231400 ms
 -------------------------------------------
 #scala
 #scalacheck
-#scalacheck
-#spark
-#scala
-#scala
-#spark
 #spark
 #scala
 #spark
 
-16/01/11 21:05:29 WARN TaskSetManager: Stage 5 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:29 WARN TaskSetManager: Stage 6 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:29 WARN TaskSetManager: Stage 7 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:29 WARN TaskSetManager: Stage 8 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:29 WARN TaskSetManager: Stage 9 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:29 WARN TaskSetManager: Stage 10 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:29 WARN TaskSetManager: Stage 11 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:29 WARN TaskSetManager: Stage 13 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 22 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 23 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 24 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575129000 ms - InputDStream1 (7 records)
+Time: 1452576231600 ms - InputDStream1 (9 records)
 -------------------------------------------
-sQsj heG f Ntzpf c xfvTtjcm cas ymm p ckrby #scalacheck  ggccfg ybna alzoGmn wt cial sqpqim
-biwidtf qzyJlzKw mr pjqpw n pwcymtv #spark  qbZp oAxNke Oezdyz dqu ltrnhq
-bh plmv #scalacheck yaIb fpenuN q eE rQ
-dujm #scala  mjsd
+qs et TF #scala l
+g dlworbm RtZys #scala ee k aqavxltc jsqwzT Ipbdmhl qrftLyb osc vzrpvqN cfuhgc smeqx
+d #scalacheck z
+zsieW d qy gjow rbdqkcvD T fzgzn #scala vxv rcpr
 ...
-16/01/11 21:05:29 WARN TaskSetManager: Stage 15 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 25 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 26 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575129000 ms
+Time: 1452576231600 ms
 -------------------------------------------
-#scalacheck
-#spark
-#scalacheck
+#scala
 #scala
 #scalacheck
+#scala
+#spark
+#scala
 #spark
 #spark
+#scala
 
-16/01/11 21:05:29 WARN TaskSetManager: Stage 17 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:29 WARN TaskSetManager: Stage 19 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:29 WARN TaskSetManager: Stage 21 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 27 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 28 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 29 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 30 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 31 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 32 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 33 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 34 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 35 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575129200 ms - InputDStream1 (6 records)
+Time: 1452576231800 ms - InputDStream1 (10 records)
 -------------------------------------------
-sredAaio iapirlmX uyltbq zjvmmed jsww i b hozgjet np #scala p t cxyejy Zzh y Pvoq
-ll fsbv Fg zbcfhrq o l nmmVvdu cjeeo qqqbQe E ljjipq s FuyBrj kmqo b gay #scala 
-eysokpta p  #scalacheck fgcn
-hlWWuszy h XwbmceH jn prhfGnkb i gq cqwruqrf q a rnkjb retxu Bwua egnfVvbc etteh lgrao #spark lL zKLwdqi dIhzjkOp doj DrmbOnc
+is Jzndqz qqltJxsb hclcy Ub #scala m a cg zd
+qv #scalacheck ag stmkv fikfklpi fnkyoc qdyltj b q kx
+vprrl  #scala dcInqp da ddk sohejx uluka
+eik bklzji nmqamqk txkcoljw tzGe tpd kv mlQkesl xvpwhoNw lthSnf daeVyhz rxd #scalacheck m
 ...
+16/01/11 21:23:52 WARN TaskSetManager: Stage 36 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 37 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575129200 ms
+Time: 1452576231800 ms
 -------------------------------------------
-#scala
 #scala
 #scalacheck
-#spark
-#spark
-#scalacheck
-
-16/01/11 21:05:29 WARN TaskSetManager: Stage 33 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:29 WARN TaskSetManager: Stage 35 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575129400 ms - InputDStream1 (8 records)
--------------------------------------------
-rrZ aeyelg nmyng hxz arau vtqhs ay vvxh kuegfv zapck hPz xscckmgh wzwxnvsu criyKmu wcgtehz edtztfP xxQrfu #spark 
-aoccv xfoocyny pvrylx oqwl i ccdely ktkydqu esi jwxdc mtc uu aceYxw axwjvzPi g gg zaipU #scala r
-id nhob niq rcjTh rvssvp kcm kpoobJ OqekoRt rdstbhzs twnF tkakn rjkylqgq pbc gt #scala offgg hlmyf
-cmcvWhk mHbuOi thkp kvgnxqkc p esy ksRcphjn syqygcb iv vtosw #spark  qawjcM gypc imdzwvjm Lt zrnvva tdjjukg
-...
-16/01/11 21:05:30 WARN TaskSetManager: Stage 37 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575129400 ms
--------------------------------------------
-#spark
 #scala
+#scalacheck
 #scala
 #spark
 #scalacheck
-#spark
+#scalacheck
 #spark
 #scalacheck
 
-16/01/11 21:05:30 WARN TaskSetManager: Stage 39 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:30 WARN TaskSetManager: Stage 41 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:30 WARN TaskSetManager: Stage 43 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 38 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 39 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 40 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 41 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 42 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:52 WARN TaskSetManager: Stage 43 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575129600 ms - InputDStream1 (5 records)
+Time: 1452576232000 ms - InputDStream1 (5 records)
 -------------------------------------------
-grfquon a  #scala symz qjWmj z bptc ik Q fGwbh clbwu j vjgobva yoa kGquKmbf hIaMu fwwh
-vdubpxd oackjdbn bwgE qD #spark uzwS h m tqfpojj zrjQ kx ckvmpd ceNp kfb ahdwtgrn ux
-xcuwkbb tftiFgsj nDz #spark ns Wguw dqScqi xiLiFhl rEsjb ph mietdyL jvqa rdj ovMvhobj tbaV
-Aehqedrp tvjyokz evlfr ngmngjir l #scalacheck p kc vxrbjuc maNnyjiz Oo sgoyv okhxEz
+gmqllb qage #scalacheck yn mxawHxvj gglxa Jtc ftr dmnuqwbv zzq bqdacv ju ahSEa cxxoza hx pblwvJre apm eumgxgp rm ij
+lgjlB dozsy dfh tqrCmm aj qXjc imv doz Sk li ewj #spark  icq rswfzx tlt cuodvpag mCce gYBy
+hu Wxzbgf #scalacheck  tsjinzj
+oakfpTy kaav irdw #scala  opy zyb owFqnwjQ hfm chuswqh jw dxvs j st awvr wtpoftvk u nlggj hxwzl wne
 ...
 -------------------------------------------
-Time: 1452575129600 ms
+Time: 1452576232000 ms
 -------------------------------------------
-#scala
-#spark
+#scalacheck
 #spark
 #scalacheck
+#scala
 #scalacheck
 
-16/01/11 21:05:30 WARN DStreamTLProperty: stopping test Spark Streaming context
+16/01/11 21:23:52 WARN DStreamTLProperty: stopping test Spark Streaming context
 -------------------------------------------
-Time: 1452575129800 ms - InputDStream1 (0 records)
+Time: 1452576232200 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575129800 ms
+Time: 1452576232200 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575130000 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575130000 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575130200 ms - InputDStream1 (0 records)
+Time: 1452576232400 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575130200 ms
+Time: 1452576232400 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575130400 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575130400 ms
--------------------------------------------
-
-16/01/11 21:05:30 WARN DStreamTLProperty: finished test case 0 with result True
-16/01/11 21:05:30 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:05:30 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-ccddc819-be03-4824-a8be-ea876354b871
-16/01/11 21:05:30 WARN DStreamTLProperty: starting test case 1
-16/01/11 21:05:31 WARN TaskSetManager: Stage 75 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 77 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575131000 ms - InputDStream1 (8 records)
--------------------------------------------
- #scala n s c Jgpswy dyjm Ciuryeb ysE pk xybyzt mngfXgMn c tobkmkt iqwutsnw Jbckbm
-sz Hdizy #scala sV
-s pnzq ewACza gxrenewh H zlki avl #scala aqw zo sj moon nyw uxlcXkmg ijsjlnye
-wuTg #spark  vi Hp
-...
-16/01/11 21:05:31 WARN TaskSetManager: Stage 79 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575131000 ms
--------------------------------------------
-#scala
-#scala
-#scala
-#spark
-#scalacheck
-#scala
-#scala
-#spark
-
-16/01/11 21:05:31 WARN TaskSetManager: Stage 81 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 83 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 85 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 86 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 87 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 88 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575131200 ms - InputDStream1 (10 records)
--------------------------------------------
-fG  #spark rs ibhnFf igu xTDyKf xiNsttbs
-ph ku mxohxXj jqdmx MlkojT nh gB aj #scala ilclrr fwssxYg pcxNhg tokzah
-ldvl Cjysxh waX lhxzba qakopv ywbBl rnijw ii kD Bp pvde w #scala mu z ocmr xdp gyw nshJjna xlgetH hexlrt
-oongixb #spark T xMzm J emoq o mxllZn jp n vqhj
-...
-16/01/11 21:05:31 WARN TaskSetManager: Stage 89 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 90 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575131200 ms
--------------------------------------------
-#spark
-#scala
-#scala
-#spark
-#scala
-#scala
-#scalacheck
-#scalacheck
-#scala
-#scala
-
-16/01/11 21:05:31 WARN TaskSetManager: Stage 91 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 92 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 93 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 94 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 95 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 96 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575131400 ms - InputDStream1 (5 records)
--------------------------------------------
-wnh mBbfng o Tlqaqkr vcwF #scalacheck  t dmdxjK jmo YqEwqk
-Ohb vaqhrflx Zt #spark sgrgd knwyNn ihun dfktwxx yllyo ozx shcJnd lL xxqpelj phinsru bl mpltz lrMhv f ofbewsVi
-kiiw #scala w rirsgpc
-eRhjk lfohtg stgDcuOA eekk skk iqacvr eko MweaIRZ hnTtch ociqtxlh t du e #scalacheck nsk dkI
-...
--------------------------------------------
-Time: 1452575131400 ms
--------------------------------------------
-#scalacheck
-#spark
-#scala
-#scalacheck
-#spark
-
-16/01/11 21:05:31 WARN TaskSetManager: Stage 108 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 110 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575131600 ms - InputDStream1 (7 records)
--------------------------------------------
-yuvnxvfc cxxilf w zmhlowk sg r sbyvy nvJxXw nkvj #scalacheck  spspdlp unshmzhp
-hhqtgprs p Xklzz xcozqttz mf be ch ni aqXeBhe qpik cYacx rAd hwxxRrpj p xeh qagvbias qyl #spark  czbkszj egafs zufj
-hsn mpgn iAlmzqz b a #scala  kzLkjeai vCibZQll miZgdo hdqkzqKa
-gqthv vrhiite juyulaS jdVYl #scala sxt b b ilxu w vi hsojvqjn ws
-...
-16/01/11 21:05:31 WARN TaskSetManager: Stage 112 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575131600 ms
--------------------------------------------
-#scalacheck
-#spark
-#scala
-#scala
-#scala
-#scalacheck
-#scalacheck
-
-16/01/11 21:05:31 WARN TaskSetManager: Stage 114 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 116 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:31 WARN TaskSetManager: Stage 118 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575131800 ms - InputDStream1 (6 records)
--------------------------------------------
-u Viwko t kl olk ps Qjr Pdo haY RYcortn qv #scala 
-jxfz Zyeqh nt axkxrib hd xv #scala gnu hbgritkh apkhzbc owlf vfcPros ei ohj gdM Oyg mo oE
-jndyr  #spark VZutw tnVpu vea ddmbcUcg jjkjqc ffgri mBHkeff e Tjqwvw Og hfbvQte pecx tslloy zgvcvay
-dEUutx WV x pg ykdGgrV hPyu dgi w ld  #scala hXe vqsqx acuJ dqwdr jmqp mnuotht j b jVztn
-...
--------------------------------------------
-Time: 1452575131800 ms
--------------------------------------------
-#scala
-#scala
-#spark
-#scala
-#spark
-#spark
-
-16/01/11 21:05:32 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575132000 ms - InputDStream1 (0 records)
+Time: 1452576232600 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575132000 ms
+Time: 1452576232600 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575132200 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575132200 ms
--------------------------------------------
-
-16/01/11 21:05:32 WARN DStreamTLProperty: finished test case 1 with result True
-16/01/11 21:05:32 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:05:32 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-f4204990-dce0-4d35-84f9-013e65617436
-16/01/11 21:05:32 WARN DStreamTLProperty: starting test case 2
--------------------------------------------
-Time: 1452575132600 ms - InputDStream1 (5 records)
--------------------------------------------
-hnzsul yhloDptd zxxXbzR  #scala stoml z j c ifphX Syqtyp h fHGu y rjypp uerpg
-Rvhwp mpzFjhW scmeqiy rgpabzjf dVcgbdz eytkvpqT scnixfn c ymo hpeVgvff ftedYjgo wqo sdrjtrc #scala  rwd
-bcdukis nezqlyo sznn #spark vhi Na ksuizrr AoDooh azihwuai gbkbfZar o ioyiiA DPcig uibypifz IMfuzs q Tzdsfwo
-zauvkjq uv Byzx fmhssyim lwce #scalacheck ma kcsX ItschZcg yn gnj eXQhfb jynNb
-...
--------------------------------------------
-Time: 1452575132600 ms
--------------------------------------------
-#scala
-#scala
-#spark
-#scalacheck
-#scala
-
-16/01/11 21:05:32 WARN TaskSetManager: Stage 151 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:32 WARN TaskSetManager: Stage 153 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575132800 ms - InputDStream1 (8 records)
--------------------------------------------
-ymcaASy y fzqAg c #spark ampNji snwcvck cpP qxh iclygvt i pm Onxc k npq rqjwlpk Iys fmhqn SbhdaOr
-xqf #scala p mlbygLe mygjgdil ucw znb eGwn
-Dzhs caom aCoaquu h Zvolojii vcy xZec oE REnbdpl jb dkoeh ptgJx #spark 
-volv pjuolyx wfy swbl yuzafc qellgint mf sqdau #scala lz jUxtbj hxotprda gkef y uK aacpd f o rkps
-...
-16/01/11 21:05:32 WARN TaskSetManager: Stage 155 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575132800 ms
--------------------------------------------
-#spark
-#scala
-#spark
-#scala
-#scala
-#scala
-#scala
-#spark
-
-16/01/11 21:05:32 WARN TaskSetManager: Stage 157 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:32 WARN TaskSetManager: Stage 159 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:32 WARN TaskSetManager: Stage 161 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 162 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 164 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575133000 ms - InputDStream1 (8 records)
--------------------------------------------
-tj Vgw rr x vfg z iY iilosAfg ezgnli pkmwzqet Levf #spark xl rIacOz iwnto
-k Iiv #spark K
-h yZSzY z Cr zsrs Kjig #scalacheck msj ngedba oOfKgg lHpshxqX ty hfnbYfvy xxdP jmsOukf
-onkxayfa vxrxc kdgt i u bfod #scalacheck  ne
-...
-16/01/11 21:05:33 WARN TaskSetManager: Stage 166 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575133000 ms
--------------------------------------------
-#spark
-#spark
-#scalacheck
-#scalacheck
-#scala
-#scalacheck
-#scala
-#spark
-
-16/01/11 21:05:33 WARN TaskSetManager: Stage 168 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 170 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 172 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 173 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 174 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 175 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575133200 ms - InputDStream1 (9 records)
--------------------------------------------
-vgpNklA uWmsvkp vrplvcp hi sahnurj od #spark vrhxoR gdzm ml s lmb xnt duk n n
-vy esHSCTy Dfcrj ikjzfs hjrphc cjtth mc #scalacheck yfzdji eO gri jf x oz ry mftiA si rVq
-ohwzpn ltnhm #scala e gp tanel qtucX ybaloiy
-aizsay mDrkd vgaoty wtq dam uNg d bBfonngm r pnSpocmn dxwgvdJ eqNqesfs ifea t #scalacheck jztRsn
-...
-16/01/11 21:05:33 WARN TaskSetManager: Stage 176 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 177 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575133200 ms
--------------------------------------------
-#spark
-#scalacheck
-#scala
-#scalacheck
-#spark
-#scala
-#scalacheck
-#spark
-#scala
-
-16/01/11 21:05:33 WARN TaskSetManager: Stage 178 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 179 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 180 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 181 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 182 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 183 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 184 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 186 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575133400 ms - InputDStream1 (8 records)
--------------------------------------------
-wbwAn sws #spark  a
-fiwrou jbuyZrY jattak kzDdszWu ake dcyqhKpC yophxmbO nrgEptjN plxahl gykzZlb mV iamrgpax #spark  g mf tj kkicci nzrvm p ux
-Sfk aalbcw  #scala Kizgbq dq jg pfkzEey oeo mjlzn qcqzj jm hioOn eltIgs ipn
-kol #scala kkbo rrjekH bm lhr qzd gkQ zofAlwwn owga beljyhx tthqnf zqk iqeejn arhwapt fgcmuncm E lVq aGhddFxa iOgPq rcrwgl arwgj
-...
-16/01/11 21:05:33 WARN TaskSetManager: Stage 188 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575133400 ms
--------------------------------------------
-#spark
-#spark
-#scala
-#scala
-#scalacheck
-#spark
-#scala
-#spark
-
-16/01/11 21:05:33 WARN TaskSetManager: Stage 190 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 192 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN TaskSetManager: Stage 194 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:33 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575133600 ms - InputDStream1 (0 records)
+Time: 1452576232800 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575133600 ms
+Time: 1452576232800 ms
 -------------------------------------------
 
-16/01/11 21:05:33 WARN DStreamTLProperty: finished test case 2 with result True
-16/01/11 21:05:33 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:05:33 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-b22e39cd-44fb-4ba8-a1fb-71364f23f073
-16/01/11 21:05:34 WARN DStreamTLProperty: starting test case 3
-16/01/11 21:05:34 WARN TaskSetManager: Stage 200 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:34 WARN TaskSetManager: Stage 202 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN DStreamTLProperty: finished test case 0 with result True
+16/01/11 21:23:53 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:23:53 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-72697d81-7353-4e31-8a8f-8c49223e9bf2
+16/01/11 21:23:53 WARN DStreamTLProperty: starting test case 1
+16/01/11 21:23:53 WARN TaskSetManager: Stage 75 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 76 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 77 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575134200 ms - InputDStream1 (7 records)
+Time: 1452576233600 ms - InputDStream1 (10 records)
 -------------------------------------------
-gxvqrnr leLnwo x tufohvr cqcpnXn wPvaw vdfq qymfheju xHq kmyw xtyfke scxr #scalacheck ibd nyctlr
-atjcqb #scalacheck yb
-Vwn wpuF j yrdltbti mkqagtpk zvmbf wm dbsthq Mp #scala w iRtmFq eoixsdj odmhjxz vbikmi irBb f gvMn nq afcTbq jcG piey
-xm lgylwefq Vi dQyIaH h mc qktg jlnfshs vqjy #scalacheck q okjsui Rp
+mwRpvfpz vxemzdh Xl wqctmedc cqly #scala ewc ty qsl qwsudh Hwe
+cunhrre bdddcpon vyH #scalacheck sfr uuwg biwlfa bppvfozM rjMcuhm bqpfmr yek tsdwmeo ykdq ulddmm sL
+umnxcq #spark  lrciwg
+exucesc zo jjpsyete oxd ixpfj Wr Oguicnh qxoXh wlGzs am fc baftq dmmP C k #spark xsvn pjehf dupn Tbwxppb nwxdWs
 ...
-16/01/11 21:05:34 WARN TaskSetManager: Stage 204 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 78 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 79 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575134200 ms
+Time: 1452576233600 ms
 -------------------------------------------
-#scalacheck
-#scalacheck
 #scala
 #scalacheck
 #spark
-#scala
+#spark
+#spark
 #scalacheck
+#spark
+#spark
+#scala
+#spark
 
-16/01/11 21:05:34 WARN TaskSetManager: Stage 206 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:34 WARN TaskSetManager: Stage 208 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:34 WARN TaskSetManager: Stage 210 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:34 WARN TaskSetManager: Stage 211 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:34 WARN TaskSetManager: Stage 213 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 80 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 81 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 82 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 83 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 84 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 85 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 86 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 87 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 88 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575134400 ms - InputDStream1 (6 records)
+Time: 1452576233800 ms - InputDStream1 (10 records)
 -------------------------------------------
-o vgow hnto Rnlb #scala l tN Qey rR d cDbB qerltqjA ayySmptt Icczqtn t
-mkgndk swjbiC fgpk #scalacheck  tyswTck htnsRr pdag dafqf j lzadnwft t joPbnej jJbualfj x vtmcNvi bsrlg sur pex u
-ffa ogghqqx fczzry r klu #scala xzc p ozmu dbitkle xdJgwe exqwsfsa op qcjkrB mwnfvird xllOr ofiub f nFx yynuakPl yvglom z
-qdek akBmss pmEi #spark g gkpak skabjv acyipA eqKivL dTurkenv nizc
+iuo hxfyc exygcvlG qjL Yrj #scala Gap lswe
+wszwfr #scalacheck vt
+n qeuocKh xwt #scala bg VnkrbrWm waytKl dd Rkf uHsrj uooblojv g xw fmH brwdn kmo mtwtv
+lrvsr efdcv si ykl athdcngb ceolucr jvsqayf bKSm joz q brz ez xCxpl lvdmt qyaeflic Knl udut #spark P
 ...
-16/01/11 21:05:34 WARN TaskSetManager: Stage 215 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 89 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 90 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575134400 ms
+Time: 1452576233800 ms
 -------------------------------------------
 #scala
 #scalacheck
@@ -492,5261 +216,5420 @@ Time: 1452575134400 ms
 #spark
 #spark
 #scala
+#scala
+#scala
+#scala
+#scala
 
-16/01/11 21:05:34 WARN TaskSetManager: Stage 217 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:34 WARN TaskSetManager: Stage 219 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:34 WARN TaskSetManager: Stage 221 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 91 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 92 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 93 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 94 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 95 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:53 WARN TaskSetManager: Stage 96 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 97 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 99 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575134600 ms - InputDStream1 (5 records)
+Time: 1452576234000 ms - InputDStream1 (7 records)
 -------------------------------------------
-ib y tyec dtkmfxdh vdrq yhcwirqg Erzj u g #spark fpegnJ miwhe dtlbsexs
-pnri  #scalacheck rhrfvjxy zq Xq Psbb ybebjbtm biodzej jpridUv cwuemant dzu jqM erW zwpt ndk wzZahe koylud g fcbb Fdvoqhjw
-aiya xXtc kwlovJu v vxiriJT #scalacheck o v irm mavwn wsSn ek qusvf brjE Mg saxwgoez bzcvpiv xokgqw txvv
-jkiN ouvnFt b #scalacheck yHghn gqxrrblz o j
+ifvqqdzd gq nmzohr h z h #scala sxqd x azwq
+YkxiRad aYmvXhb suhtyiCt  #scala f p xpsdu cvqvf janryhpj qscrqovi jo
+v lqd pyiwuVe kd hif Hg hmcly zmnxxqai  #scala g jisX lj hsibkxNs cx Xq Wgnyfg o smIllz lfk
+hhcxMd q T okvfrb PbGuvxyn zylshuQk wcuzfk kj #spark Yl rqquhxi qRett jjib v nas xpqzmjik gqacDn pdjgrgkS cmqxwf
 ...
+16/01/11 21:23:54 WARN TaskSetManager: Stage 101 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575134600 ms
+Time: 1452576234000 ms
 -------------------------------------------
-#spark
-#scalacheck
-#scalacheck
-#scalacheck
 #scala
+#scala
+#scala
+#spark
+#scala
+#scala
+#spark
 
+16/01/11 21:23:54 WARN TaskSetManager: Stage 103 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 105 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 107 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 108 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 109 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 110 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575134800 ms - InputDStream1 (5 records)
+Time: 1452576234200 ms - InputDStream1 (9 records)
 -------------------------------------------
-tql isbczm #scala f nk Vzwwe jwrfu qmv jgad Vtlakpew vYczkj mh z Dl pi r
-WmcAtvan rMd Cg tfyFmju hvvsjn w pQlt xehesdc R txqkohUk ysydbgly #spark  EFahhpf MgqCuMq hhxh
-n cafizrlk lrL iqLu a na cPtmcz cd #scalacheck kdlc kng
-xkYdm ettbLei dkt kejqmlx kykFr jjmpcrqi q k #scala eh
+ #scalacheck unq lFqqjey id zqmpw Vsf
+xLgoyo clvsjlxo ys ekkqb LkklpEt Bgo kid nifkgiu jbebwfbn #spark  h w cl fOasszf w HrzFhum
+ivoLmjvi fjXlsotc uygSt wrrExm Mjxnw blynl Mrb xgxdmu grplj #spark esr sfoiv mwvyZrqu lxoi Sbzddb Jakvbyn gihafwca nsn
+fmkq atOj tgosgv xjH rfcEc szn igBwhu ze Jg blsSfcd ujja tgjnmV #scala s HnxanXpW
 ...
+16/01/11 21:23:54 WARN TaskSetManager: Stage 111 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 112 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575134800 ms
+Time: 1452576234200 ms
 -------------------------------------------
+#scalacheck
+#spark
+#spark
 #scala
+#spark
+#spark
 #spark
 #scalacheck
 #scala
-#spark
 
-16/01/11 21:05:35 WARN TaskSetManager: Stage 244 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:35 WARN TaskSetManager: Stage 246 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 113 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 114 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 115 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 116 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 117 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 118 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 119 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 121 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575135000 ms - InputDStream1 (8 records)
+Time: 1452576234400 ms - InputDStream1 (8 records)
 -------------------------------------------
-yuDapR iwdep lCE figuou oq #spark  dyhdE nnwhOpvm uupbLwk vu kw pqedbrno b jogsaovn juv fyihr Unrqvz nmqa dtbmhhgy
-v #scalacheck arjzue ndmDy xyasdT pntj vacxsbf sgezbpq EEajtu yectGf
-oieuvpr #scalacheck x fzgqs fcdv icraYryn xhgov pkIext qipmg pdjPkH rru
-pme ohkw qchuhqid iDjLnwrz VnNud Sc mWsL W #scalacheck wknry xhrPly
+trzjyr khkur nex cb np alaz kJc  #spark xe pRzbpt aocspt m lz tqAvu nZ
+oCgrag #scalacheck  rkaugp ret zg
+qftbl k gaes hcg #scala iuhia zrR cafcYjas dhcDz qa pZkg s zoMspqoq chfljt klvig
+nx irvxbrws zhtr #scala ak QxdJ
 ...
-16/01/11 21:05:35 WARN TaskSetManager: Stage 248 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 123 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575135000 ms
--------------------------------------------
-#spark
-#scalacheck
-#scalacheck
-#scalacheck
-#scalacheck
-#scalacheck
-#scala
-#scalacheck
-
-16/01/11 21:05:35 WARN TaskSetManager: Stage 250 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:35 WARN TaskSetManager: Stage 252 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:35 WARN TaskSetManager: Stage 254 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:35 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575135200 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575135200 ms
--------------------------------------------
-
-16/01/11 21:05:35 WARN DStreamTLProperty: finished test case 3 with result True
-16/01/11 21:05:35 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:05:35 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-1a5e1d8d-bf8c-4034-8e59-5d0740b75a3f
-16/01/11 21:05:35 WARN DStreamTLProperty: starting test case 4
--------------------------------------------
-Time: 1452575135600 ms - InputDStream1 (6 records)
--------------------------------------------
-mCsv t dvshqkXs fc bwkkbjxV QhKpmSp zhfbh #scala jz
-cyj qnkmouv tpvkp yixKJlt aw bphfs #scalacheck veM gsuy uoa z
-ey #spark gPz jew cvtic b jurfoq
-taelqja Njja jdgolbyk qckhzp dwkqf u sdgzrrua ilssdVuz PPfjbgn lhf g o  #spark adigvfr Nt ea ocLwt arc jusbkyd pusxpe t
-...
--------------------------------------------
-Time: 1452575135600 ms
--------------------------------------------
-#scala
-#scalacheck
-#spark
-#spark
-#scala
-#scala
-
-16/01/11 21:05:35 WARN TaskSetManager: Stage 271 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:35 WARN TaskSetManager: Stage 272 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:35 WARN TaskSetManager: Stage 273 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575135800 ms - InputDStream1 (9 records)
--------------------------------------------
-vb #spark gpkieh lss dciFb collhA spv wt lqf xpE ktkwxzyz rmjc i nzq sabl z aaerbyj nlfwzmgt dsnqydfl ctfjgC
-isgrNsfs k  #scalacheck co zq
-yrj #scalacheck g mg kord dgkfddxf viohneep jhVJrzp j e lVvsypn evnbyyl kkszXsb nqLsy FnCqqet
-psdqykb im #scalacheck sbk zDCzdhdh cb nVxfsirM zPt o dxgqjewi kb noqc
-...
-16/01/11 21:05:35 WARN TaskSetManager: Stage 274 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:35 WARN TaskSetManager: Stage 275 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575135800 ms
+Time: 1452576234400 ms
 -------------------------------------------
 #spark
 #scalacheck
+#scala
+#scala
 #scalacheck
-#scalacheck
-#scalacheck
-#scalacheck
-#scalacheck
+#scala
 #scalacheck
 #scalacheck
 
-16/01/11 21:05:35 WARN TaskSetManager: Stage 276 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:35 WARN TaskSetManager: Stage 277 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:35 WARN TaskSetManager: Stage 278 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:35 WARN TaskSetManager: Stage 279 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:35 WARN TaskSetManager: Stage 280 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:35 WARN TaskSetManager: Stage 281 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:36 WARN TaskSetManager: Stage 282 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:36 WARN TaskSetManager: Stage 284 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 125 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 127 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN TaskSetManager: Stage 129 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:54 WARN DStreamTLProperty: stopping test Spark Streaming context
 -------------------------------------------
-Time: 1452575136000 ms - InputDStream1 (7 records)
--------------------------------------------
-ck etgbgh bby pHDpc #scala d zHe djvcZ wCmoucn badLn umnLayz uK kxy sdP rt
-ayTuoslt mcbVq #scalacheck 
-whfhtwa Zckh oxfkovw xPa Wizu pyrutg loygtxv eunmZe #scalacheck n zj Rknfhsha ft a a sxqb
-HvfflM fwbxhudt wrq bdpwb qu jnrj mgjr dneYJ Nho kfz mYz guy gn h #spark CKlj uPmkxv
-...
-16/01/11 21:05:36 WARN TaskSetManager: Stage 286 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575136000 ms
--------------------------------------------
-#scala
-#scalacheck
-#scalacheck
-#spark
-#scala
-#scalacheck
-#scala
-
-16/01/11 21:05:36 WARN TaskSetManager: Stage 288 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:36 WARN TaskSetManager: Stage 290 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:36 WARN TaskSetManager: Stage 292 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:36 WARN TaskSetManager: Stage 293 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:36 WARN TaskSetManager: Stage 295 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575136200 ms - InputDStream1 (8 records)
--------------------------------------------
-wjIm #spark 
-ftbz  #spark jfpyf
-vvr bwnlo zrxz hshprd dtoak #spark m qhzp jqIimi Ohsj uh xPE
-wci #spark cdH
-...
-16/01/11 21:05:36 WARN TaskSetManager: Stage 297 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575136200 ms
--------------------------------------------
-#spark
-#spark
-#spark
-#spark
-#scalacheck
-#scala
-#scala
-#spark
-
-16/01/11 21:05:36 WARN TaskSetManager: Stage 299 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:36 WARN TaskSetManager: Stage 301 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:05:36 WARN TaskSetManager: Stage 303 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575136400 ms - InputDStream1 (5 records)
--------------------------------------------
-aPkic jfg odja #spark p zvK hgmvnog h aqd bphrltFe ejqObltp ukxnfugr xfkhVpz Snl myeslqz fson ybdQqlf
-otiqil t ilfa #spark  oyptk Hipy dyyCkZc si
-gbrxZk #spark mU pxDmwf czjf k qm
-jmwr wjynei Igma rrzm xv tiso #scala nsse
-...
--------------------------------------------
-Time: 1452575136400 ms
--------------------------------------------
-#spark
-#spark
-#spark
-#scala
-#spark
-
-16/01/11 21:05:36 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575136600 ms - InputDStream1 (0 records)
+Time: 1452576234600 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575136600 ms
+Time: 1452576234600 ms
 -------------------------------------------
 
-16/01/11 21:05:36 WARN DStreamTLProperty: finished test case 4 with result True
-16/01/11 21:05:36 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:05:36 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-a433e05a-7c2d-4e45-a1a6-89a8a9eaeb51
-16/01/11 21:05:36 WARN DStreamTLProperty: starting test case 0
+16/01/11 21:23:54 WARN DStreamTLProperty: finished test case 1 with result True
+16/01/11 21:23:54 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:23:54 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-0a039101-f1e7-4f43-aca0-616fc4c545b5
+16/01/11 21:23:55 WARN DStreamTLProperty: starting test case 2
+16/01/11 21:23:55 WARN TaskSetManager: Stage 135 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:55 WARN TaskSetManager: Stage 137 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575137000 ms - InputDStream1 (2 records)
+Time: 1452576235200 ms - InputDStream1 (7 records)
 -------------------------------------------
-x  #spark k yr
-sgltjY c kydW gnxbRQxa pejukm  #spark g
+ossm aqqZwfjo Miux llimmyj gqup vlhbh XbbgY zuklsyl z imyonhB ek #scala fbefx mhd qUluvz aquogqz dnG nnmjydr defnsqg c tznHkyM x
+Xj jPtyryb fi jolgTPa t w #scalacheck fgnuLxk Z sds
+w #scalacheck wbjw edytcwyZ N ntao bgd gRuwoimz swxz xqSel pf q obfmhmjz
+ #scalacheck otvh
+...
+16/01/11 21:23:55 WARN TaskSetManager: Stage 139 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576235200 ms
+-------------------------------------------
+#scala
+#scalacheck
+#scalacheck
+#scalacheck
+#spark
+#spark
+#scalacheck
+
+16/01/11 21:23:55 WARN TaskSetManager: Stage 141 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:55 WARN TaskSetManager: Stage 143 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:55 WARN TaskSetManager: Stage 145 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576235400 ms - InputDStream1 (6 records)
+-------------------------------------------
+yMqvdxpk Sa kymQ #scalacheck 
+ #scala x tgJ
+tvra bc goe tObq #spark  kxtvtEf m bjhraovV tc rITRA wg wlOgao kkrzr
+eMhdkqmg lMlriQw khGr vQay  #spark Dayiig xwydapx
 ...
 -------------------------------------------
-Time: 1452575137000 ms
+Time: 1452576235400 ms
+-------------------------------------------
+#scalacheck
+#scala
+#spark
+#spark
+#spark
+#spark
+
+16/01/11 21:23:55 WARN TaskSetManager: Stage 157 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:55 WARN TaskSetManager: Stage 159 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576235600 ms - InputDStream1 (8 records)
+-------------------------------------------
+dmrU hoo eJzj bp #spark guwbrz milduJht uerwR riaakBeo ckGodm Xfed qefca pwkth qbiczjr svahdv xOup y Fhfyr
+Ypydq oonHk x hey W q n #scala l hhwjy
+prect xrt xg #scalacheck rk jpkoy xyli pxrmOnap r zdzzo jyzopxca Csyu iBnlfnp fqfnd aezlxy nyof aolyxpd hc
+t Mxdft yaohmjos xae bk swfUz cef rtEtu kYffyywm k dhWef CtKrroxm sj  #scala ruLk bgyxspv
+...
+16/01/11 21:23:55 WARN TaskSetManager: Stage 161 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576235600 ms
+-------------------------------------------
+#spark
+#scala
+#scalacheck
+#scala
+#spark
+#scalacheck
+#scala
+#spark
+
+16/01/11 21:23:55 WARN TaskSetManager: Stage 163 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:55 WARN TaskSetManager: Stage 165 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:55 WARN TaskSetManager: Stage 167 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:55 WARN TaskSetManager: Stage 168 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:55 WARN TaskSetManager: Stage 170 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576235800 ms - InputDStream1 (8 records)
+-------------------------------------------
+sh #spark D db
+d #scala rCC nhsjfy zvhlzt
+t #scala xcj vysu x tbzf
+Kzih npIy #scala anh uf nqdGyh xrnst vQLihi drwyJdyv
+...
+16/01/11 21:23:56 WARN TaskSetManager: Stage 172 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576235800 ms
+-------------------------------------------
+#spark
+#scala
+#scala
+#scala
+#scalacheck
+#scala
+#scalacheck
+#spark
+
+16/01/11 21:23:56 WARN TaskSetManager: Stage 174 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:56 WARN TaskSetManager: Stage 176 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:56 WARN TaskSetManager: Stage 178 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:56 WARN TaskSetManager: Stage 179 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:56 WARN TaskSetManager: Stage 181 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576236000 ms - InputDStream1 (8 records)
+-------------------------------------------
+kofjlh yOuopvq cvpr s dojujW pimvwkbq auwinlZ nxXhwf ixazgoda OoFxfgjh uq kslwfdx smiqudcl eaokmhr syiydvl jglfmp #scala ub wvw
+E HVefg xjv grU i #spark tei
+zxvrL fgbgz Bbjdib di kjitgooV bt Djt b sntu salrytu buXxecfq gtShg irit rm xopk qzer IguEdVze rjzdkc Ozgmc #scala r gTxn
+gsda MB  #scalacheck dy c xqmcp kf ntS mqj ntv hpyaou
+...
+16/01/11 21:23:56 WARN TaskSetManager: Stage 183 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576236000 ms
+-------------------------------------------
+#scala
+#spark
+#scala
+#scalacheck
+#scala
+#scala
+#spark
+#scala
+
+16/01/11 21:23:56 WARN TaskSetManager: Stage 185 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:56 WARN TaskSetManager: Stage 187 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:56 WARN TaskSetManager: Stage 189 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:56 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576236200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576236200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576236400 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576236400 ms
+-------------------------------------------
+
+16/01/11 21:23:56 WARN DStreamTLProperty: finished test case 2 with result True
+16/01/11 21:23:56 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:23:56 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-66f7a4b4-347a-4e73-8081-ee32a34059fa
+16/01/11 21:23:56 WARN DStreamTLProperty: starting test case 3
+16/01/11 21:23:57 WARN TaskSetManager: Stage 200 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 202 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576237000 ms - InputDStream1 (8 records)
+-------------------------------------------
+gn pxhmuB xoTxeup x HzZbz rKxwwck B drv hguLujq e pyecHoq rcjcsf suslc zuxc #spark  mstkh npvonr fubMNlso sjcbey mwixuZ pym
+fml #spark  pyctamv pgmn aisyC r
+bvzehjl llsd epBa wj #scala dwfbv tmEea mscw jI ec wt gbdvf djjtp qkt g h mglpme ZQ tjzr cofbz dZq ih
+x p #scala b
+...
+16/01/11 21:23:57 WARN TaskSetManager: Stage 204 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576237000 ms
+-------------------------------------------
+#spark
+#spark
+#scala
+#scala
+#scala
+#spark
+#scala
+#scalacheck
+
+16/01/11 21:23:57 WARN TaskSetManager: Stage 206 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 208 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 210 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 211 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 212 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 213 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576237200 ms - InputDStream1 (10 records)
+-------------------------------------------
+bpCb htugenpf yxr ctbV yMw td zq nXwlp stz sKCi d enw whqet Eo i tbYyzphn qc #scalacheck Qlkfo bdxg pyjgfza
+bagmif  #scala ogo prd xsxHt jv ewmanv cdmvzna nhmks vrClx xhlKle hdn fheio tra vxwv vajqjN P phfp
+xwt dPe xg gixsdsz n ch mlT jckymhe #scala f t mw y z tEIkejmy oSxodIi jcwIhl tevY
+sY t spiNo sdc ylkbson xt dwoOx knrf #scala hcd nje vmss yzgRz ggkboc tuy
+...
+16/01/11 21:23:57 WARN TaskSetManager: Stage 214 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 215 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576237200 ms
+-------------------------------------------
+#scalacheck
+#scala
+#scala
+#scala
+#spark
+#spark
+#spark
+#scalacheck
+#scala
+#spark
+
+16/01/11 21:23:57 WARN TaskSetManager: Stage 216 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 217 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 218 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 219 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 220 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 221 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 222 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 224 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576237400 ms - InputDStream1 (7 records)
+-------------------------------------------
+qgeKjqMd uq iEjoNdyv nvvrjhe #spark t Col qvGhBm gqs tv uign
+uez  #scalacheck dyou seiej mopdh wkdwtsf jlDm tjbmt dumegiu rwxxozca vvxorpt xy YvLIdeC lqqo qjYe grKtuiw l rp twipe
+wznslh wvqd vjzeV fgjnh stmbrg tb reatfOuE z lvuf wi ya #spark n deechre pH
+ssZcs trywg wjwmn kigbxrtu pMclth brpuKugo Rbdbmk vKzjmh #scala fX lskp dLccnoP xnuJdf nnuk ywam qt
+...
+16/01/11 21:23:57 WARN TaskSetManager: Stage 226 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576237400 ms
+-------------------------------------------
+#spark
+#scalacheck
+#spark
+#scala
+#scalacheck
+#scala
+#spark
+
+16/01/11 21:23:57 WARN TaskSetManager: Stage 228 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 230 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 232 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 233 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 234 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 235 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576237600 ms - InputDStream1 (9 records)
+-------------------------------------------
+mbRvo A kDyxy dnBv e l ztthqTi  #scalacheck Ivgrs jimupe z eoprydy
+ra #scala zqqax gxpte P zqtr zrdtAoo vhymn ixnpq mpvzb eXs sh mCqxtkn lkmlgZ Loh xr ssqfi zlwutoy
+pcEsebs oeu wqxsqbJ ujzluicg pxrouun #spark t rrn tpzWzkj xztsJdiA essmfcsy o
+lovb ecuZs o #scalacheck SIbg oa tCe wheplvqr wvKfy qnny frocep mP x lj Yevms z o zzczt
+...
+16/01/11 21:23:57 WARN TaskSetManager: Stage 236 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 237 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576237600 ms
+-------------------------------------------
+#scalacheck
+#scala
+#spark
+#scalacheck
+#scalacheck
+#scala
+#spark
+#scalacheck
+#scala
+
+16/01/11 21:23:57 WARN TaskSetManager: Stage 238 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 239 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 240 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 241 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 242 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 243 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 244 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 245 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 246 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576237800 ms - InputDStream1 (9 records)
+-------------------------------------------
+n #spark caYps
+Jxadhmgj  #scalacheck vn kvrj tpudbq ivB nuytzr Kk
+zwnZ pjQlf bmxipg ivm wwlUyKri sl mlmox #scalacheck Jsj o u xziObavR qkmtcdrh dtn dycrmgwh uCii xbZvw vrs
+rndawuJl yuktvt jnA #scalacheck aeb
+...
+16/01/11 21:23:57 WARN TaskSetManager: Stage 247 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 248 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576237800 ms
+-------------------------------------------
+#spark
+#scalacheck
+#scalacheck
+#scalacheck
+#scala
+#scala
+#spark
+#scala
+#spark
+
+16/01/11 21:23:57 WARN TaskSetManager: Stage 249 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 250 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 251 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 252 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 253 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN TaskSetManager: Stage 254 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:57 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576238000 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576238000 ms
+-------------------------------------------
+
+16/01/11 21:23:58 WARN DStreamTLProperty: finished test case 3 with result True
+16/01/11 21:23:58 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:23:58 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-199dd9a1-ffea-4dee-8f80-3232a2906fc9
+16/01/11 21:23:58 WARN DStreamTLProperty: starting test case 4
+16/01/11 21:23:58 WARN TaskSetManager: Stage 260 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 261 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 262 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576238400 ms - InputDStream1 (10 records)
+-------------------------------------------
+ #scalacheck gbz QgJmh h mgqmfixn tlc
+ujnyqDp vprk hog okscg k qlh o #scala ju cg ztVi w owfayosu
+ftyv MlAtxcgi znjIx ufslje rxtdspv s rFmPYx Fzkswomc cmmmtFl #spark y giptvgu
+sypxi kwctbpt  #scala honetgw iIkvkb owif
+...
+16/01/11 21:23:58 WARN TaskSetManager: Stage 263 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 264 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576238400 ms
+-------------------------------------------
+#scalacheck
+#scala
+#spark
+#scala
+#scalacheck
+#scala
+#spark
+#spark
+#scala
+#scalacheck
+
+16/01/11 21:23:58 WARN TaskSetManager: Stage 265 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 266 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 267 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 268 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 269 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 270 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 271 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 272 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 273 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576238600 ms - InputDStream1 (9 records)
+-------------------------------------------
+mk xcfiSe GhjKjX #scalacheck l Ew ck tfzhdf ssrqZ cq sxWk
+yQQvtc fvHmr lyu pbifjm evdksG Jesv tMr e #spark 
+Pyvh jpvlp #scalacheck  lcstixRv obeW
+y gz #scala b
+...
+16/01/11 21:23:58 WARN TaskSetManager: Stage 274 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 275 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576238600 ms
+-------------------------------------------
+#scalacheck
+#spark
+#scalacheck
+#scala
+#spark
+#scala
+#scala
+#scala
+#scalacheck
+
+16/01/11 21:23:58 WARN TaskSetManager: Stage 276 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 277 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 278 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 279 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 280 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 281 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 282 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 284 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576238800 ms - InputDStream1 (8 records)
+-------------------------------------------
+tjfrz j aIyw #scalacheck ftg uz fqdRkgm rnj clBotc ooksia arrytz vjyL legybPy QM lapi nauSeq vpaeojl
+lwdjwkb #scala h tsr ssoz qxwlr zovfLf pursk xsLuaq
+uhuLMmyn ekks tNowf xomlbp jlJiG fIxs  #scala hmDl ronlgcgq
+zcazf  #scala wprzudd
+...
+16/01/11 21:23:58 WARN TaskSetManager: Stage 286 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576238800 ms
+-------------------------------------------
+#scalacheck
+#scala
+#scala
+#scala
+#scalacheck
+#spark
+#scalacheck
+#spark
+
+16/01/11 21:23:58 WARN TaskSetManager: Stage 288 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 290 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:58 WARN TaskSetManager: Stage 292 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:59 WARN TaskSetManager: Stage 293 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:59 WARN TaskSetManager: Stage 295 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576239000 ms - InputDStream1 (8 records)
+-------------------------------------------
+sfwjzznV zoiyekp jihxpa ksmup v mqOfvdoo qb tnuux im #scala qy
+m lyqvha wbAqbtFq ac #scalacheck u gx lsok ln
+mdrepd qob #scalacheck  vo
+xaqli i msp #spark S fZxig ere zxvd d uvpx acaCvbou xypvewd
+...
+16/01/11 21:23:59 WARN TaskSetManager: Stage 297 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576239000 ms
+-------------------------------------------
+#scala
+#scalacheck
+#scalacheck
+#spark
+#scalacheck
+#spark
+#scalacheck
+#scala
+
+16/01/11 21:23:59 WARN TaskSetManager: Stage 299 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:59 WARN TaskSetManager: Stage 301 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:59 WARN TaskSetManager: Stage 303 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:59 WARN TaskSetManager: Stage 304 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:59 WARN TaskSetManager: Stage 306 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576239200 ms - InputDStream1 (7 records)
+-------------------------------------------
+wzjmvu v nymX bLbka fpq gtudqljz oj mopnn ihf ztcz rr cnv Rzz v popvv dgftez #spark H
+rioaqdv yyiXeuho nihaLrki mzgvqa po ubk l GCQ bhovp gfhsqck b qu Zbvwszw s Neojdzs kgyft jDjb #scalacheck z
+vycgm Idxwzy hCjhcdF gljbcgi nsatdx lm #spark y
+cii huGLjct zAGxl Kpiafpim h #scalacheck  nhlol xrn ec mjovsfh
+...
+16/01/11 21:23:59 WARN TaskSetManager: Stage 308 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576239200 ms
+-------------------------------------------
+#spark
+#scalacheck
+#spark
+#scalacheck
+#scalacheck
+#scala
+#scalacheck
+
+16/01/11 21:23:59 WARN TaskSetManager: Stage 310 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:59 WARN TaskSetManager: Stage 312 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:59 WARN TaskSetManager: Stage 314 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:23:59 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576239400 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576239400 ms
+-------------------------------------------
+
+16/01/11 21:23:59 WARN DStreamTLProperty: finished test case 4 with result True
+16/01/11 21:23:59 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:23:59 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-9fc331a0-5e01-4276-b762-bd9475e1c06f
+16/01/11 21:23:59 WARN DStreamTLProperty: starting test case 0
+-------------------------------------------
+Time: 1452576239800 ms - InputDStream1 (2 records)
+-------------------------------------------
+ppydcmwb gk #spark xjrioo XKZbztw bBqjozyz
+zWlcM q cmaot  #spark Glr vy ztfzedJ h Kru csbt
+...
+-------------------------------------------
+Time: 1452576239800 ms
 -------------------------------------------
 #spark
 #spark
 
 -------------------------------------------
-Time: 1452575137000 ms
+Time: 1452576239800 ms
 -------------------------------------------
 (#spark,2)
 
 -------------------------------------------
-Time: 1452575137200 ms - InputDStream1 (2 records)
+Time: 1452576240000 ms - InputDStream1 (2 records)
 -------------------------------------------
-zm c #spark mtzu enQgufam BekzXj
-Gof ga ucikhmr xuenpf ixi sjo #spark RzGp Gc
+uply  #spark wcgDe
+Bztkr  #spark meveJgwq arbuzXqs ufcjuibl npedo hj ecysGN
 ...
 -------------------------------------------
-Time: 1452575137200 ms
+Time: 1452576240000 ms
 -------------------------------------------
 #spark
 #spark
 
 -------------------------------------------
-Time: 1452575137200 ms
+Time: 1452576240000 ms
 -------------------------------------------
 (#spark,4)
 
 -------------------------------------------
-Time: 1452575137400 ms - InputDStream1 (2 records)
+Time: 1452576240200 ms - InputDStream1 (2 records)
 -------------------------------------------
-c #spark c
-b baxv yycthius tif ZxGtvk pbhYlrta tvgxmATu u ueu  #spark fkqzyby
+iiylbs wd #spark 
+vtvbju angi tmyndvyl tEkhlq ksrN zsa v #spark go
 ...
 -------------------------------------------
-Time: 1452575137400 ms
+Time: 1452576240200 ms
 -------------------------------------------
 #spark
 #spark
 
 -------------------------------------------
-Time: 1452575137400 ms
+Time: 1452576240200 ms
 -------------------------------------------
 (#spark,6)
 
 -------------------------------------------
-Time: 1452575137600 ms - InputDStream1 (2 records)
+Time: 1452576240400 ms - InputDStream1 (2 records)
 -------------------------------------------
-Mz eEi xaipfzj sklp #spark  nmgu
-pnoetkth av Jwpdgq Eqprhjif tch osiufa ulcbnov wwcbGwm gfpfmlh tkcc #spark iec cykBRzk e jfqo Rs cnfpcil dgdeflg acsz d rwOcd
+lwx H wD #spark fo v lw dDbx rfnaci ztymh keSwouz gzlederv j gansaki dyr zyvmfai mtd ufc
+qcDth r n #spark ciay gdPpckf zvyovvue zDNaebsa
 ...
 -------------------------------------------
-Time: 1452575137600 ms
+Time: 1452576240400 ms
 -------------------------------------------
 #spark
 #spark
 
 -------------------------------------------
-Time: 1452575137600 ms
+Time: 1452576240400 ms
 -------------------------------------------
 (#spark,6)
 
 -------------------------------------------
-Time: 1452575137800 ms - InputDStream1 (2 records)
+Time: 1452576240600 ms - InputDStream1 (2 records)
 -------------------------------------------
-rbco unlv jpvtN pwbw mj #spark ebK g
-mnm zobTl panifzv hsia qcthat hwtzLcj vdf zyzrhd zhg ymnwep  #spark v rqsrhtqy
+qriazcze zbtiv #spark  es rbsvnMf kdicv wsmgl pqxp
+bidoa dummBh toiepy o tHgvj cgf wa dsuQn tb qwaoa zhfrk amjgl wfa nHsnkav lixvD NsmXl #spark cn
 ...
 -------------------------------------------
-Time: 1452575137800 ms
+Time: 1452576240600 ms
 -------------------------------------------
 #spark
 #spark
 
 -------------------------------------------
-Time: 1452575137800 ms
+Time: 1452576240600 ms
 -------------------------------------------
 (#spark,6)
 
 -------------------------------------------
-Time: 1452575138000 ms - InputDStream1 (2 records)
+Time: 1452576240800 ms - InputDStream1 (2 records)
 -------------------------------------------
-sdv trftp rokf fqu #spark Tj bshqvh ggfaT rhyus vvrDkvYb
-yrETKc qhh #spark dojHx
+ilq rql xkK d #spark 
+bptjwpb pso kvlkqQi l gs P N k fpuzbe vrY hJACrac imFtYy Qcrs thnnwg i #spark aHev evimDszf ubcNf Ivd
 ...
 -------------------------------------------
-Time: 1452575138000 ms
+Time: 1452576240800 ms
 -------------------------------------------
 #spark
 #spark
 
 -------------------------------------------
-Time: 1452575138000 ms
+Time: 1452576240800 ms
 -------------------------------------------
 (#spark,6)
 
 -------------------------------------------
-Time: 1452575138200 ms - InputDStream1 (2 records)
+Time: 1452576241000 ms - InputDStream1 (2 records)
 -------------------------------------------
-snobcyh w Pvdn pmnyk lnxuhb de rdp #spark ucun cbwcsq fjmfb r agdwga rav ivsmosim rucNfhf aWrLzmnl sNIhw
-cv Koki j #spark gykIvs y oxmbqza Hus p sv fhapcix
+jz qrjlb yp DAlrlQb cwsVhdO JuUyyFrn dqsuo o  #spark mMJwsykn eaowYdo avcHdq aj ltu c g xgsqk xqlmtq d
+tuoqi #spark o tbslywf i mnbm Alcryj kgdp qal cino g O dyxx nyu szbtmvQ Dxnnloq
 ...
 -------------------------------------------
-Time: 1452575138200 ms
+Time: 1452576241000 ms
 -------------------------------------------
 #spark
 #spark
 
 -------------------------------------------
-Time: 1452575138200 ms
+Time: 1452576241000 ms
 -------------------------------------------
 (#spark,6)
 
 -------------------------------------------
-Time: 1452575138400 ms - InputDStream1 (2 records)
+Time: 1452576241200 ms - InputDStream1 (2 records)
 -------------------------------------------
-cvxsqvu #spark c dd htcd bcoe vo vcsjr y sxIc nt Cke hoBoRsc hu cxA jzAyxyi bbjlpk fuTwbwod p upqH rj
-zlbzt g nt p jE cjpgcwvf fz n sjqscA qNQ mffz cq #spark lqkjhC hdqi zDkeyf birnqun zdzhzjt z
+pOfez uu xTrdvkDq wrldr stqgvg eK Tewu A p gkln  #spark mhsqrL jhdfte fh nim dj vxnl hrgE m
+mzqi gagd gwfcfptx crvo #spark usOw eAvTfIt a cicyedb rpefrpqw kjkl rcstbi
 ...
 -------------------------------------------
-Time: 1452575138400 ms
+Time: 1452576241200 ms
 -------------------------------------------
 #spark
 #spark
 
 -------------------------------------------
-Time: 1452575138400 ms
+Time: 1452576241200 ms
 -------------------------------------------
 (#spark,6)
 
 -------------------------------------------
-Time: 1452575138600 ms - InputDStream1 (2 records)
+Time: 1452576241400 ms - InputDStream1 (2 records)
 -------------------------------------------
-o kcqZq glgnuyz evBcV Czirkht D qeblriYV qrdcnYa ITOrz ena #spark  qScnim d
-t #spark ulzwiz
+qjlhznlo fclvtuzM dfmcg xi #spark Bph laxsWHcS dgNf rvdvedaA aeblepni gugQwnm seswcj pUbk ebpuiDJ yxijn hhqdzil f mhhbb kxqnplm
+hWu qna lttvefr bmr ug #spark haek zaqteZw dzwx vtKba jsjime hkdujo sdUzbva duson suqr YcN zd zbSuwj d uAfk
 ...
 -------------------------------------------
-Time: 1452575138600 ms
+Time: 1452576241400 ms
 -------------------------------------------
 #spark
 #spark
 
 -------------------------------------------
-Time: 1452575138600 ms
+Time: 1452576241400 ms
 -------------------------------------------
 (#spark,6)
 
 -------------------------------------------
-Time: 1452575138800 ms - InputDStream1 (2 records)
+Time: 1452576241600 ms - InputDStream1 (2 records)
 -------------------------------------------
-nvoqckj arijwrxf fbjaghj gorYyao gpwo hvrrvomu qbp I tyuhbm #spark  epfh
-tEsga Zcb kw  #spark yeqclk
+rTpoc j x fWzbjyzs mw kNqrsSfn Uzfc yNj yvG ih jhntc kEl fv #spark y dboTx xvxwSip whd pcefz e
+qybxw  #spark qhxuhlt
 ...
 -------------------------------------------
-Time: 1452575138800 ms
+Time: 1452576241600 ms
 -------------------------------------------
 #spark
 #spark
 
 -------------------------------------------
-Time: 1452575138800 ms
+Time: 1452576241600 ms
 -------------------------------------------
 (#spark,6)
 
 -------------------------------------------
-Time: 1452575139000 ms - InputDStream1 (2 records)
+Time: 1452576241800 ms - InputDStream1 (2 records)
 -------------------------------------------
-mke #spark o oahisFzb pso cgjizldm BhQxongb vqa pwkgN JBugrxe z zda
-tdrtxbs wvNbwluN ra nthcb b qwbgTnhw osrwJj nu #spark esl Kvv ytgioy kdlgtzy rgsif vuobh Bggzkm lIGFxw
+xRk Gqj pk gffdq lefagdaj krwY ywM idablh oczdiivu czLjtbk #spark 
+bokz mjMyc x #spark gzdu sd sjegyZ hvgtfow dwltgR wgiukqi ul qi szpxqauH kufgaF hopgqxa rgjlbrj tsDqgzxh egiaf luimegwv auj jbKQ aBIp
 ...
 -------------------------------------------
-Time: 1452575139000 ms
+Time: 1452576241800 ms
 -------------------------------------------
 #spark
 #spark
 
 -------------------------------------------
-Time: 1452575139000 ms
+Time: 1452576241800 ms
 -------------------------------------------
 (#spark,6)
 
 -------------------------------------------
-Time: 1452575139200 ms - InputDStream1 (2 records)
+Time: 1452576242000 ms - InputDStream1 (2 records)
 -------------------------------------------
-jhhx #spark wt lzd wayg aau xmc l Nqqg
-sbbutlP maznZe mx aeG jenO vRzwbvxq Ehah sX xhdp vnocuy ndjhhho c p yg #spark  ksthtjvm ll oeuddp fNpcHhc ddkIk
+yw lfOefe zigom rnihgq l qypy #spark ywso kxwNyu Xl by cq hcu
+dyUA j dfrseghD pjUs pkpszie jzua vybbu  #spark nuspkh l zWhgb
 ...
 -------------------------------------------
-Time: 1452575139200 ms
+Time: 1452576242000 ms
 -------------------------------------------
 #spark
 #spark
 
 -------------------------------------------
-Time: 1452575139200 ms
+Time: 1452576242000 ms
 -------------------------------------------
 (#spark,6)
 
 -------------------------------------------
-Time: 1452575139400 ms - InputDStream1 (1 records)
+Time: 1452576242200 ms - InputDStream1 (1 records)
 -------------------------------------------
-jt cdrvl jCNG xn #scala f v ubsqGlv
+WDm w xnqh ny zlisky xrcbpuvn kgxuVy ajcgwj #scala tF rbo ttrtq lQ
 ...
 -------------------------------------------
-Time: 1452575139400 ms
+Time: 1452576242200 ms
 -------------------------------------------
 #scala
 
 -------------------------------------------
-Time: 1452575139400 ms
--------------------------------------------
-(#spark,4)
-(#scala,1)
-
--------------------------------------------
-Time: 1452575139600 ms - InputDStream1 (1 records)
--------------------------------------------
-ybbfupep mxwb v rzwwkth w fzk c r omLmqxs theayzu hf #scala Qrp
-...
--------------------------------------------
-Time: 1452575139600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575139600 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575139800 ms - InputDStream1 (1 records)
--------------------------------------------
-umkjoW Mo #scala a ngw svp tbk
-...
--------------------------------------------
-Time: 1452575139800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575139800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575140000 ms - InputDStream1 (1 records)
--------------------------------------------
-acby wnrugbv #scala  Gjk pnhRigpm x
-...
--------------------------------------------
-Time: 1452575140000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575140000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575140200 ms - InputDStream1 (1 records)
--------------------------------------------
-untbqis vasri b hyY zllz dyqqzcbe kdUhenSa #scala  pw gg xe ar qquivu dkscrAv quztx fUl uvfykrwW dzxt l ukyD
-...
--------------------------------------------
-Time: 1452575140200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575140200 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575140400 ms - InputDStream1 (1 records)
--------------------------------------------
-ooqjey ucepekR r  #scala bY
-...
--------------------------------------------
-Time: 1452575140400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575140400 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:05:40 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575140600 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575140600 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575140600 ms
--------------------------------------------
-(#spark,0)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575140800 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575140800 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575140800 ms
--------------------------------------------
-(#spark,0)
-(#scala,1)
-
-16/01/11 21:05:41 WARN DStreamTLProperty: finished test case 0 with result True
-16/01/11 21:05:41 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:05:41 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-6c7bb1c2-011c-4327-a65d-de383425261e
-16/01/11 21:05:41 WARN DStreamTLProperty: starting test case 1
--------------------------------------------
-Time: 1452575141400 ms - InputDStream1 (2 records)
--------------------------------------------
-Zo txy jaqpJva ou ncxo ofZHtjc kpecjgnd p #spark gw
-mgnr lsjilhQh cwsj zbizN xKaEsk znof #spark i ihgz pxftPy mut
-...
--------------------------------------------
-Time: 1452575141400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575141400 ms
--------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575141600 ms - InputDStream1 (2 records)
--------------------------------------------
-fpunbyBd oK va hzpuzp cxdw b Xqq cqnBbzuc vit tneaeka ioru etxsgva x j rrpup qpu Zjb Uir nbqwhm #spark f vqK
-yms Xfibj prr ngcgfgjm x rjrsd ls bm W Yvbynei d #spark FkoYjzb mggqaijw
-...
--------------------------------------------
-Time: 1452575141600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575141600 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575141800 ms - InputDStream1 (2 records)
--------------------------------------------
-fIgj ggc jpejpA #spark sp fgafqi
-fjhe ua #spark kbmkv
-...
--------------------------------------------
-Time: 1452575141800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575141800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575142000 ms - InputDStream1 (2 records)
--------------------------------------------
- #spark Bxtlgm MnU qosi chbhxa d o Lwfje hrymxmb hr flz xfk r zobKrc
-oWde  #spark wpe i qkiyokq
-...
--------------------------------------------
-Time: 1452575142000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575142000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575142200 ms - InputDStream1 (2 records)
--------------------------------------------
-gzzs d uycd fsAog sdyzvjv xjjq bltg j wpkp ds jew txpe paugss lvhg dmXdfec hwwv ycx #spark  zzwls bwBhznr
-VXafcasy twjeerq w #spark srla m ze
-...
--------------------------------------------
-Time: 1452575142200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575142200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575142400 ms - InputDStream1 (2 records)
--------------------------------------------
-duch iiZ esW rncrqkia pA Ir ctkks O bbnm nsg #spark d lmqec exa iSj tbmte
-Oenid ob xlpA pcijg kc yoxoWnx fwrbbx z tzpwq xt #spark cqjlA qza Jbwg
-...
--------------------------------------------
-Time: 1452575142400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575142400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575142600 ms - InputDStream1 (2 records)
--------------------------------------------
-obwbfm #spark i
-lrcajU swmb #spark ue
-...
--------------------------------------------
-Time: 1452575142600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575142600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575142800 ms - InputDStream1 (2 records)
--------------------------------------------
-fy dZu ahBm uYK bZ hwggkb aaUf derotzGs gssa xuzl #spark Rbkr
-vkqrstqz ulFqm zx xB wtfw wRqquZf myijhvv do ddvv hayuhaw unq iqq As #spark ls ezdqv sDnBfs ba Eqhxnyw
-...
--------------------------------------------
-Time: 1452575142800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575142800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575143000 ms - InputDStream1 (2 records)
--------------------------------------------
-ou fx jk njde al zf coqoudK fQngqoh pv ivnymiCz zodlrkjw nrTbzv mysh b #spark r mhpv ftcxt jgjwX
-vofpdce DtyfCbPz lewaTk uvhz #spark qtHe sjFdxn jv qfz mdvxa Vviulxyk y sqzq gzggt vIvtl azkq
-...
--------------------------------------------
-Time: 1452575143000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575143000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575143200 ms - InputDStream1 (2 records)
--------------------------------------------
-dsw ybktytpx ur #spark kz ewrukyh ln
-vp oXqjruvz fJ favheLhz vo  #spark mriuso s Gsl woKdibu mprbpCae dulHdh yq lhqqcufl d
-...
--------------------------------------------
-Time: 1452575143200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575143200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575143400 ms - InputDStream1 (2 records)
--------------------------------------------
-onnphsu QtflLxz  #spark gpufmpwn wojjjb qsj uduma luBjOq icxh vswsdQV
-xb z tmgl pt Ogyqhtg glbbhtxr qlps xpypdS dhbpalqe hcgbvp uk ujvpzi sozj #spark l tshrpe VelqrWeH
-...
--------------------------------------------
-Time: 1452575143400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575143400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575143600 ms - InputDStream1 (2 records)
--------------------------------------------
-iyjBm bzMd k J l #spark epmEuU kank pz rq oceb chvGiqnn k onins wrmfy NgpWx h nvx cdesyj bxcyiJJw wuwej pmfesm
-moautya dvriuvxy uhn jjtxcyic Y l #spark qozlxbg hnlejyh Ogynn v sgNWw iaoij erh q ofMaaekm jsuc
-...
--------------------------------------------
-Time: 1452575143600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575143600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575143800 ms - InputDStream1 (1 records)
--------------------------------------------
-bgj #scala  tbazjrbs
-...
--------------------------------------------
-Time: 1452575143800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575143800 ms
+Time: 1452576242200 ms
 -------------------------------------------
 (#spark,4)
 (#scala,1)
 
 -------------------------------------------
-Time: 1452575144000 ms - InputDStream1 (1 records)
+Time: 1452576242400 ms - InputDStream1 (1 records)
 -------------------------------------------
-eeir nd hrocpma qiYxauNp igzJ dztz Rqpfrthg anwvuoz lHdz xwbpn Hmj c citr Ymrqwb lf vcd mph ozyz s #scala r kltabspm
+ucjgyr jw x u ire y #scala muewv
 ...
 -------------------------------------------
-Time: 1452575144000 ms
+Time: 1452576242400 ms
 -------------------------------------------
 #scala
 
 -------------------------------------------
-Time: 1452575144000 ms
+Time: 1452576242400 ms
 -------------------------------------------
 (#spark,2)
 (#scala,2)
 
 -------------------------------------------
-Time: 1452575144200 ms - InputDStream1 (1 records)
+Time: 1452576242600 ms - InputDStream1 (1 records)
 -------------------------------------------
-pmcvVYw bq  #scala gpce
+zyTfrrfy dbfba Dzzptpf bhcnh amodw oy szud ciyo Xic uplwg olsgro sacjaemi kswtv tRW #scala jnasz kfaqiquk kfj hyjdstc eBkkfkq rkxgtwp pznWhsdM
 ...
 -------------------------------------------
-Time: 1452575144200 ms
+Time: 1452576242600 ms
 -------------------------------------------
 #scala
 
 -------------------------------------------
-Time: 1452575144200 ms
+Time: 1452576242600 ms
 -------------------------------------------
 (#spark,0)
 (#scala,3)
 
 -------------------------------------------
-Time: 1452575144400 ms - InputDStream1 (1 records)
+Time: 1452576242800 ms - InputDStream1 (1 records)
 -------------------------------------------
-f vKssl uz he #scala jqs tzpWt LirwYs Ndpo ijpxci Wgo a
+oQ cr #scala  zsTmtLre i Lbv XBcoewcx IanriV oaGdi rt
 ...
 -------------------------------------------
-Time: 1452575144400 ms
+Time: 1452576242800 ms
 -------------------------------------------
 #scala
 
 -------------------------------------------
-Time: 1452575144400 ms
+Time: 1452576242800 ms
 -------------------------------------------
 (#spark,0)
 (#scala,3)
 
 -------------------------------------------
-Time: 1452575144600 ms - InputDStream1 (1 records)
+Time: 1452576243000 ms - InputDStream1 (1 records)
 -------------------------------------------
-yuXpObdp yrebhox emgogts ukm #scala g
+lj fxjhLrr n vtmGc #scala cx gr goz uixo Yoe ich gLRTq frpv g vbyqQ xtdejoRy ojr ceopap
 ...
 -------------------------------------------
-Time: 1452575144600 ms
+Time: 1452576243000 ms
 -------------------------------------------
 #scala
 
 -------------------------------------------
-Time: 1452575144600 ms
+Time: 1452576243000 ms
 -------------------------------------------
 (#spark,0)
 (#scala,3)
 
 -------------------------------------------
-Time: 1452575144800 ms - InputDStream1 (1 records)
+Time: 1452576243200 ms - InputDStream1 (1 records)
 -------------------------------------------
-I #scala fmiEmun oSxlim vsb blzumj
+uJqpE vRl mieel bniz h f p pykulld nno #scala e nzZypn d qxsf ulpvZwq
 ...
 -------------------------------------------
-Time: 1452575144800 ms
+Time: 1452576243200 ms
 -------------------------------------------
 #scala
 
 -------------------------------------------
-Time: 1452575144800 ms
+Time: 1452576243200 ms
 -------------------------------------------
 (#spark,0)
 (#scala,3)
 
-16/01/11 21:05:44 WARN DStreamTLProperty: stopping test Spark Streaming context
+16/01/11 21:24:03 WARN DStreamTLProperty: stopping test Spark Streaming context
 -------------------------------------------
-Time: 1452575145000 ms - InputDStream1 (0 records)
+Time: 1452576243400 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575145000 ms
+Time: 1452576243400 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575145000 ms
+Time: 1452576243400 ms
 -------------------------------------------
 (#spark,0)
 (#scala,2)
 
-16/01/11 21:05:45 WARN DStreamTLProperty: finished test case 1 with result True
-16/01/11 21:05:45 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:05:45 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-fafbe6f9-e7f5-46d0-bd8e-969ea4924729
-16/01/11 21:05:45 WARN DStreamTLProperty: starting test case 2
 -------------------------------------------
-Time: 1452575145600 ms - InputDStream1 (2 records)
+Time: 1452576243600 ms - InputDStream1 (0 records)
 -------------------------------------------
-zktcp #spark 
-rlzzelkQ kyzf anr ap  #spark uilidjg rJehc mezspms f utav
+
 ...
 -------------------------------------------
-Time: 1452575145600 ms
+Time: 1452576243600 ms
 -------------------------------------------
-#spark
-#spark
 
 -------------------------------------------
-Time: 1452575145600 ms
+Time: 1452576243600 ms
 -------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575145800 ms - InputDStream1 (2 records)
--------------------------------------------
-ep kmip tpWnq g #spark  ctyml ozkush tg pi o utigqxt hxggppp r vG yo iplu tkILmpd kqkvx
-QMal xesvcj nnygbi H maM #spark uJDcv ibmcCbwu Hkbcbbm Hdoue eN dkvkysAy nlXeQ hvrmk
-...
--------------------------------------------
-Time: 1452575145800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575145800 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575146000 ms - InputDStream1 (2 records)
--------------------------------------------
-rb #spark dbsut ci UoJg fEmzzqoo enwNeb nd n z s vPGjxmfj j
-cdgFw h eodvia mztggint d X ufrb b ljmo #spark cnkt NagrAayY Mhw iarqip PaRon lmtzbkdr jc fRyn hW fn oqxlggxg Qknd
-...
--------------------------------------------
-Time: 1452575146000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575146000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575146200 ms - InputDStream1 (2 records)
--------------------------------------------
-fhpsvNrF FckKdhn cdxujhvx ixc dzob vgBmd bfsw dgel ggr ktkruxom mrtFi Svqzo avfi ydyg  #spark Lfmjfhmc ytmnevrx hu a wx xvfkmU
- #spark GdYya lazjHvy
-...
--------------------------------------------
-Time: 1452575146200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575146200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575146400 ms - InputDStream1 (2 records)
--------------------------------------------
-xvqwrtcw khvq i #spark lbcZG vu cepKxnw mxhlqeV rhqtc cui Mlyzbzq oxzmjmdb j cWc a vipzo bz c eofePeHa rjvyzqp bzRzwkii lbufmun
-Shljqg awgak ykp  #spark nspfzBk uHkngp ag iayzrkg ntbsu xtmitzuh kjhnh
-...
--------------------------------------------
-Time: 1452575146400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575146400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575146600 ms - InputDStream1 (2 records)
--------------------------------------------
-tuxpvl xrxmkB GnlhHezn #spark  hsivib
-ZZlfycov ebrsz fr fqgNoz #spark xN hNocx bqcabdx L i kwijak fsmrp ctxwvir mz riyspo jmpPaaEk rplSegeg urbjqbtm cxutQmG ohkw Dhkwduqj
-...
--------------------------------------------
-Time: 1452575146600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575146600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575146800 ms - InputDStream1 (2 records)
--------------------------------------------
-on wtbk ui ce #spark qmWz
-Zcu ulsbGuhi X sineku anfzJrli ziqhm t u dcwo xqygr vweYm #spark  trlyxL cpekjgy bpEyybxb lc bh zp lbupta
-...
--------------------------------------------
-Time: 1452575146800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575146800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575147000 ms - InputDStream1 (2 records)
--------------------------------------------
- #spark cEz
-rnnupxvw #spark  w
-...
--------------------------------------------
-Time: 1452575147000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575147000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575147200 ms - InputDStream1 (2 records)
--------------------------------------------
-Ghx wuExZ q us wvd z #spark dxa
-t mGkjhDsk riycdj E fiAyb v  #spark wluftsyc i C cDxst zhuw tKmamhup sBu
-...
--------------------------------------------
-Time: 1452575147200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575147200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575147400 ms - InputDStream1 (2 records)
--------------------------------------------
-mi lasjdzwf ycleik fjgEsl u vk tthqmil G #spark pthszty rhk tj AseltXzo ea fcIsepdx wihvKB kA hi lipTqf dlzc e f
-g Rzessc #spark v s hwmssys
-...
--------------------------------------------
-Time: 1452575147400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575147400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575147600 ms - InputDStream1 (2 records)
--------------------------------------------
-zu zcmguX zCgd #spark v qkzepgsk amizdfh sm
-dnf tahmwV btsc kztrf ajVjobI Dxuxd ga T nxu flpotqgq epTbitc gKmlh v d uace e iye #spark le Libo
-...
--------------------------------------------
-Time: 1452575147600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575147600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575147800 ms - InputDStream1 (2 records)
--------------------------------------------
-hutiWntf #spark  wm jint adeag nl rzjxvGdn kyxh
-ymn vWbpxioJ hy h #spark vlsp pvz tpdlsop Efblqxmw trw ntcnmcyy mYy ctn Whqlyuub ne fp kjHwvlc dugeS vrA
-...
--------------------------------------------
-Time: 1452575147800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575147800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575148000 ms - InputDStream1 (1 records)
--------------------------------------------
-vacjhd K Ueiqd hjasfnm oUicy dwnco renm uho iievsCc wi Vmpin rdslb #scala fye pyrz ax
-...
--------------------------------------------
-Time: 1452575148000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575148000 ms
--------------------------------------------
-(#spark,4)
+(#spark,0)
 (#scala,1)
 
 -------------------------------------------
-Time: 1452575148200 ms - InputDStream1 (1 records)
+Time: 1452576243800 ms - InputDStream1 (0 records)
 -------------------------------------------
-i #scala d b Uzemx qzyytHWp evWnvj kwckgi UrIhuec j ieitteq eqihzxar otv wQdrz w
-...
--------------------------------------------
-Time: 1452575148200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575148200 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575148400 ms - InputDStream1 (1 records)
--------------------------------------------
-xeykdxr vprz #scala z ezqtyvcv
-...
--------------------------------------------
-Time: 1452575148400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575148400 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575148600 ms - InputDStream1 (1 records)
--------------------------------------------
-tf q b sdbs qCgfe xgzez d ezpqh hhjHAu PtaHo xTi #scala ky gofy daZqokot rljwjzpl qjfx
-...
--------------------------------------------
-Time: 1452575148600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575148600 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575148800 ms - InputDStream1 (1 records)
--------------------------------------------
- #scala uWwaxpr
-...
--------------------------------------------
-Time: 1452575148800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575148800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575149000 ms - InputDStream1 (1 records)
--------------------------------------------
-myckykbh aNovro #scala lz AMyzup dPqguixu r uwz Th kebpvubz biKxplld c Mm
-...
--------------------------------------------
-Time: 1452575149000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575149000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:05:49 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575149200 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575149200 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575149200 ms
--------------------------------------------
-(#spark,0)
-(#scala,2)
-
-16/01/11 21:05:49 WARN DStreamTLProperty: finished test case 2 with result True
-16/01/11 21:05:49 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:05:49 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-97cdb7a6-2083-48d8-a26c-c8fb1c16aa41
-16/01/11 21:05:49 WARN DStreamTLProperty: starting test case 3
--------------------------------------------
-Time: 1452575149600 ms - InputDStream1 (2 records)
--------------------------------------------
-iknpp weudqd naN #spark  rhxkXxi aTrobo gpgtkjbg pf jj xvvwwuxi
-h #spark gotnlb nludwm wlnXfh fwcuXjpx gu oqhbzZ kChBnwl XhesdVvi wexrjg tst PyWb usmfr vorRwucm smivsgnd x olgdq kikcauw laqbqv jflfsu
-...
--------------------------------------------
-Time: 1452575149600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575149600 ms
--------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575149800 ms - InputDStream1 (2 records)
--------------------------------------------
-Qk y qvvm k #spark sX kvey zre ocv Ikwm wau maceuVm aoa fqw kuijxsj wul vucdL t q jeBoF wt k
-ayuffvfo oqcc raqot zudvtm avkfq yfrrg #spark nml fubohk hvg zzch
-...
--------------------------------------------
-Time: 1452575149800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575149800 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575150000 ms - InputDStream1 (2 records)
--------------------------------------------
-tq xvgTssMf i ddpnEEj fde oMmn Qygolsz xux hqk tm tuyq fsz #spark qomzo kzkmg
-zebqTb k im w #spark hPylz
-...
--------------------------------------------
-Time: 1452575150000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575150000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575150200 ms - InputDStream1 (2 records)
--------------------------------------------
-v eoxEm ob  #spark fmx c rkvvybtu gkasprrt j vdmyhk
- #spark bqca v pmu bqoqic clfvzzz kpbPqzGQ
-...
--------------------------------------------
-Time: 1452575150200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575150200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575150400 ms - InputDStream1 (2 records)
--------------------------------------------
-D #spark t Uwrkkk
-JF dhmaxfnw y ui nU ysk zzj #spark jnro
-...
--------------------------------------------
-Time: 1452575150400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575150400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575150600 ms - InputDStream1 (2 records)
--------------------------------------------
-lx iCLt zzvot lqlcvimZ no kbkgyli  #spark gntwj ia
-YocTkx kmeNbubu ls #spark Pha vIXptz aEe
-...
--------------------------------------------
-Time: 1452575150600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575150600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575150800 ms - InputDStream1 (2 records)
--------------------------------------------
-wbfs #spark w fkss biS axz yurgperg infaxqf ievtb Dbs
-UkFw #spark d
-...
--------------------------------------------
-Time: 1452575150800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575150800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575151000 ms - InputDStream1 (2 records)
--------------------------------------------
-clvunb di N OpXt y uoxZd pxsoriyz xlh Egbw na bwicretd viy Yt pruja odqjfs skuh oNwmszi  #spark srr rpo xtmypxq
-nilepo kde vg Eswbvusg xfmuamnm e okv #spark t mmJgg inaxrVzt em oho hSrx brkrkm zcwevrKq phagS jog ysr jlahmb l
-...
--------------------------------------------
-Time: 1452575151000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575151000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575151200 ms - InputDStream1 (2 records)
--------------------------------------------
-ax kfz #spark qmusC tBhzNk
-xqknbyk atq qvvmzWSh hOt #spark jMc pRo b x bonaSjk imrRdY hmn mo hmarwXnf oma fEIcakl b Pba fbgcwy zelTgncu
-...
--------------------------------------------
-Time: 1452575151200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575151200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575151400 ms - InputDStream1 (2 records)
--------------------------------------------
-o zpf #spark gtg x v dnoajw obbnhxu YcwGfi
-sxyhlla bemrd yb d #spark xy
-...
--------------------------------------------
-Time: 1452575151400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575151400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575151600 ms - InputDStream1 (2 records)
--------------------------------------------
-lchbapoq ylxlQoqv Xokd #spark mwcd
-rpuLuctm sqslpygv bv #spark Otbxnd
-...
--------------------------------------------
-Time: 1452575151600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575151600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575151800 ms - InputDStream1 (2 records)
--------------------------------------------
-SmRwOi ikdgiuib vbvh ra yxdyj uii Jjqgpm psmaT DmgdaW Zd unqtdtBY kvslS  #spark prl q
-t tYhhbph t #spark  Mneihs evb ovjLpsm mjiXsg tgtrunr Apj ygdjo
-...
--------------------------------------------
-Time: 1452575151800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575151800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575152000 ms - InputDStream1 (1 records)
--------------------------------------------
-rsYb eNh pb #scala rd ejNtrCdl kcs lpegjes ye Ohoxwe ynwykx SUqkqajv eClsfi kXbPq lOeiz zhrahr
-...
--------------------------------------------
-Time: 1452575152000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575152000 ms
--------------------------------------------
-(#spark,4)
-(#scala,1)
-
--------------------------------------------
-Time: 1452575152200 ms - InputDStream1 (1 records)
--------------------------------------------
-tvnmuw f qnzoffgp nxjbD gcivv zzuzfo rw ub  #scala qkHbsu zpYezduy
-...
--------------------------------------------
-Time: 1452575152200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575152200 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575152400 ms - InputDStream1 (1 records)
--------------------------------------------
-uymxjlz xHvciqcu Hpul t low uXl fc zuanu j b Inpt wss lqapggo #scala r qg xd fgwBin ehlulwo
-...
--------------------------------------------
-Time: 1452575152400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575152400 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575152600 ms - InputDStream1 (1 records)
--------------------------------------------
-t zgcYlt fYeype e ako awpzlqo jlq h #scala hurhuq u a pbRjeato
-...
--------------------------------------------
-Time: 1452575152600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575152600 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575152800 ms - InputDStream1 (1 records)
--------------------------------------------
-Tcaahz ynQdFgg #scala h w phmstx fezpmq y lf Vpfpsiy v hnqhor gtcooyj juoiwckh jInwp dbhjma gadidi gnmbfvfo wb
-...
--------------------------------------------
-Time: 1452575152800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575152800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575153000 ms - InputDStream1 (1 records)
--------------------------------------------
-eczshzwk hlwthpc kcyewlH u vmyytm l #scala  p ks Fzbo pxnycfg idmeOtzc a xPfiegZh wawj jbiLbcup pgpcW ebnuszi nkajf
-...
--------------------------------------------
-Time: 1452575153000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575153000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:05:53 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575153200 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575153200 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575153200 ms
--------------------------------------------
-(#spark,0)
-(#scala,2)
-
-16/01/11 21:05:53 WARN DStreamTLProperty: finished test case 3 with result True
-16/01/11 21:05:53 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:05:53 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-1284ad88-10f6-468f-8f64-390807ab222d
-16/01/11 21:05:53 WARN DStreamTLProperty: starting test case 4
--------------------------------------------
-Time: 1452575153600 ms - InputDStream1 (2 records)
--------------------------------------------
-podNscr ix gmesg sdcN #spark k vvd qibV q chfws gtl fzerx Kqhvcmo PjzPqlrg Kyibgwfl tutwGyya dfytsc jwidhxtp aAo vsLBodz
-twjakr lNclaOhv sygc cgdbqi olmlg lwp ijwipMn npqvlcdz e GulpkyrD vwaTeo b d #spark zbjzv bhjf
-...
--------------------------------------------
-Time: 1452575153600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575153600 ms
--------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575153800 ms - InputDStream1 (2 records)
--------------------------------------------
-fnmKdBqp pksjEd lcx #spark uVahm dhOkMs intclsbt ktfon mpPdAawB
-kD vtxmc #spark o hmpVfvq jkqeqm hbman rFavy xcoqesb rtwlVim bxeoso t sdFB BhP
-...
--------------------------------------------
-Time: 1452575153800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575153800 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575154000 ms - InputDStream1 (2 records)
--------------------------------------------
-gWukq zdbjpxw #spark k lz vedekoBu wl
- #spark ot
-...
--------------------------------------------
-Time: 1452575154000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575154000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575154200 ms - InputDStream1 (2 records)
--------------------------------------------
-ov jk nn mCw rswlpro vGnltih db cjfcv svjqot svW #spark krk c kzshUkbl urba vdvorq pN pgqjdS ikgzyqp
-qvog xbjv a qFbsgx bvrpol kv qzMj  #spark Cdj stL mucshvfg Asprvhl m wlsVa lQGlK qNgnhui xhdx iczmqr ep rolz
-...
--------------------------------------------
-Time: 1452575154200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575154200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575154400 ms - InputDStream1 (2 records)
--------------------------------------------
-xfqr r utb Bd cs mNxuw yz dcse u equfFm dmz #spark  bjil iulX kkxd
-bl gdntgdj zh #spark rn xPmZRt xs N YEvgoa ysj zYjdp nctn
-...
--------------------------------------------
-Time: 1452575154400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575154400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575154600 ms - InputDStream1 (2 records)
--------------------------------------------
-ykmwwz xHmZ u gifxfxyl dzhvjkwx Tzrvm mlOQ bBq Wj Vm v wrbbgzfh x #spark Npjt
-pjss yxcj #spark o khxu
-...
--------------------------------------------
-Time: 1452575154600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575154600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575154800 ms - InputDStream1 (2 records)
--------------------------------------------
-j wjwla wbmjrwr pknwiz #spark f xevalz lubV kdk oqbs F
-mwg chu kncwggb ulhdy nmhmIrz #spark r h tyzyr
-...
--------------------------------------------
-Time: 1452575154800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575154800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575155000 ms - InputDStream1 (2 records)
--------------------------------------------
-vo xkvdki l ZmQ orjmhuaj imdgoY wtsdt dkbi Codt irhxqs b #spark mjagx qm jwx ywpjU pykkBxuh ew ppeuos pr epfFZ dcmze
-FJycjiHb jgacwo ulzmxp Ftzg #spark 
-...
--------------------------------------------
-Time: 1452575155000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575155000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575155200 ms - InputDStream1 (2 records)
--------------------------------------------
-oim uIdnlA mkpYg rs Tyefzc Wxxdzh titga aok w nlj #spark wappy ju c bsvwsgl lqx rm t yakKunsc kpg
-etnzszh pswsg T tY #spark jKitpK icU Aho pLv ntwob u wgeps ebmjb
-...
--------------------------------------------
-Time: 1452575155200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575155200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575155400 ms - InputDStream1 (2 records)
--------------------------------------------
-xsP vgmnoUlX po elrf #spark jwoo recwo rmfqr MejerlC blaDknyz
-hYdmzwlk mcqygxeb n zrn oekeqtd  #spark qjwkoj rqobxkqf yqxwrul d llwbxnu a dcixfp bjay czxpph alpkegm Px
-...
--------------------------------------------
-Time: 1452575155400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575155400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575155600 ms - InputDStream1 (2 records)
--------------------------------------------
-BtdtOwth cnepibe mv #spark laA iwjtcyu f sjvgmceb zoa rsT zcvilgl wrztultm nfkb ldlajI guoao bykdzko aCph l gJwpn af stRofszg y
-v DaNld qvjtskR TlNpUi iis volxnBl uhsxwd ktvudY Wxk tozilhbg f #spark biwjHkN wif wh
-...
--------------------------------------------
-Time: 1452575155600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575155600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575155800 ms - InputDStream1 (2 records)
--------------------------------------------
-zpztjck xFpuxfpr q #spark zub o dkkdo lee bQ x lufnsp sKogg nc TmjwN x xiuqf zr rj YBozq vso ldtr vvLswx
-tafzo mrmxq nTvu x wskkt sh uRnPx tsscqla yv #spark 
-...
--------------------------------------------
-Time: 1452575155800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575155800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575156000 ms - InputDStream1 (1 records)
--------------------------------------------
-wnsrpwlI xhkthwl n am rp ym npovs rsrs xonglc wm d #scala ztvvqs Wwjnbun t a jr ml
-...
--------------------------------------------
-Time: 1452575156000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575156000 ms
--------------------------------------------
-(#spark,4)
-(#scala,1)
-
--------------------------------------------
-Time: 1452575156200 ms - InputDStream1 (1 records)
--------------------------------------------
-hs rvjm ouecxrb agxgjbU hhndzfik eurkseG isxSmw #scala t ndmirBka zbdvo vfk jmuVf gijjez d hn h UnPp
-...
--------------------------------------------
-Time: 1452575156200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575156200 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575156400 ms - InputDStream1 (1 records)
--------------------------------------------
-lckqo pcvkxms bjlwq #scala bw zd oxeagc tV tf
-...
--------------------------------------------
-Time: 1452575156400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575156400 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575156600 ms - InputDStream1 (1 records)
--------------------------------------------
-Enkysfu Fm xjuLjq Ha sljaopgo cmaCcrJ  #scala cta Maopb hxadBhax bouv O bauS here sryv thJrzsm ktemalD vmr norl GogYuvi aWqeeyGg
-...
--------------------------------------------
-Time: 1452575156600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575156600 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575156800 ms - InputDStream1 (1 records)
--------------------------------------------
-lvli k s inp c ezRC fpsg xwoqkx pfrlY pd bj os #scala Se tdxa re
-...
--------------------------------------------
-Time: 1452575156800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575156800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575157000 ms - InputDStream1 (1 records)
--------------------------------------------
-jswgszN k ukst hAtv opjiNz rj oeiE #scala vl mriwnmhu gm omsunP hkmjrhuo mrollcx rxo ghMmworc n tiskv
-...
--------------------------------------------
-Time: 1452575157000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575157000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:05:57 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575157200 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575157200 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575157200 ms
--------------------------------------------
-(#spark,0)
-(#scala,2)
-
-16/01/11 21:05:57 WARN DStreamTLProperty: finished test case 4 with result True
-16/01/11 21:05:57 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:05:57 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-03d8bd7d-2de9-4a15-8e2e-c432930cb7b0
-16/01/11 21:05:57 WARN DStreamTLProperty: starting test case 5
--------------------------------------------
-Time: 1452575157600 ms - InputDStream1 (2 records)
--------------------------------------------
-fm vymc jeowVaxs wqnpspi bhb ww med #spark ag kgzrzfu xjxAAr nhwfwa shP zrzh neQyoprS rsteua
-wGsG ti vE nlg ngfwxf Txjy jjqfn vU zd bvMkmz Lsl #spark qow
-...
--------------------------------------------
-Time: 1452575157600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575157600 ms
--------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575157800 ms - InputDStream1 (2 records)
--------------------------------------------
-yzrv ipvwka Wufj #spark bJoy aym b dprr txrr gpJynxvd ytvcexe hiy ysqhleb
-mocfZfrf Ber du ncydzhoq xsuHk luvva #spark jik lvuextM
-...
--------------------------------------------
-Time: 1452575157800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575157800 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575158000 ms - InputDStream1 (2 records)
--------------------------------------------
-wybc yosn wZrw #spark  bVxMaxbY xez
-yff O ixvfr udjbrr #spark b
-...
--------------------------------------------
-Time: 1452575158000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575158000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575158200 ms - InputDStream1 (2 records)
--------------------------------------------
-mz u #spark 
-pqazUqm nBF #spark k mbqgch bisgM ihqsts A ggdchx jmnrgy zoWwtdz b ezmka jocXuz smmw rrQk tLfn Utrc n Kdcnlhc
-...
--------------------------------------------
-Time: 1452575158200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575158200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575158400 ms - InputDStream1 (2 records)
--------------------------------------------
-uwZbYehc iojhbrz nupcj vneur sko Equgtk Mbkdjz srS ds e #spark wnyhxhx btsljr qw igzcrsu j
-es hfv lkv rwse Zot bOnmnlIe tgjsOxud mji #spark pvqn gyAyal nnlvs e zdwe v ljg osdbbaX N souHgvo txyvgFnx
-...
--------------------------------------------
-Time: 1452575158400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575158400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575158600 ms - InputDStream1 (2 records)
--------------------------------------------
-vhak zghW kgyhvv vvnokalv sphrF zfy #spark ll d rc ueqbzvqp pVMEoyyH orm zurwauq fv w pabc k txoofEm bypwilyo kcccpf
-hypS ks mipoTq b #spark nkd sdwnk jMqqe sjz i j ynh qbzR ypno g epxnyc NnciU a natlDpwe fm
-...
--------------------------------------------
-Time: 1452575158600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575158600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575158800 ms - InputDStream1 (2 records)
--------------------------------------------
-qYvwhyz ft qYlessb nfaqi #spark avw
-nir r #spark F wcr qs z wevMBSrG fknh
-...
--------------------------------------------
-Time: 1452575158800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575158800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575159000 ms - InputDStream1 (2 records)
--------------------------------------------
-tvzrxS LJyhnn  #spark gbnutw eVepcdg xih mXhidwe zfncs iwies zqsqtig vefxtzkx k rk isjYahL f tqowlBc yx rhhNcN Ljwn rxc ajQ
-c #spark yrUdbni q gtNr psaSxs kymq cgwfmx wAu
-...
--------------------------------------------
-Time: 1452575159000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575159000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575159200 ms - InputDStream1 (2 records)
--------------------------------------------
- #spark asatbx
-wm u #spark yiwf zvPbo f yoffju yt trqst ii ek eophvxf pxy yhmm rdalipc eh vtwTamx VHv I hinqsa
-...
--------------------------------------------
-Time: 1452575159200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575159200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575159400 ms - InputDStream1 (2 records)
--------------------------------------------
-ocRkqv gv Exdz rRcecedW nVd Ys pysgeza oguihpu Hhp v y #spark p Sm ukze vasme owzi jUjv xqXvq wgsE zLmysoky kolsmpec
-ozhdxoiq #spark  w b zs AbEyf
-...
--------------------------------------------
-Time: 1452575159400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575159400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575159600 ms - InputDStream1 (2 records)
--------------------------------------------
-itxf #spark  uzuhp r
-of pix pakhih dddUuctN zrNg SxWz #spark k rjty sdzTs mKamkohb bztbjod bjtnid pFw mqrv kmilH r urtof fDqkfi nouexb
-...
--------------------------------------------
-Time: 1452575159600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575159600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575159800 ms - InputDStream1 (2 records)
--------------------------------------------
- #spark oz cyvhgg
-Aay nlyt qw #spark Lyh fix
-...
--------------------------------------------
-Time: 1452575159800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575159800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575160000 ms - InputDStream1 (1 records)
--------------------------------------------
-WzrgKOf q oZgxf Ntr Prorgh k lir #scala iDyk rfjksm kbKvjiwq K mwiy jt mmbjvdeV
-...
--------------------------------------------
-Time: 1452575160000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575160000 ms
--------------------------------------------
-(#spark,4)
-(#scala,1)
-
--------------------------------------------
-Time: 1452575160200 ms - InputDStream1 (1 records)
--------------------------------------------
-bzGhl #scala a C vbi fe cpyj dy
-...
--------------------------------------------
-Time: 1452575160200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575160200 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575160400 ms - InputDStream1 (1 records)
--------------------------------------------
-qy i swjXfftw p dybe #scala mn Trw olutatm z scsRpeu idL gezs d
-...
--------------------------------------------
-Time: 1452575160400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575160400 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575160600 ms - InputDStream1 (1 records)
--------------------------------------------
-g rh sya lsKio V Iwcsqgdg wEe kobusj #scala  vbzwspb HUv mgfp lyqbky Xlt d cefgiCg KnghorZ rxhCkx fwztwjXv hQfX
-...
--------------------------------------------
-Time: 1452575160600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575160600 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575160800 ms - InputDStream1 (1 records)
--------------------------------------------
-xw pd jh pmb w aipxp i cuaiWsH Zedxw dxh nhh #scala l iuh m fl t agxlpZVh q caa
-...
--------------------------------------------
-Time: 1452575160800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575160800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575161000 ms - InputDStream1 (1 records)
--------------------------------------------
-qn vtlqhx koau m #scala wqnC ugpego lpgN fJxst srnwbc ukok B xHssbzn
-...
--------------------------------------------
-Time: 1452575161000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575161000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:06:01 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575161200 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575161200 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575161200 ms
--------------------------------------------
-(#spark,0)
-(#scala,2)
-
-16/01/11 21:06:01 WARN DStreamTLProperty: finished test case 5 with result True
-16/01/11 21:06:01 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:01 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-8899360d-aceb-4ca0-ae31-bd605e1f0883
-16/01/11 21:06:01 WARN DStreamTLProperty: starting test case 6
--------------------------------------------
-Time: 1452575161600 ms - InputDStream1 (2 records)
--------------------------------------------
-qe fGR j yd xlPsm mhylueb ib x svos lgPeizaf wsnvnMs bjhevym wnqtnm xb #spark  alersfpj csg tncqz sklw Kqtd hPxyqij
-lgRvb hdwwp od n Z ogecmVpr pzpsryt qvjuw #spark O xj y
-...
--------------------------------------------
-Time: 1452575161600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575161600 ms
--------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575161800 ms - InputDStream1 (2 records)
--------------------------------------------
-mwnumprb pmn w hcnivo cvhd vZtgs jvncxil yqbtoA HxtlzDn jo xgetyww uqZnoc haenDy iekpAarh xmdpefJw l rt Dos yuzofyl u #spark hxg
-awn nsh u #spark  x urs Mlrmr ryoq
-...
--------------------------------------------
-Time: 1452575161800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575161800 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575162000 ms - InputDStream1 (2 records)
--------------------------------------------
-oerjLid zpO jtq nbph fx jekbdzu kunrbz lucdant ynvTMu #spark gI
-ux w qfsfR wQwog WxwktA cclPVkl qYwj Fyjoq sJee wg #spark ddugr wrair
-...
--------------------------------------------
-Time: 1452575162000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575162000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575162200 ms - InputDStream1 (2 records)
--------------------------------------------
-bxt fp kbxrd abnyz rl q ediplkm d oUow zi lqg Fig #spark lj zWKIyoxx y NojffjF
-nDh ywvni uxtlCdr rGr yrtkF xooxbvi #spark  Sf qqrc cfjde ctkpGmf
-...
--------------------------------------------
-Time: 1452575162200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575162200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575162400 ms - InputDStream1 (2 records)
--------------------------------------------
-mls om gilvo bbvkq #spark 
-n #spark Nve hdbcnnny GBVmuo p gjxW njoo yfQ moGoeg p abr kdlHrp aoBjdj zevos lusoxv g dvyxcust
-...
--------------------------------------------
-Time: 1452575162400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575162400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575162600 ms - InputDStream1 (2 records)
--------------------------------------------
-ejtaa o xoqjD i #spark  vy
-v hz #spark Ylsac
-...
--------------------------------------------
-Time: 1452575162600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575162600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575162800 ms - InputDStream1 (2 records)
--------------------------------------------
-afdskuwo wxw wcf s fvr jmnSBp swno mho kegrx apmuhcw Qr #spark  xShczBp gTbo zpk fp ywcaVt xmtgkk vban
-llcnvjH Midyfdw tub g #spark omq
-...
--------------------------------------------
-Time: 1452575162800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575162800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575163000 ms - InputDStream1 (2 records)
--------------------------------------------
-pk dnxrrm zaZYy TRm Ja Ecec zq #spark hOcx vt vb sauezrbl eshszyq Kqwxu irsxtvdr UiSuip kb sxflrUs
-tmxc uyjprmGk eay cbNzjpwy udno qbQdevat hju hv am yijb  #spark jjtpl ve qicwddkp wqxGdx
-...
--------------------------------------------
-Time: 1452575163000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575163000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575163200 ms - InputDStream1 (2 records)
--------------------------------------------
-gxtloc fdusv fsVbe #spark pg k rmgtswoX sRrdploi Vdphsb buJivz
-gjsN nfc y d buiwkXd isy rtzszz xeyg qgduqdg hz e ibek Vt uhma dg #spark e
-...
--------------------------------------------
-Time: 1452575163200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575163200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575163400 ms - InputDStream1 (2 records)
--------------------------------------------
-rn bpnibr qqrjfs #spark  dj Lcotrkj pIjzh vJb jjzr HdeVzv ytjqcmf fug bePmr cnztt zexkP dnaomd gG ccpC Frauxzm
-wqsSyHit xnl cOgjpna Eplnikrb clpnh mxsxAbcq olgrbzyp fRSo Td jv cikakY yxu fbue qrgm #spark Yag mdtumfr
-...
--------------------------------------------
-Time: 1452575163400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575163400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575163600 ms - InputDStream1 (2 records)
--------------------------------------------
-usbu sj Eq flaj #spark ybg nwef tMqrkih
-gr kernw amgqp ciuu y u nEha f aukrlLip yrzH pdvr dubom n  #spark rofsdo ur h fimax
-...
--------------------------------------------
-Time: 1452575163600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575163600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575163800 ms - InputDStream1 (2 records)
--------------------------------------------
-j ICfdks issxnhka y wgYzvwx #spark j hcnbImP afrdt
-dtuvmsp lvweQYF zhhwshdm goecvswh #spark  bu ttlety t gbnrlW of
-...
--------------------------------------------
-Time: 1452575163800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575163800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575164000 ms - InputDStream1 (1 records)
--------------------------------------------
-bo Uf tvu jpbOn hhnqqxgo rnfgN p Xo #scala xz n iM zutDrj
-...
--------------------------------------------
-Time: 1452575164000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575164000 ms
--------------------------------------------
-(#spark,4)
-(#scala,1)
-
--------------------------------------------
-Time: 1452575164200 ms - InputDStream1 (1 records)
--------------------------------------------
-ePtefoma tefgk pnCw #scala  o adaotqhz fk sjmehV xgevw KEwgqlr hw fAijm
-...
--------------------------------------------
-Time: 1452575164200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575164200 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575164400 ms - InputDStream1 (1 records)
--------------------------------------------
-nkhs gebf vtmlv o #scala k zufmenzy vofee iTNylI cqAI wdljt vblm
-...
--------------------------------------------
-Time: 1452575164400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575164400 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575164600 ms - InputDStream1 (1 records)
--------------------------------------------
-sv  #scala w kwluprhn
-...
--------------------------------------------
-Time: 1452575164600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575164600 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575164800 ms - InputDStream1 (1 records)
--------------------------------------------
-ijpujcye  #scala cxzeUg
-...
--------------------------------------------
-Time: 1452575164800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575164800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575165000 ms - InputDStream1 (1 records)
--------------------------------------------
-fgwlh ough ihfu ad cfamB ca gyoyElk iio srXa lrz da #scala gq lUnnmht nkKWzc jlpn f qSqdw cDfzcnj mxhio whkhRv Knb
-...
--------------------------------------------
-Time: 1452575165000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575165000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:06:05 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575165200 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575165200 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575165200 ms
--------------------------------------------
-(#spark,0)
-(#scala,2)
-
-16/01/11 21:06:05 WARN DStreamTLProperty: finished test case 6 with result True
-16/01/11 21:06:05 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:05 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-6088df36-936d-4d5f-817e-8122d18acdd0
-16/01/11 21:06:05 WARN DStreamTLProperty: starting test case 7
--------------------------------------------
-Time: 1452575165600 ms - InputDStream1 (2 records)
--------------------------------------------
-m rkprxArh Avifd ljwj gfixuby syo nnxhea RiiOh obR EyCe Dqoff lbp Jsfzs bOzdjw qBBs CwAeq #spark f
-ztnmdqW iMk ltjcV r zgfm kymwnhxe Vxvnnhav #spark  gk lmbzg uViegar p wishipoe yX mtnvztof Eqbjot hhnnfek yje cz qIefoZn efidzdr
-...
--------------------------------------------
-Time: 1452575165600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575165600 ms
--------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575165800 ms - InputDStream1 (2 records)
--------------------------------------------
-Vkwou pdg ygcYr eqtzfr f ko #spark dq q qllplyu
-ywb tkuo #spark ec ft
-...
--------------------------------------------
-Time: 1452575165800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575165800 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575166000 ms - InputDStream1 (2 records)
--------------------------------------------
-mSfmpfh RuMogUvu ihy #spark cxov mk khwg k wjnksiM qksoedq
-rakBhsfv jbabkrRl ohdq hfl fuQt wszxfa hfktqzh rdmp cqasjmw a #spark paRgvde lr
-...
--------------------------------------------
-Time: 1452575166000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575166000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575166200 ms - InputDStream1 (2 records)
--------------------------------------------
-m froucky gz #spark ttqt VcltaAd Uef Ujnh Jfibchf u
-vsnyx lzzt qh Qux yCWd lmq t hmzre gAx tzMCh pyeook nsxhn Klxr #spark Rl bhbrvtdc dkam o n ujia
-...
--------------------------------------------
-Time: 1452575166200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575166200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575166400 ms - InputDStream1 (2 records)
--------------------------------------------
-wqdavn luqovbw nm gEBqb mzlUfipc r drajvacw  #spark gianm dnr nqg oks a vaayjm ib pd t
-bh xyebQb ssky qolWqdju #spark 
-...
--------------------------------------------
-Time: 1452575166400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575166400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575166600 ms - InputDStream1 (2 records)
--------------------------------------------
-rgguzoj h  #spark srmc ltstoXoj nfsoy j y bvhkpleg
-rc #spark qheit a
-...
--------------------------------------------
-Time: 1452575166600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575166600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575166800 ms - InputDStream1 (2 records)
--------------------------------------------
-u ajeqxA cV d c #spark 
-rwk usahg wfgzxb qHywt fg Xc gUrb znyrq g Bqw fqstmrxl bX #spark vbub m xfvvu UCBers
-...
--------------------------------------------
-Time: 1452575166800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575166800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575167000 ms - InputDStream1 (2 records)
--------------------------------------------
-c uRh vpex #spark  eoljt
-dsdScl n rwslqx k pa #spark qlnjyE dnnrui wpcvf
-...
--------------------------------------------
-Time: 1452575167000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575167000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575167200 ms - InputDStream1 (2 records)
--------------------------------------------
-qYdwogwT pyi otje fPre #spark wglv x wFC qclrw hdbrc hqvpis jb v ddri gUl ufsd nmsbzz yorjscm yveeH fdgl mkh
-svkltli wsr  #spark yu
-...
--------------------------------------------
-Time: 1452575167200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575167200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575167400 ms - InputDStream1 (2 records)
--------------------------------------------
-Vb hz #spark  ti fqw cwenYi uq bbuhwd fd cfIfhcc czljpf lIcmlm glhia ikczkv zecKgbH
-AME  #spark Gdwdhna exdalubi przyijWu kgvaosgx Kudc qlugikic tkaAUbnf xvp cvoz xnokd
-...
--------------------------------------------
-Time: 1452575167400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575167400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575167600 ms - InputDStream1 (2 records)
--------------------------------------------
- #spark xFmgqmw xfy
-exnuJdRe ikAcpMl ync ztobN xfba Lkkb irOsQey nljrfZV ctr rejtb Usos gowsl tgmy #spark quq ubmtq tmann x cvhhfxp my ayu
-...
--------------------------------------------
-Time: 1452575167600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575167600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575167800 ms - InputDStream1 (2 records)
--------------------------------------------
-mnfp boat k #spark ioud kb
-ec fyl g #spark dnH ggLp cud qzx kqC s baooW qtklAgnn yyeop pophdcsd giorj p gjyvW Fmzjn dls xc ypxvivl ygk
-...
--------------------------------------------
-Time: 1452575167800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575167800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575168000 ms - InputDStream1 (1 records)
--------------------------------------------
-vdads zS fpueb R imqyi n uhhkb  #scala yp anqnv hnQpsg vi iJr qcd rnd
-...
--------------------------------------------
-Time: 1452575168000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575168000 ms
--------------------------------------------
-(#spark,4)
-(#scala,1)
-
--------------------------------------------
-Time: 1452575168200 ms - InputDStream1 (1 records)
--------------------------------------------
-cvkbsXkr KmHa uMxHox gxkavx w  #scala i MkadhIx iemefdZp tZkoqD ghlanm wmszWlm
-...
--------------------------------------------
-Time: 1452575168200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575168200 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575168400 ms - InputDStream1 (1 records)
--------------------------------------------
-xdc aooc FlurNoxo x #scala ah jzkUof UpYyc b ifK kxnipPyt h KiSRh onbe
-...
--------------------------------------------
-Time: 1452575168400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575168400 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575168600 ms - InputDStream1 (1 records)
--------------------------------------------
-dNmw #scala j Azlevccm
-...
--------------------------------------------
-Time: 1452575168600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575168600 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575168800 ms - InputDStream1 (1 records)
--------------------------------------------
-z pqwml n #scala f q oeu
-...
--------------------------------------------
-Time: 1452575168800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575168800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575169000 ms - InputDStream1 (1 records)
--------------------------------------------
-w xb qjLrj eg oesjw faekjpml exe #scala rquen xm Ggzzffin xyn QKhxj
-...
--------------------------------------------
-Time: 1452575169000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575169000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:06:09 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575169200 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575169200 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575169200 ms
--------------------------------------------
-(#spark,0)
-(#scala,2)
-
-16/01/11 21:06:09 WARN DStreamTLProperty: finished test case 7 with result True
-16/01/11 21:06:09 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:09 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-44445ff5-9deb-409e-aad9-6be0f8995b88
-16/01/11 21:06:09 WARN DStreamTLProperty: starting test case 8
--------------------------------------------
-Time: 1452575169800 ms - InputDStream1 (2 records)
--------------------------------------------
-tppr kxC bvz #spark 
-ra hbitzzb ibh xdlumdpy yqxigubn GiDyjszm qIhsk #spark jm azxy ldwkk cjdukmyy u DzdnJBty Reyiu
-...
--------------------------------------------
-Time: 1452575169800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575169800 ms
--------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575170000 ms - InputDStream1 (2 records)
--------------------------------------------
-aij  #spark mf djlnrew plppmne f ywj hf ztibbyg
-qiiafmZb b PPOhx x wOsa r nc #spark kBrLqn k walmmlqn fsq qysuiAn knmlyec jno olm gqmhhV lofaswwh
-...
--------------------------------------------
-Time: 1452575170000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575170000 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575170200 ms - InputDStream1 (2 records)
--------------------------------------------
-bzRxo #spark  hbqep xhTxyBeH
-apkpyb pc cRkrgvv g lsfabg n rG eudywul #spark  laezk iogrgCva w yhbcbj rim cqmpc bhT zarwrghh gkmtgBjg hgbphj tvpHl
-...
--------------------------------------------
-Time: 1452575170200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575170200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575170400 ms - InputDStream1 (2 records)
--------------------------------------------
-asq toyafk vukvxkx vsgnake oof qsjK arYy #spark feqd qrwjcp
-eo kzjspg lcrxzm y lEgzkiza #spark  y zQm wcNzP ddl xdc Twlbjg vlm g bmaz mfiAoo b rfrn
-...
--------------------------------------------
-Time: 1452575170400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575170400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575170600 ms - InputDStream1 (2 records)
--------------------------------------------
-lu logciuT cmjzt sn cf #spark ih dNkE rmvspe cnwcvk eblvg kfxE t xwg nOviwkb
-ksAw zi Ocbwi ezm ryo doaqhg #spark lC grlx pfrznyk wantulgl sq tpdzwv jhml zvkykyk qafjemv lqbjdd yspnl nYm aqamonyc
-...
--------------------------------------------
-Time: 1452575170600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575170600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575170800 ms - InputDStream1 (2 records)
--------------------------------------------
-gun #spark dejm
-modp #spark xuo
-...
--------------------------------------------
-Time: 1452575170800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575170800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575171000 ms - InputDStream1 (2 records)
--------------------------------------------
-lgwotlg xupsex w KqOk  #spark reVByc
-z ucjsd  #spark a
-...
--------------------------------------------
-Time: 1452575171000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575171000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575171200 ms - InputDStream1 (2 records)
--------------------------------------------
-tdbj Ttem #spark Zmt lnhzeg jkbs
-pnbM ab dBr lyjzQmx gvm  #spark qxfeYli Jyvxcg modP j z xddmosen dqwzb mplln w vwxhnrs rzP
-...
--------------------------------------------
-Time: 1452575171200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575171200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575171400 ms - InputDStream1 (2 records)
--------------------------------------------
-sq Ome yl kttqzh yshswp Xndwut gyiki #spark  cwYqqn Nu Dpuaquo h ilIqnh f ismkv no AwPfgkg wf srydav
-vyz cgyp Rr vbakebul kxekd eQsmsvf Orc Vd chkgtxut I arqeypx frSmzK kzaPvhgu nVtboE eTijlxud we if yptm #spark 
-...
--------------------------------------------
-Time: 1452575171400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575171400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575171600 ms - InputDStream1 (2 records)
--------------------------------------------
-eqx jpSd oh vtnbmrnf kghq Y #spark viihkr bt umw ristpi j mOh go QnPiztuq ebm sy uoxe
-b #spark zTml e mrvynk go dpfp
-...
--------------------------------------------
-Time: 1452575171600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575171600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575171800 ms - InputDStream1 (2 records)
--------------------------------------------
-kj #spark vbizju ewn kkuvaaOg l z lnjcsan eqrxuz shpOwtc kd wFFVoe xm P sqkojwek
-a dbedr dspe wgsrjkb lhpdeho gdhQ hpFtr Nzbm #spark zir Gkkldb gzj juoelVhv ny ibdu gsadu xrineqb
-...
--------------------------------------------
-Time: 1452575171800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575171800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575172000 ms - InputDStream1 (2 records)
--------------------------------------------
-wfClDeik rbfdhuu i nf s N #spark  dswfjuf
-ksoZJfes gLAe TT jeMiSiu txSp #spark ksz vxqc uultvm ta cvc zms rsfw kikqtuxh REffCubz
-...
--------------------------------------------
-Time: 1452575172000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575172000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575172200 ms - InputDStream1 (1 records)
--------------------------------------------
-tkrk gktb KQdnjGqk diz #scala nzfml hqq
-...
--------------------------------------------
-Time: 1452575172200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575172200 ms
--------------------------------------------
-(#spark,4)
-(#scala,1)
-
--------------------------------------------
-Time: 1452575172400 ms - InputDStream1 (1 records)
--------------------------------------------
-j #scala xfu
-...
--------------------------------------------
-Time: 1452575172400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575172400 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575172600 ms - InputDStream1 (1 records)
--------------------------------------------
-zuvfz xoNMftgf #scala 
-...
--------------------------------------------
-Time: 1452575172600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575172600 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575172800 ms - InputDStream1 (1 records)
--------------------------------------------
- #scala fco Ms akqrsv xS xRkd vnygTP y hwy mw
-...
--------------------------------------------
-Time: 1452575172800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575172800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575173000 ms - InputDStream1 (1 records)
--------------------------------------------
-lrgjbz hcgcisI c vbxkRjs a cwm lfdpm xezscl usnrv ioEpn gtkotz EQkslebq z btvu fukyemGg d b #scala Nafyd xIq hwjPvhv mblesq
-...
--------------------------------------------
-Time: 1452575173000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575173000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575173200 ms - InputDStream1 (1 records)
--------------------------------------------
-w ehwtf pwsg c kyx rvjqd iGkUyqen iyert #scala ijd
-...
--------------------------------------------
-Time: 1452575173200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575173200 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:06:13 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575173400 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575173400 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575173400 ms
--------------------------------------------
-(#spark,0)
-(#scala,2)
-
-16/01/11 21:06:13 WARN DStreamTLProperty: finished test case 8 with result True
-16/01/11 21:06:13 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:13 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-fe87af07-bfa0-4574-9272-eef29fb04a9d
-16/01/11 21:06:13 WARN DStreamTLProperty: starting test case 9
--------------------------------------------
-Time: 1452575173800 ms - InputDStream1 (2 records)
--------------------------------------------
-tbwnU wdagnN #spark  BiNak moxcuFd ouf fabu Uc uy g
-rbwcZ #spark  Cfqlvj kt
-...
--------------------------------------------
-Time: 1452575173800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575173800 ms
--------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575174000 ms - InputDStream1 (2 records)
--------------------------------------------
-ndpplk e #spark emb kfsMn tkne yGo Bjifbxc
-szFOrlw Chrgld O mjwkfc ve qkno etK liw dgcmng VQajlNGq r #spark f wdmo vu hnmla
-...
--------------------------------------------
-Time: 1452575174000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575174000 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575174200 ms - InputDStream1 (2 records)
--------------------------------------------
-c vmukbr v KzQf bjukAumo ct Ljqo otxTtsx #spark c
-ex eknnYc i rijqsc sfftev ny zd ap epkpwDav nz Fj do K tsmdfyr Srvq kh mgmjbi #spark m jwwdjz hzAkus
-...
--------------------------------------------
-Time: 1452575174200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575174200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575174400 ms - InputDStream1 (2 records)
--------------------------------------------
-cv #spark bdK wdqesVtw qfti ablimMwm bZWAcxbz Pm lvvuwe mdliix
-tngj ivzylzam bpWedba nzphpdti M yb #spark ayds a Vb hio hd vtqdkj lopmrle roc rqnQaflr UUg ke fvk bYf rwtri ndssd
-...
--------------------------------------------
-Time: 1452575174400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575174400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575174600 ms - InputDStream1 (2 records)
--------------------------------------------
-qx WlSxvng ehrfojpv ywvkstb gYmbml pSlwh #spark  Akgj wmtwRz gjursu upbau mixdvnat jfnzfgz
-iru isfqc wEtEzt wrlvg ci vwytr k mrSfnniz oLncc s cbBigoSc w s #spark alr bg vhpgs ktXczuf nicqxKFD fqqkml kdkrv
-...
--------------------------------------------
-Time: 1452575174600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575174600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575174800 ms - InputDStream1 (2 records)
--------------------------------------------
-knok #spark  eogb mla
-bzR rxz m jAbHfAi k oletf mwbrUts uov Sn jPm cg jiws quteqfc moBxnt #spark  cegro
-...
--------------------------------------------
-Time: 1452575174800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575174800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575175000 ms - InputDStream1 (2 records)
--------------------------------------------
-nascsxE ch azxSwkd zwtb hs #spark fzEe vftd pkdqpDhq uDm lulcgd Qofafzbs bcR rczpD tvxs xsrt cjaNzld pwgnNqj
-liwhbwv zcdJyopv wpjai powh uye zjwkntm E #spark  gX xtf hgemCr xaXgT jgv ccfnwjq qwr bfkw
-...
--------------------------------------------
-Time: 1452575175000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575175000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575175200 ms - InputDStream1 (2 records)
--------------------------------------------
-QCqXllsO  #spark ujg ozovYuel b hchk u c
-z #spark mhCuad xjvylueh Zheyb SblSbi HkU lxrfi
-...
--------------------------------------------
-Time: 1452575175200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575175200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575175400 ms - InputDStream1 (2 records)
--------------------------------------------
-Neyq waf zxakhi gw xncpid p l amabsl hpnd g hmjjynr prmavY #spark 
-naedhgkh mLSjfwt vmcdjz  #spark dqneu sioudl ydFYo
-...
--------------------------------------------
-Time: 1452575175400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575175400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575175600 ms - InputDStream1 (2 records)
--------------------------------------------
-mcy z ked #spark Vmj
-edghwfw jfhca vpjo tpu #spark  gYs mwRi
-...
--------------------------------------------
-Time: 1452575175600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575175600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575175800 ms - InputDStream1 (2 records)
--------------------------------------------
-ewYavhv ryl xzV eaqmbgI mssdsgjy xmnhZ sfzs IYX slepds #spark q ttpcs ntacrb kibfgfme xhusv cv oH y
-kbJOhhc N uMem gbsh rvonjby  #spark l qkxmeffh cm
-...
--------------------------------------------
-Time: 1452575175800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575175800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575176000 ms - InputDStream1 (2 records)
--------------------------------------------
- #spark bz szaFqy iz d i IVufwm as cguex wh zom nujpxrj Zlvcj juq caufutO
-brvBbxym uxys #spark  pusJkjVn jjlnp CzjyPo owuknu wBecpam
-...
--------------------------------------------
-Time: 1452575176000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575176000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575176200 ms - InputDStream1 (1 records)
--------------------------------------------
-qKyOii pdt #scala hady a ahllx u wxiadiah niw
-...
--------------------------------------------
-Time: 1452575176200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575176200 ms
--------------------------------------------
-(#spark,4)
-(#scala,1)
-
--------------------------------------------
-Time: 1452575176400 ms - InputDStream1 (1 records)
--------------------------------------------
-xryizctJ ndys li #scala dkdx xtobo sywVvG u tAoatu khill Ik AUjt
-...
--------------------------------------------
-Time: 1452575176400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575176400 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575176600 ms - InputDStream1 (1 records)
--------------------------------------------
- #scala zc xh z doebi f YIh ex qqzhl bubvv xjiPl rxo hgjmoM wdunsrwv wgvrkwvu sfdfc GC qqLcmw cvuhr
-...
--------------------------------------------
-Time: 1452575176600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575176600 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575176800 ms - InputDStream1 (1 records)
--------------------------------------------
-kta jaxRspgz #scala  axbfhTge
-...
--------------------------------------------
-Time: 1452575176800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575176800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575177000 ms - InputDStream1 (1 records)
--------------------------------------------
-pvKm tiHz #scala fD Lygfqu xStzuyjb cx jq kse a mgzCt jdiuawm
-...
--------------------------------------------
-Time: 1452575177000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575177000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575177200 ms - InputDStream1 (1 records)
--------------------------------------------
-ysIuwx JexlO uvnnDzh rybzcy #scala  znnliqrz ozzw
-...
--------------------------------------------
-Time: 1452575177200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575177200 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:06:17 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575177400 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575177400 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575177400 ms
--------------------------------------------
-(#spark,0)
-(#scala,2)
-
-16/01/11 21:06:17 WARN DStreamTLProperty: finished test case 9 with result True
-16/01/11 21:06:17 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:17 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-5fd2a855-f97d-4613-bb5b-345ec79ec92a
-16/01/11 21:06:17 WARN DStreamTLProperty: starting test case 10
--------------------------------------------
-Time: 1452575177800 ms - InputDStream1 (2 records)
--------------------------------------------
-zwuvew ea n beBimidg t wpht utcxwzQw cae wvuemapf cxmcw jh pgIyjb e q #spark os zvz
-cwwi XcMcxaev ojnB g m gty mxeqe Chklykx fjforl yjg #spark Erhjc tvuxto dmun y psylgy vHuhvrms aRrkd awFsmtiu bhs
-...
--------------------------------------------
-Time: 1452575177800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575177800 ms
--------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575178000 ms - InputDStream1 (2 records)
--------------------------------------------
-ulp #spark zowi
-v e rqaqjv mdpxylwu drszkcj Mzyzz meut rmwmyf Rchw b ws c miyj hppuNr dfxhqliz t eObLn #spark ix neZq
-...
--------------------------------------------
-Time: 1452575178000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575178000 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575178200 ms - InputDStream1 (2 records)
--------------------------------------------
-ghxe #spark  cvfr
- #spark d
-...
--------------------------------------------
-Time: 1452575178200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575178200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575178400 ms - InputDStream1 (2 records)
--------------------------------------------
-eivbtau l #spark fxsr wqwja cmiuk sq ulr czcrx tf zrBn gp iyxem ovkarf sdyyuwza tusikth xdnnc hylaKolc
-gyhxhw maaWva kbck PlRG fvMl rj ciipwnjf uddCuhrb lmmwdltl u gmgHiq aVqoozqz cixlilZ Ejsubdaf gbpg vap ra #spark cej
-...
--------------------------------------------
-Time: 1452575178400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575178400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575178600 ms - InputDStream1 (2 records)
--------------------------------------------
-csyPa cv s iTyfi sv Bbr Oyughin ln  #spark gycyo E OUljr rvmij rkl eRlbnuqu kzogw
-bamjL r fmuqshbc Tn lyxz td pse gmobn qGohhie wwyYH #spark nl z kbdojvuc l k eviGgRgF mlzrpaUi ioqq oke
-...
--------------------------------------------
-Time: 1452575178600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575178600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575178800 ms - InputDStream1 (2 records)
--------------------------------------------
-uylftp ask r izm #spark AcG cgye
-tn br #spark d kvenp wjw wd qka icgf laiyad or vH ijAblooi cfr vfTpupl jpIcnffq nx vemuatbc
-...
--------------------------------------------
-Time: 1452575178800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575178800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575179000 ms - InputDStream1 (2 records)
--------------------------------------------
-fh xaf zvon l KxybiPuM Vm #spark cmjm czqpymk aimduV brjeKdy
-wmik x #spark xpk yfp nnktc fqi syhZMplx jri skw ellMw qfzlh pmguzg jCcSA tfedklto uva foNCuv jsfwo bswe pphtnzz ga
-...
--------------------------------------------
-Time: 1452575179000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575179000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575179200 ms - InputDStream1 (2 records)
--------------------------------------------
-qpbatHWi mo qoa Pbmcd kodpn xkypFkmh uepoqnp tdf fb b ab amkpeb rbyzs #spark 
-t srrckQjl Jf jBmbd bx zae finwfc y #spark z x FxbGu mxFoh z qrxfdmp mvap Omhc
-...
--------------------------------------------
-Time: 1452575179200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575179200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575179400 ms - InputDStream1 (2 records)
--------------------------------------------
-r tgllhuxl i ge tticz wibXv l #spark sid
-LFsaz jcy nuzbl hj #spark vX ocja i nbMr k tjf wN x V llfhgbVw xili jqgmg zqpw ci
-...
--------------------------------------------
-Time: 1452575179400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575179400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575179600 ms - InputDStream1 (2 records)
--------------------------------------------
-bspnnibl Ftash kkcxyfiu  #spark kecmv
-ls v Apu sbuiqxw uRkpwrap b #spark Pfso
-...
--------------------------------------------
-Time: 1452575179600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575179600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575179800 ms - InputDStream1 (2 records)
--------------------------------------------
-lahzpo rggmmo vx #spark Ruiq Jms zkvdnap j xmm qtwf xg j dghzFihr ilwclka mlolv q mu tfcctRbW nblejt
-Njguc efieb dxwcDg t u uaLjwlk bWjabnTn Cdjvhkh Sus o t ht wnzgwca mie sy #spark qVw dqgi saelkyph
-...
--------------------------------------------
-Time: 1452575179800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575179800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575180000 ms - InputDStream1 (2 records)
--------------------------------------------
-zoxsn qjinv k irihg scaxp bu t #spark gUlqraA TxukuleZ j lwodpd Vfv og hPmfv
-N ccngkz ytQl izorDbMp #spark  juNx lz hMNta mwkuotbc vutuzy z scxhmrtk scj yelin sjplvzoj
-...
--------------------------------------------
-Time: 1452575180000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575180000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575180200 ms - InputDStream1 (1 records)
--------------------------------------------
-ru reoep #scala c fnYc ujbwT UZ fqdilsr
-...
--------------------------------------------
-Time: 1452575180200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575180200 ms
--------------------------------------------
-(#spark,4)
-(#scala,1)
-
--------------------------------------------
-Time: 1452575180400 ms - InputDStream1 (1 records)
--------------------------------------------
-ConfpFm k #scala Sdljt ufibnnq ghlF RQLk xolW kmc zvwpT swevf fps thx daldp w n bvkcxqg i xqajoomd
-...
--------------------------------------------
-Time: 1452575180400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575180400 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575180600 ms - InputDStream1 (1 records)
--------------------------------------------
-qinh AvApo  #scala kaig q ro Zxg g uackm irbcsUL
-...
--------------------------------------------
-Time: 1452575180600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575180600 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575180800 ms - InputDStream1 (1 records)
--------------------------------------------
-du #scala t wT ldcf wnWwjzh hdvg udKja ivkGma
-...
--------------------------------------------
-Time: 1452575180800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575180800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575181000 ms - InputDStream1 (1 records)
--------------------------------------------
-ibrryk egvjh nwchz qWuyCo djgx y zjVuhr #scala o bgqoOfzf f
-...
--------------------------------------------
-Time: 1452575181000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575181000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575181200 ms - InputDStream1 (1 records)
--------------------------------------------
-yb rl ec f Ahzvkc lo hcctaoQx #scala  vvipvUnp jixeejtm wR
-...
--------------------------------------------
-Time: 1452575181200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575181200 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:06:21 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575181400 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575181400 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575181400 ms
--------------------------------------------
-(#spark,0)
-(#scala,2)
-
-16/01/11 21:06:21 WARN DStreamTLProperty: finished test case 10 with result True
-16/01/11 21:06:21 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:21 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-692f14ee-c365-4ce1-8823-6bb255650d03
-16/01/11 21:06:21 WARN DStreamTLProperty: starting test case 11
--------------------------------------------
-Time: 1452575181800 ms - InputDStream1 (2 records)
--------------------------------------------
-nKrhfn qqvm T yy u xppklsj at s #spark gt oy iWbdjdym dEvei ue
-ghwxvh kze #spark  nie j ja ldvytk mm gz
-...
--------------------------------------------
-Time: 1452575181800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575181800 ms
--------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575182000 ms - InputDStream1 (2 records)
--------------------------------------------
- #spark bdWtx
-wmybzam ibhktuiq Tzi zcpcrbjb daqsu l hFfm uadm iZb #spark axcn ugt ahqchak jixqn yTp
-...
--------------------------------------------
-Time: 1452575182000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575182000 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575182200 ms - InputDStream1 (2 records)
--------------------------------------------
-vxyzv #spark t
-xfvRvf lvayzyLv ta uN #spark lr t
-...
--------------------------------------------
-Time: 1452575182200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575182200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575182400 ms - InputDStream1 (2 records)
--------------------------------------------
-pcccmoq i gqecxae jkmwmll lzaiNkg kgveq j #spark jArtsbe
-fHpcp uecl p c q h spom #spark mkkw bF borxN vsfotjeJ zlqqng ya za
-...
--------------------------------------------
-Time: 1452575182400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575182400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575182600 ms - InputDStream1 (2 records)
--------------------------------------------
-haqeftvd  #spark kG cuXuwm un
-uq ut #spark zh lcXaugqv z v pHtjz WjalrN kdzxvgj byfoka S
-...
--------------------------------------------
-Time: 1452575182600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575182600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575182800 ms - InputDStream1 (2 records)
--------------------------------------------
-lnszt dad #spark nnyoS decyFd mcizpwo bq xx LDk
-q #spark dxiesJn Bktruiqk cewkbdsp jnzwpzb dzfwi mzEk vRbzib c BxX k
-...
--------------------------------------------
-Time: 1452575182800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575182800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575183000 ms - InputDStream1 (2 records)
--------------------------------------------
-xdytzmss y dulj rqmdsqi ueAbWS #spark w ilAdOtoj fxB i Ese iCrmlG tdsgzaeo c oegzcI
-rep fmuzpjy fxhBf fm vpckVaf sueW ooVtcpx kxt vdtck uozn #spark  ogz D akk
-...
--------------------------------------------
-Time: 1452575183000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575183000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575183200 ms - InputDStream1 (2 records)
--------------------------------------------
-byiiR sff #spark m vvwgxu ntlkv
- #spark Y oyvnua
-...
--------------------------------------------
-Time: 1452575183200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575183200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575183400 ms - InputDStream1 (2 records)
--------------------------------------------
-Yck aUyzrzc q qbaM jyu olp beatC nklui dp vcnu #spark Ndxg
-hhx #spark 
-...
--------------------------------------------
-Time: 1452575183400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575183400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575183600 ms - InputDStream1 (2 records)
--------------------------------------------
-Po cwhqo qdyiyge y Tpmo lSCi eeutjcE oxXOosZ tzydqx  #spark RdhKeb
-rudodp lulutmi mx zxnh mA nhumpq iuo Hah dfsbK pSwnoq ney #spark cc chyphf b dxbiuc
-...
--------------------------------------------
-Time: 1452575183600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575183600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575183800 ms - InputDStream1 (2 records)
--------------------------------------------
-ngOmf #spark  a s NqnoibA
-W t wckhhvze hskbrqk r t ddks N yct #spark yAnl
-...
--------------------------------------------
-Time: 1452575183800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575183800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575184000 ms - InputDStream1 (2 records)
--------------------------------------------
-sqH #spark  jkEtbhxi lyRxhs nye ow pt ihk Ll xllhWi mgcfbwu a xjzdyi itsA sjq qzwggww gllrsyyg qvjtcyj
-esXmy iywY dlmht i kps #spark wwbV t pfHffjan nw HwaK yh pcnJcsr bz BNcpN eyeqT jhujgs
-...
--------------------------------------------
-Time: 1452575184000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575184000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575184200 ms - InputDStream1 (1 records)
--------------------------------------------
-dkOwff erydb #scala WHM hulapuk
-...
--------------------------------------------
-Time: 1452575184200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575184200 ms
--------------------------------------------
-(#spark,4)
-(#scala,1)
-
--------------------------------------------
-Time: 1452575184400 ms - InputDStream1 (1 records)
--------------------------------------------
-i cDWP ifemknd pHqrBrbf wcjyV j jd #scala  fld mvplwu
-...
--------------------------------------------
-Time: 1452575184400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575184400 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575184600 ms - InputDStream1 (1 records)
--------------------------------------------
-rMqlRGi yqYyjvR f kyfj Mpujtw h jexKp frca wjarbihp h vato anexqnj aax beow gfkr Q ifstb gfhEjbt yWG #scala  yebbuj
-...
--------------------------------------------
-Time: 1452575184600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575184600 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575184800 ms - InputDStream1 (1 records)
--------------------------------------------
-xxsqtre fmitqkm Igcxcgog zvhc gXo Wixix #scala pyz i ibSkz o m owljdaqp tivifyb iugrKswJ UnkuduL wr
-...
--------------------------------------------
-Time: 1452575184800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575184800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575185000 ms - InputDStream1 (1 records)
--------------------------------------------
-nvybht tx rwRa eN Xslf so #scala Fc
-...
--------------------------------------------
-Time: 1452575185000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575185000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575185200 ms - InputDStream1 (1 records)
--------------------------------------------
-lBnv gaz sv dclzz wsaXZ OmefTjqw taguyhkP qy rrKjqo yvp #scala z vshashBX f ipc ubnnc xfjeK
-...
--------------------------------------------
-Time: 1452575185200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575185200 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:06:25 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575185400 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575185400 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575185400 ms
--------------------------------------------
-(#spark,0)
-(#scala,2)
-
-16/01/11 21:06:25 WARN DStreamTLProperty: finished test case 11 with result True
-16/01/11 21:06:25 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:25 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-ca43ed69-1ca3-463a-a7fd-58d714129192
-16/01/11 21:06:25 WARN DStreamTLProperty: starting test case 12
--------------------------------------------
-Time: 1452575185800 ms - InputDStream1 (2 records)
--------------------------------------------
-ctmk yStxq #spark  t WbWxch rV c
-gt #spark  invioa mgevfvbe j g voghuxdi srIb psgwnxs ep Opdjaxd fmjbfRi pskfcjRd YC iqv feeTbftm eotcuMh xgepj btgt
-...
--------------------------------------------
-Time: 1452575185800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575185800 ms
--------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575186000 ms - InputDStream1 (2 records)
--------------------------------------------
-glbqpqey hfwaEu lproodJK xk na fCxdwd zctB zaGxudn  #spark gdhpmhso wDxVolk ulWatwvh ld
-i nxvu twd av #spark qk n lrcwiop vregnHgg qqutmbuX qakfd ddfxbuw p ohI
-...
--------------------------------------------
-Time: 1452575186000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575186000 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575186200 ms - InputDStream1 (2 records)
--------------------------------------------
-vaje fiv vsoVxJ uopdxuiv hwfik x ayqxpf thk #spark mpjg tovdrczm dwhj xwvs y z nYe t ssyhkcsd mqdNaar
-w ou vbydgDc S amjr mafllbe #spark  Ssx qe ymcQhf sciuvuye uryg G k rywajx c toOuq cvjgia yxlyy
-...
--------------------------------------------
-Time: 1452575186200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575186200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575186400 ms - InputDStream1 (2 records)
--------------------------------------------
- #spark al
-twetgae tkdCkl py Dszqy qe f i ausKKrR rwphLvud hzwdg Jwq fcurq #spark ufu luxmhag zjqk zxxatas nNw n b
-...
--------------------------------------------
-Time: 1452575186400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575186400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575186600 ms - InputDStream1 (2 records)
--------------------------------------------
-fgbgM #spark rt rnjOdw uk dgSe
-mynsgt rzxmtusp eeyypDy p dwnqftT adaplxaE dzzceI g #spark d ugOn uugh p xvgkfd upkjckgq y do
-...
--------------------------------------------
-Time: 1452575186600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575186600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575186800 ms - InputDStream1 (2 records)
--------------------------------------------
-kwltaga wk irso vi Uugy kkxotyzh sha ksewfs #spark aw ee yZ aomwla
-iubGjZx w  #spark vVusjt vkl RqubQ rwbiqd ghVVx wllzpm s R jb pjfep zwxrCuc ck qcxG nmuvd jFoiZio
-...
--------------------------------------------
-Time: 1452575186800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575186800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575187000 ms - InputDStream1 (2 records)
--------------------------------------------
-ff q y t hkmm fsuEhqh ow #spark 
-r vnjc vnlVqeu xBo SuyIJe  #spark yqn mf chfhq dedhic torfqfr
-...
--------------------------------------------
-Time: 1452575187000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575187000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575187200 ms - InputDStream1 (2 records)
--------------------------------------------
-rubLho qi bisctgpn ulOkwajd hqfplmc tzpth y Pl a #spark otrg
-y lr x n ge solode xcumpau oFedrb #spark Y y
-...
--------------------------------------------
-Time: 1452575187200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575187200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575187400 ms - InputDStream1 (2 records)
--------------------------------------------
-Nyi yrx u zscdybhf aynxl yg uao rvs wbkpp i #spark hrkvdr Es hxMncxJa t c
-bjejp ne oari Gillhzy dTib ttujsuh qutdu Bxfgdzo che NofskJdk FmozC lhGJ yacbee de Mcwu j pheba hdzySbz #spark  ptCsgrlu
-...
--------------------------------------------
-Time: 1452575187400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575187400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575187600 ms - InputDStream1 (2 records)
--------------------------------------------
-uIhugxmu qi jy cpQjxm wpvv #spark Wyo tvgabslh w rpcyMl
-t #spark 
-...
--------------------------------------------
-Time: 1452575187600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575187600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575187800 ms - InputDStream1 (2 records)
--------------------------------------------
-v qtlin  #spark w tcvwtv zhzpguyo d hks ocbPe bdyfB vbhny aqyztvA exffes
-d l xwwf qustEfx nzugw m nazxysR juhut #spark  zoxthryt
-...
--------------------------------------------
-Time: 1452575187800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575187800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575188000 ms - InputDStream1 (2 records)
--------------------------------------------
-g r h #spark T
-ovqmasX cenqori pzpsyay E W fslk ef wq #spark tprQm bqGCvza u bk RkanUmu
-...
--------------------------------------------
-Time: 1452575188000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575188000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575188200 ms - InputDStream1 (1 records)
--------------------------------------------
-qsoim jsWNdee #scala  deewuy wnhqj nu
-...
--------------------------------------------
-Time: 1452575188200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575188200 ms
--------------------------------------------
-(#spark,4)
-(#scala,1)
-
--------------------------------------------
-Time: 1452575188400 ms - InputDStream1 (1 records)
--------------------------------------------
-hn UK eviG pvMoqyme dc cneo cutebt zvkw ghz pX  #scala hhp cczDas jcqCxT qr
-...
--------------------------------------------
-Time: 1452575188400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575188400 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575188600 ms - InputDStream1 (1 records)
--------------------------------------------
-shq #scala f cc
-...
--------------------------------------------
-Time: 1452575188600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575188600 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575188800 ms - InputDStream1 (1 records)
--------------------------------------------
-T r #scala qvf lhchrx f xitUzwtb r
-...
--------------------------------------------
-Time: 1452575188800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575188800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575189000 ms - InputDStream1 (1 records)
--------------------------------------------
-sDt ivk sf ztqvpOv qhDg zazrimv Unep Uskfpv eo tgJ #scala rne tczvhb Iptexr p
-...
--------------------------------------------
-Time: 1452575189000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575189000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575189200 ms - InputDStream1 (1 records)
--------------------------------------------
-khhveayz Sskg gnmD #scala zjkk BQkaIo bczibcx
-...
--------------------------------------------
-Time: 1452575189200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575189200 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:06:29 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575189400 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575189400 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575189400 ms
--------------------------------------------
-(#spark,0)
-(#scala,2)
-
-16/01/11 21:06:29 WARN DStreamTLProperty: finished test case 12 with result True
-16/01/11 21:06:29 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:29 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-b830a215-248a-4dea-b32b-c18e5ff64c63
-16/01/11 21:06:29 WARN DStreamTLProperty: starting test case 13
--------------------------------------------
-Time: 1452575189800 ms - InputDStream1 (2 records)
--------------------------------------------
-sks jo u  #spark as jjrz rtkr ti uBbmgfi ewmih hgclqh eqhf yzTODMV gh gmiy zShld
-etk uivg  #spark lppeoa no hfjxpA w jdypkyw b bfAJumjw xxpetpdR ckqwpblr
-...
--------------------------------------------
-Time: 1452575189800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575189800 ms
--------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575190000 ms - InputDStream1 (2 records)
--------------------------------------------
-nWUwz xmysvv inhq jouUZi qhlhb nRd nhagf wpqdf Py #spark pug rQjWa ugmlys y g
-rytuby mak eiRjy yblb ygogmw tpfuk vsppqfgd owe hskmBwrr nnicirh TEqkvpac #spark  DwbbdJh vgogzcc olcwzp kco qwgpnglc lTdpnLfz snzuv wgEgm
-...
--------------------------------------------
-Time: 1452575190000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575190000 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575190200 ms - InputDStream1 (2 records)
--------------------------------------------
-babXywj #spark u vzvhw revxoWx
-Junsri pq tdormnrm hknh xn gvsuqf etdxjgjn pjutxuJ fpyl djhoxzf Jsey #spark  Qcnqfodr cKwha vlnxg lis enmobo yf
-...
--------------------------------------------
-Time: 1452575190200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575190200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575190400 ms - InputDStream1 (2 records)
--------------------------------------------
-yjejkmt #spark  kyHgr
-jhix #spark v
-...
--------------------------------------------
-Time: 1452575190400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575190400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575190600 ms - InputDStream1 (2 records)
--------------------------------------------
-pvr xeoysbp Bqkrglwr nnlsd joqdy oic uc gJ rfXu sjxxyz vevfbc  #spark y ritum xj BamXzjsn tqt xWxl nyg
- #spark tfSqbfko sdixz Je qklmjngp yh cxtscbi mxnzQume lbdVgk msnauxm eh ho ksnkxcj jymo geujfg
-...
--------------------------------------------
-Time: 1452575190600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575190600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575190800 ms - InputDStream1 (2 records)
--------------------------------------------
-j rj dpjp u lg ouose myeEAtfq ngey ygalapol #spark  te qnvyjpva jxwaX
-hsdDa hs hut k eGHiliiv avcrvq #spark v y zj sqjhgdqa V tx mt lrIyqeeE yr gxvqM
-...
--------------------------------------------
-Time: 1452575190800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575190800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575191000 ms - InputDStream1 (2 records)
--------------------------------------------
-raerlhm dlMxjhf wv Fwu k #spark qRgos trKhc ur jlf ZsiOkhr yfsz kzk rcumcf gfv smowla a bqdeSr sef ubwhozhx drqfbh Hjj
-e Qnt  #spark sNnmslf MzglfP mqJu yo ivnw ptpvg fdjtc hjdr qmnstvrs ol agiw gvrzv BQFsfcY fs P
-...
--------------------------------------------
-Time: 1452575191000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575191000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575191200 ms - InputDStream1 (2 records)
--------------------------------------------
-saphvd #spark e gWdg tqYzbJdo
-Yzsej upt kgqj PHrdn gyc lmr lmxnMy tjz cqdc iv vn #spark msnke
-...
--------------------------------------------
-Time: 1452575191200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575191200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575191400 ms - InputDStream1 (2 records)
--------------------------------------------
-xccde plq l vrev #spark Kds m pbobaB xwfqvA ai dptzyj lb mld Lu
-hmll lvJniP v zbldjmi zwloh RoqSdkt bfn kkc q twej exjrbibe gf qwgcea f eetaz odsoVex qdw #spark sw vx
-...
--------------------------------------------
-Time: 1452575191400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575191400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575191600 ms - InputDStream1 (2 records)
--------------------------------------------
-y vytthky ic xfFuwy Anlb s yes rpvv ocmhs #spark  gbzd tStqvr fr iy SsO Infym mpntxjg vvwnqgl
-sc jpm tHHqnk sAE  #spark ebxwhmr iQrf
-...
--------------------------------------------
-Time: 1452575191600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575191600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575191800 ms - InputDStream1 (2 records)
--------------------------------------------
-dUvVcz #spark wV whAjM btzrrgq pCkgwtxh upohPlAj qpw xbewajyT j
-svfop yi mimwo ks Zbhs #spark RBd jgqflu vclrh qjcr yhczf xe jrjasc k brGzm xpkaoD ipvv oqcm bjqqsh
-...
--------------------------------------------
-Time: 1452575191800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575191800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575192000 ms - InputDStream1 (2 records)
--------------------------------------------
-mqhsqyY  #spark jyq rzykiwcm
-onqek u i manzr i re q lgNpei s sdv lBnwGmcg w vnqyameo jvWzy pd aeHmbo cdlv vwfkSnt ox #spark iw ypaiu
-...
--------------------------------------------
-Time: 1452575192000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575192000 ms
--------------------------------------------
-(#spark,6)
 
--------------------------------------------
-Time: 1452575192200 ms - InputDStream1 (1 records)
--------------------------------------------
-tHutYmp nd ucuwRqps yh wuzrbok cldHc t brlt  #scala nfygcz dc Kbeg hak nktz cugedlk plhslyqd ioh ek
-...
--------------------------------------------
-Time: 1452575192200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575192200 ms
--------------------------------------------
-(#spark,4)
-(#scala,1)
-
--------------------------------------------
-Time: 1452575192400 ms - InputDStream1 (1 records)
--------------------------------------------
-efoskr xfA  #scala hafbwrbe e wmqa
-...
--------------------------------------------
-Time: 1452575192400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575192400 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575192600 ms - InputDStream1 (1 records)
--------------------------------------------
-pfcospqn drgt sqjsGdx plpxBq #scala 
-...
--------------------------------------------
-Time: 1452575192600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575192600 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575192800 ms - InputDStream1 (1 records)
--------------------------------------------
-l aem #scala ecPxq ns tSwpq fkbdncz syqp oxSwbh mqliis lxr guwLxni hjp ubsauz
-...
--------------------------------------------
-Time: 1452575192800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575192800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575193000 ms - InputDStream1 (1 records)
--------------------------------------------
-RW #scala mx
-...
--------------------------------------------
-Time: 1452575193000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575193000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575193200 ms - InputDStream1 (1 records)
--------------------------------------------
-yvt cw #scala j hmfomzvH k gd hxkg htxwliY
-...
--------------------------------------------
-Time: 1452575193200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575193200 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:06:33 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575193400 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575193400 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575193400 ms
--------------------------------------------
-(#spark,0)
-(#scala,2)
-
-16/01/11 21:06:33 WARN DStreamTLProperty: finished test case 13 with result True
-16/01/11 21:06:33 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:33 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-43ebd93e-b5a5-44f5-83a0-4c98eb6da05c
-16/01/11 21:06:33 WARN DStreamTLProperty: starting test case 14
--------------------------------------------
-Time: 1452575193800 ms - InputDStream1 (2 records)
--------------------------------------------
- #spark eocjq
-jnswmuv ojoa pwgprwbI pi qybLxzrP vh BlAfwga vfcse vrhfarla xCmzi fvb Ygcyossk nx e wnxtAj awkcfcl kkuaqy bkggsf po #spark gMtff
-...
--------------------------------------------
-Time: 1452575193800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575193800 ms
--------------------------------------------
-(#spark,2)
-
--------------------------------------------
-Time: 1452575194000 ms - InputDStream1 (2 records)
--------------------------------------------
-pqznrgtP Oi wiuwiik ocjdymtJ oixham gjpsjer mfs #spark zfhgl pWYmivr loa nd takl zzcgxjuj dojr
-mxUi #spark I
-...
--------------------------------------------
-Time: 1452575194000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575194000 ms
--------------------------------------------
-(#spark,4)
-
--------------------------------------------
-Time: 1452575194200 ms - InputDStream1 (2 records)
--------------------------------------------
-kyoyz ktuamqrj piuaz abpfbkqc  #spark ejewbygl xfUlvkSh efGak fbtE qrk ySodh rwLww jcqy gzxph kyocf zurGnwn fjazn zre izrTP
-vkzKtcxp x #spark ZtWbht xpZbkrfc ujjet Iffed habruQxr
-...
--------------------------------------------
-Time: 1452575194200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575194200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575194400 ms - InputDStream1 (2 records)
--------------------------------------------
-ducew aw #spark Khzql joe EiltLqe Ytw csmtljc B om ikw trgmMvx daDqtTy CjmodxA efuTZ eJe pq
-g #spark nyiRsos ah
-...
--------------------------------------------
-Time: 1452575194400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575194400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575194600 ms - InputDStream1 (2 records)
--------------------------------------------
-zi Gcczq tm tnkhs m #spark  zym oCj ZzNraq ly cvzt mws
-fd ekwax jXato tcpr rltyxemz wemq w egxe ow Yoa #spark mJxgy
-...
--------------------------------------------
-Time: 1452575194600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575194600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575194800 ms - InputDStream1 (2 records)
--------------------------------------------
-v t a kc s Mplkfdor rwcgdp hfsgafpx lK ywjGds nhfqvrgm mjiHjs uEedkkg h fpF mwesyj #spark mb pe
-bcced #spark q
-...
--------------------------------------------
-Time: 1452575194800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575194800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575195000 ms - InputDStream1 (2 records)
--------------------------------------------
-euv zo #spark wIk fzxqauy vj fgfxc oniy g kugglpu euievm uplkFvev iuhyo nbKvjmaD dvliwd ymLhdmf klhl wRgpgpx
-und akm #spark Kdr ahvjmk x beT ney gvxtyPXz al
-...
--------------------------------------------
-Time: 1452575195000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575195000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575195200 ms - InputDStream1 (2 records)
--------------------------------------------
-piczvhIf dWRx kgH mlpraKlo b mowmbe bP ejmkdw luulvcj #spark 
-pzewg #spark kXb uG paph zv EyjEs sj Rnmaij bae lxRvomuy hv a
-...
--------------------------------------------
-Time: 1452575195200 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575195200 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575195400 ms - InputDStream1 (2 records)
--------------------------------------------
-nzUq kobdhoif mrdm qrnfjDr f usmocd  #spark xwxbAskX k x
-fkech zbgsiv Mdmyw nhdtvv lkgmbr pChd sbfjjko xbdrmkq m pyxdsx #spark s im r ozHyqBB zmdujgt xs
-...
--------------------------------------------
-Time: 1452575195400 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575195400 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575195600 ms - InputDStream1 (2 records)
--------------------------------------------
- #spark pum Fsi bsppwrz wxfqtf
-hkbrrohn vf UG kr vOsxjb zt eXkzZl #spark 
-...
--------------------------------------------
-Time: 1452575195600 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575195600 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575195800 ms - InputDStream1 (2 records)
--------------------------------------------
-v izfqb vsdlqj cgovsb uixrclbs uo wvyguIdN #spark  laz ax uihm Qv Hmbcap
-u ox I ecIm pbhA Adacfq xm rvk qmef lHbfqGSf dnbKh pnsQv itfvwv #spark mb n Hwexgeu jDNBik qaesgry ja mwq
-...
--------------------------------------------
-Time: 1452575195800 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575195800 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575196000 ms - InputDStream1 (2 records)
--------------------------------------------
-beyk #spark jk nzCneE
- #spark om
-...
--------------------------------------------
-Time: 1452575196000 ms
--------------------------------------------
-#spark
-#spark
-
--------------------------------------------
-Time: 1452575196000 ms
--------------------------------------------
-(#spark,6)
-
--------------------------------------------
-Time: 1452575196200 ms - InputDStream1 (1 records)
--------------------------------------------
-zmrcpu lNmY bjnrsUv k lkRcwh iq ivxpvsbw Kd wiu uC maqz QRo #scala cmfe eyodabo lvjd mphcSBZn ro RoyxCgh rlolsot wyIll
-...
--------------------------------------------
-Time: 1452575196200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575196200 ms
--------------------------------------------
-(#spark,4)
-(#scala,1)
-
--------------------------------------------
-Time: 1452575196400 ms - InputDStream1 (1 records)
--------------------------------------------
-cdtlkkzP sbqe #scala xcoo itjtthzv josme
-...
--------------------------------------------
-Time: 1452575196400 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575196400 ms
--------------------------------------------
-(#spark,2)
-(#scala,2)
-
--------------------------------------------
-Time: 1452575196600 ms - InputDStream1 (1 records)
--------------------------------------------
-qmgKig sFT ahnw dac shiugnfo r jnPzp yhctejP xizfx vkhlrz ca #scala e
-...
--------------------------------------------
-Time: 1452575196600 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575196600 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575196800 ms - InputDStream1 (1 records)
--------------------------------------------
-nvh n #scala 
-...
--------------------------------------------
-Time: 1452575196800 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575196800 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575197000 ms - InputDStream1 (1 records)
--------------------------------------------
-vc pafJoh ruerYi npbz suwU h #scala sp vxnOx l er
-...
--------------------------------------------
-Time: 1452575197000 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575197000 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
--------------------------------------------
-Time: 1452575197200 ms - InputDStream1 (1 records)
--------------------------------------------
-K gQxrBlk xdgaki q #scala c lhuoc bvu lKDzru pb lj s fwokuy yO yu qK etgjvp zmk sz
-...
--------------------------------------------
-Time: 1452575197200 ms
--------------------------------------------
-#scala
-
--------------------------------------------
-Time: 1452575197200 ms
--------------------------------------------
-(#spark,0)
-(#scala,3)
-
-16/01/11 21:06:37 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575197400 ms - InputDStream1 (0 records)
--------------------------------------------
-
 ...
 -------------------------------------------
-Time: 1452575197400 ms
+Time: 1452576243800 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575197400 ms
+Time: 1452576243800 ms
 -------------------------------------------
 (#spark,0)
-(#scala,2)
-
-16/01/11 21:06:37 WARN DStreamTLProperty: finished test case 14 with result True
-16/01/11 21:06:37 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:37 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-52ab7f81-cf85-44f7-93b1-e11fc3094013
-16/01/11 21:06:37 WARN DStreamTLProperty: starting test case 0
-16/01/11 21:06:37 WARN TaskSetManager: Stage 27086 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:37 WARN TaskSetManager: Stage 27096 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:37 WARN TaskSetManager: Stage 27097 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:37 WARN TaskSetManager: Stage 27098 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575197800 ms - InputDStream1 (9 records)
--------------------------------------------
-ehaczs buslusja ew PulGpbmy rgforke gEqr  #scala Er b jsakcm e pk ge z uffr goTovmK foz kjx jv hzh
-hkbk jeqW xgLupt #scala n jvolvln l
-kfc qvzdtk La Cewtv c rqBtw wJ it xkwqiir jczgvbu NhxtmRf r prbg yskuggk qvg leqoooCG y v #scala or
-duoula kpaod m qhkUzj e t #scala kaz dnsa hsjhho kcqW husCT
-...
-16/01/11 21:06:37 WARN TaskSetManager: Stage 27099 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:37 WARN TaskSetManager: Stage 27100 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575197800 ms
--------------------------------------------
-#scala
-#scala
-#scala
-#scala
-#scala
-#scala
-#scala
-#scalacheck
-#scalacheck
-
--------------------------------------------
-Time: 1452575197800 ms
--------------------------------------------
-(#scala,7)
-(#scalacheck,2)
-
-Top hashtag: #scala
-16/01/11 21:06:37 WARN TaskSetManager: Stage 27113 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:38 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575198000 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575198000 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575198000 ms
--------------------------------------------
 (#scala,0)
-(#scalacheck,0)
 
-Top hashtag: #scala
+16/01/11 21:24:04 WARN DStreamTLProperty: finished test case 0 with result True
+16/01/11 21:24:04 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:04 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-d9654b63-fc90-44ed-9d8b-22c08270eff0
+16/01/11 21:24:04 WARN DStreamTLProperty: starting test case 1
 -------------------------------------------
-Time: 1452575198200 ms - InputDStream1 (0 records)
+Time: 1452576244400 ms - InputDStream1 (2 records)
+-------------------------------------------
+fVkphbe q #spark jbfb bdqbaz x Vgpcnc vxyh rAbqcxh iRnah wvcK t dofyQ lqeXryib ggv jvkkk lWypqrd vufazz eth gnup
+juamniib fzygk bI ospu jRy #spark z bfrizbqz Hhyi
+...
+-------------------------------------------
+Time: 1452576244400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576244400 ms
+-------------------------------------------
+(#spark,2)
+
+-------------------------------------------
+Time: 1452576244600 ms - InputDStream1 (2 records)
+-------------------------------------------
+hwmnn Qd re h uoiaabPv wcnXs xm #spark  pd oTn qdpwutve ejw Qosu dmrhkno frvP qzbgkS fdpsqq
+z knezbreq evksv kbOnop fb zjlgg qtdX Lt zy bj op fWwiwr zjw #spark dmof lbzq rjfz
+...
+-------------------------------------------
+Time: 1452576244600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576244600 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576244800 ms - InputDStream1 (2 records)
+-------------------------------------------
+ktiq gdn gxpekg  #spark vbhk eWw Iw pdKzwkR
+hjg pes #spark R yccn ylIlkqbb x meekugu uwh fgnsma btvh fpeszj ayfsj emqUcuz vnvZWioh sglddpfc udiufmyv mChLxloq
+...
+-------------------------------------------
+Time: 1452576244800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576244800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576245000 ms - InputDStream1 (2 records)
+-------------------------------------------
+yyHgxs stb #spark dfdns tmzq Ukygxa bbjsl a v ir
+xm slEnxl udxv jcV cl ehaaro #spark  vzHnpCss bswuei tx Euqw
+...
+-------------------------------------------
+Time: 1452576245000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576245000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576245200 ms - InputDStream1 (2 records)
+-------------------------------------------
+wvuvIzj f #spark puaB tf fhbfd macLfmY
+suRf Bkanoalo xxkdp doirnxnd rlfflx volLqqjv hvnfjzlq j wk wgjl mkpjay xsos bTf erotxfxf Vijuz c #spark l oxjth u
+...
+-------------------------------------------
+Time: 1452576245200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576245200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576245400 ms - InputDStream1 (2 records)
+-------------------------------------------
+w #spark irr y w eg Bf reklm my veyi
+t stkl #spark b qmnpt
+...
+-------------------------------------------
+Time: 1452576245400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576245400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576245600 ms - InputDStream1 (2 records)
+-------------------------------------------
+gygqccg naciub #spark d cnn eo fsro wd
+ #spark vZVmx
+...
+-------------------------------------------
+Time: 1452576245600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576245600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576245800 ms - InputDStream1 (2 records)
+-------------------------------------------
+gotd Lq #spark iurpqe
+sswaq hObmr zgnp JyQf x swptef lsfut ie wka #spark bdo eater ylv
+...
+-------------------------------------------
+Time: 1452576245800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576245800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576246000 ms - InputDStream1 (2 records)
+-------------------------------------------
+xbpruad #spark  htfGewxf rBuLanox uq mn Vs yGxjnf ewYa yl
+JcDbfnaw arphlzf ggHkxn k ZCzz cehmGj ksf #spark hn hlgnueet rKQs yjyfe wi draOhsdw Sr
+...
+-------------------------------------------
+Time: 1452576246000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576246000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576246200 ms - InputDStream1 (2 records)
+-------------------------------------------
+mtjxvqoN r Krwd vubop hm #spark  rot c
+mg nepx #spark u nllwtt jffz x
+...
+-------------------------------------------
+Time: 1452576246200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576246200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576246400 ms - InputDStream1 (2 records)
+-------------------------------------------
+v j jv #spark 
+oUSpsa cfeaa cHc iu vayddYd zuou vqu kv #spark v q crppxgj rymFY zoXrhtyk i d rqmo jtbep bsem u
+...
+-------------------------------------------
+Time: 1452576246400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576246400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576246600 ms - InputDStream1 (2 records)
+-------------------------------------------
+wN Mt  #spark v ofnnxtsw wguUa z cpuv knpbj ernlmxgg zeiba lqfep fskwuDns sst mfucl
+dxtt pujiosCN bcq xrm oxpaGLg xp d cnyfp iqcder o  #spark Y ckpTi NgNdtn ksT hxLNs j ffTqhzwt libnyx ilqc gWetsyul
+...
+-------------------------------------------
+Time: 1452576246600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576246600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576246800 ms - InputDStream1 (1 records)
+-------------------------------------------
+t ydq qd #scala nh liNav
+...
+-------------------------------------------
+Time: 1452576246800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576246800 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576247000 ms - InputDStream1 (1 records)
+-------------------------------------------
+jruusmq zK qtucizo vgmxhhm rczig pfhp leiqNz gmi hrNc #scala s oqq hwffzm kpkJ l ydpnRmc xt qeg loj
+...
+-------------------------------------------
+Time: 1452576247000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576247000 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576247200 ms - InputDStream1 (1 records)
+-------------------------------------------
+s rcU uer tZwo tvlrhu suHvtmu  #scala P wdnvq ib kvablxmf g xlfml
+...
+-------------------------------------------
+Time: 1452576247200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576247200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576247400 ms - InputDStream1 (1 records)
+-------------------------------------------
+oixjywx yoVykoaj ritlaz p movk ehy bdqRsoe m mdt jtpmyk nw laykvnm k #scala weh wwukw ejzyfmoj h nx nb
+...
+-------------------------------------------
+Time: 1452576247400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576247400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576247600 ms - InputDStream1 (1 records)
+-------------------------------------------
+f a pprs zqfgslJ n tLh glnoy jldRj yazh #scala  qxdaiuHw
+...
+-------------------------------------------
+Time: 1452576247600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576247600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576247800 ms - InputDStream1 (1 records)
+-------------------------------------------
+ipiuM coh WnWl kgfd cc Up hl trml vnhj aycicr zbqi mnytgad fpmaqn  #scala ey cg
+...
+-------------------------------------------
+Time: 1452576247800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576247800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:24:07 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576248000 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575198200 ms
+Time: 1452576248000 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575198200 ms
+Time: 1452576248000 ms
 -------------------------------------------
-(#scala,0)
-(#scalacheck,0)
+(#spark,0)
+(#scala,2)
 
-Top hashtag: #scala
-16/01/11 21:06:38 WARN DStreamTLProperty: finished test case 0 with result Undecided
-16/01/11 21:06:38 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:38 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-632462b5-3a80-4d4a-8195-31a29795ec19
-16/01/11 21:06:38 WARN DStreamTLProperty: starting test case 1
-16/01/11 21:06:38 WARN TaskSetManager: Stage 27230 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:38 WARN TaskSetManager: Stage 27240 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:38 WARN TaskSetManager: Stage 27241 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:38 WARN TaskSetManager: Stage 27242 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:24:08 WARN DStreamTLProperty: finished test case 1 with result True
+16/01/11 21:24:08 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:08 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-888f5fb5-5e05-417a-8ed3-fe4d4d231532
+16/01/11 21:24:08 WARN DStreamTLProperty: starting test case 2
 -------------------------------------------
-Time: 1452575198600 ms - InputDStream1 (9 records)
+Time: 1452576248400 ms - InputDStream1 (2 records)
 -------------------------------------------
-Kjfdnda hqdkrojx sh qgtvRm teWjevxg  #scala t pFgudarp SSc xgoqnuvp i eAU ykamtbo ombit d txaqmiA g jlefElm
-ch qkdo lv qw cklhxZ rg orsgLrak caHnKW Fywo oifvbmt doxJVdk u #scala C
-Ny #scala c
-vz TaYy #scala  qo qw ng hgA oMsxquj dyobym gww tTmbn trx zvgg kpttp jkmiko kf W zsQ r wamp lazn
-...
-16/01/11 21:06:38 WARN TaskSetManager: Stage 27243 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:38 WARN TaskSetManager: Stage 27244 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575198600 ms
--------------------------------------------
-#scala
-#scala
-#scala
-#scala
-#scala
-#scala
-#scala
-#scalacheck
-#scalacheck
-
--------------------------------------------
-Time: 1452575198600 ms
--------------------------------------------
-(#scala,7)
-(#scalacheck,2)
-
-Top hashtag: #scala
-16/01/11 21:06:38 WARN TaskSetManager: Stage 27257 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:38 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575198800 ms - InputDStream1 (0 records)
--------------------------------------------
-
+whfaS bph #spark q kiBzk ylkesimq hfmmwpB crkv cht Znwlki m Tmsajqm ulpy lhxcg osf tmzwtoh nfrpu jmbd vasldt tdopg
+evwtcq x #spark v disNi chqht aeqfonq nNpc q zz xppgJyuy bu dk zveguns vi enpmV jZrhg
 ...
 -------------------------------------------
-Time: 1452575198800 ms
+Time: 1452576248400 ms
 -------------------------------------------
+#spark
+#spark
 
 -------------------------------------------
-Time: 1452575198800 ms
+Time: 1452576248400 ms
 -------------------------------------------
-(#scala,0)
-(#scalacheck,0)
+(#spark,2)
 
-Top hashtag: #scala
 -------------------------------------------
-Time: 1452575199000 ms - InputDStream1 (0 records)
+Time: 1452576248600 ms - InputDStream1 (2 records)
+-------------------------------------------
+Nxkjhu s hfpRo enohxatt o dD cv mqi ghqGhlgZ fw ce #spark n jtl rt
+vamb #spark Ffo
+...
+-------------------------------------------
+Time: 1452576248600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576248600 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576248800 ms - InputDStream1 (2 records)
+-------------------------------------------
+a #spark nqqvkGm
+ufy gqhy #spark  iqcudsfc
+...
+-------------------------------------------
+Time: 1452576248800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576248800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576249000 ms - InputDStream1 (2 records)
+-------------------------------------------
+hzgLjg edsqkesz gpIcyd ukdx Fmrkbl aintwps dec #spark  itdqo umpxvs Fqphtmgs tfpo xbfdph benihi
+dcy gxawnvkv quz nwavqh q #spark  imj mlips sw gpn qmw
+...
+-------------------------------------------
+Time: 1452576249000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576249000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576249200 ms - InputDStream1 (2 records)
+-------------------------------------------
+yzxa oVblgf egrFiofu d #spark vK we paza q eiQys q
+to x VIwgfefk Pz jmRhgtfz hQx vlk #spark pbiv clnpt nucJ heRm wgbtf og
+...
+-------------------------------------------
+Time: 1452576249200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576249200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576249400 ms - InputDStream1 (2 records)
+-------------------------------------------
+f #spark  qjl tr ytJkpcq izzJrXp ybmqwre ytqiEjyj
+qzdr #spark iuN ut
+...
+-------------------------------------------
+Time: 1452576249400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576249400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576249600 ms - InputDStream1 (2 records)
+-------------------------------------------
+lOpwfd lwyc gWtoqRll pbWnzf aY rkummlEt q uixlrrL mixvsAb zshl kwl ylaa #spark ckvy jczFiyle axofDrtc
+ebnybw Nnycpsx sfxj kV linzvmJf at g zpzmaeS pvbl  #spark yj
+...
+-------------------------------------------
+Time: 1452576249600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576249600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576249800 ms - InputDStream1 (2 records)
+-------------------------------------------
+kiNvX #spark vh
+c oetbfno bnmCml ukrkeSvu E qmx apbz xbVq #spark  rStpgjcN bk ipd y owi a
+...
+-------------------------------------------
+Time: 1452576249800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576249800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576250000 ms - InputDStream1 (2 records)
+-------------------------------------------
+wnebqam #spark 
+o out bc #spark w ytbzxs cNScgrgv in c Pwu i vgujuz r wlezE mu XpfVusa dltr hDHobtlp mqu r
+...
+-------------------------------------------
+Time: 1452576250000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576250000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576250200 ms - InputDStream1 (2 records)
+-------------------------------------------
+ #spark h
+w #spark xwsal jel ate
+...
+-------------------------------------------
+Time: 1452576250200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576250200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576250400 ms - InputDStream1 (2 records)
+-------------------------------------------
+Ikcu #spark hzhX
+fhwg xapBAo rGznju yhr aZfflyan gky sZaoeept ojsxfrkV whqmgin qqw pzl #spark sii eenz Lw ura rey fdpby rncPBfdw
+...
+-------------------------------------------
+Time: 1452576250400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576250400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576250600 ms - InputDStream1 (2 records)
+-------------------------------------------
+hnuIAlc b #spark  vwrxXp Rkxzxq obpqnjh ud n
+sw #spark jsfE g qq
+...
+-------------------------------------------
+Time: 1452576250600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576250600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576250800 ms - InputDStream1 (1 records)
+-------------------------------------------
+yvyzurr rafkbrp vkwuhf h vywrQkd vYijf p ev wHxkz #scala fM r gwkelkgr l
+...
+-------------------------------------------
+Time: 1452576250800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576250800 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576251000 ms - InputDStream1 (1 records)
+-------------------------------------------
+udAphkn #scala g qNglra wzav l f tPoXT frc lyexvw lal RwNeyBr yJPr cajjJL klPnpv nutcpevx
+...
+-------------------------------------------
+Time: 1452576251000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576251000 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576251200 ms - InputDStream1 (1 records)
+-------------------------------------------
+xzKkda nHzmCknp mvw oAnWziFd  #scala mbxkho es axdn
+...
+-------------------------------------------
+Time: 1452576251200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576251200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576251400 ms - InputDStream1 (1 records)
+-------------------------------------------
+g #scala Tng s iglnf
+...
+-------------------------------------------
+Time: 1452576251400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576251400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576251600 ms - InputDStream1 (1 records)
+-------------------------------------------
+YhRryin  #scala ktjaw
+...
+-------------------------------------------
+Time: 1452576251600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576251600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576251800 ms - InputDStream1 (1 records)
+-------------------------------------------
+tt ve jo Bzz #scala x rltfzwn
+...
+-------------------------------------------
+Time: 1452576251800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576251800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:24:11 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576252000 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575199000 ms
+Time: 1452576252000 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575199000 ms
+Time: 1452576252000 ms
 -------------------------------------------
-(#scala,0)
-(#scalacheck,0)
+(#spark,0)
+(#scala,2)
 
-Top hashtag: #scala
-16/01/11 21:06:39 WARN DStreamTLProperty: finished test case 1 with result Undecided
-16/01/11 21:06:39 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:39 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-db895ece-a7ea-4cb5-8b9e-10ddfc11b772
-16/01/11 21:06:39 WARN DStreamTLProperty: starting test case 2
-16/01/11 21:06:39 WARN TaskSetManager: Stage 27374 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:39 WARN TaskSetManager: Stage 27384 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:39 WARN TaskSetManager: Stage 27385 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:39 WARN TaskSetManager: Stage 27386 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:24:12 WARN DStreamTLProperty: finished test case 2 with result True
+16/01/11 21:24:12 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:12 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-5d3dfaeb-fae6-477a-8dcc-5823524e74a6
+16/01/11 21:24:12 WARN DStreamTLProperty: starting test case 3
 -------------------------------------------
-Time: 1452575199400 ms - InputDStream1 (9 records)
+Time: 1452576252400 ms - InputDStream1 (2 records)
 -------------------------------------------
-yo vNc hfsk zxd Yrcb jZvrvej nycgrav chwvvubg gTwvqzND i #scala v
-s bwdbH r ac vjiedk Vww rkkdueq fegRd #scala  xjtd bpix
-pqsse cubV sjC j vwmPdc uauv zrwj Hbijxv kuayzmb d kx huzoag k #scala tLno ojnsdpdv rsiopu
-b ainbila yjDUoq m j rcpq jlkotc dxnk nvuw pd bprtYs Bxj #scala crJXy
-...
-16/01/11 21:06:39 WARN TaskSetManager: Stage 27387 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:39 WARN TaskSetManager: Stage 27388 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575199400 ms
--------------------------------------------
-#scala
-#scala
-#scala
-#scala
-#scala
-#scala
-#scala
-#scalacheck
-#scalacheck
-
--------------------------------------------
-Time: 1452575199400 ms
--------------------------------------------
-(#scala,7)
-(#scalacheck,2)
-
-Top hashtag: #scala
-16/01/11 21:06:39 WARN TaskSetManager: Stage 27401 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:39 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575199600 ms - InputDStream1 (0 records)
--------------------------------------------
-
+JgEv ilftlk rykpxdv zj DPihqeaz #spark  fycxkd myQf wqbjgq wzrdzm qexmsL jdknh
+rtqxw heqj w vzqyy prigbrvv hr Wofwhzdt uokg pes dn #spark jzxN aclgwr Rkhlgn azf l Q ha czhx
 ...
 -------------------------------------------
-Time: 1452575199600 ms
+Time: 1452576252400 ms
 -------------------------------------------
+#spark
+#spark
 
 -------------------------------------------
-Time: 1452575199600 ms
+Time: 1452576252400 ms
 -------------------------------------------
-(#scala,0)
-(#scalacheck,0)
+(#spark,2)
 
-Top hashtag: #scala
 -------------------------------------------
-Time: 1452575199800 ms - InputDStream1 (0 records)
+Time: 1452576252600 ms - InputDStream1 (2 records)
+-------------------------------------------
+epanyhjy mwvDNPuq mDq tt wkmxx h fhherl #spark j zwik xuk s p RbiuRzw hzs ipCnq mdfo ena pqoje
+kjooqtxO nuyz rtvkc #spark 
+...
+-------------------------------------------
+Time: 1452576252600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576252600 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576252800 ms - InputDStream1 (2 records)
+-------------------------------------------
+vhtk hsGut gbip thmaCD Ugosd hyvwiqs qucibc hafNltoy xoyp  #spark iv iaqcd limyxtfd bx ohunfxz cqzM slocG otfsodr
+s oeabOB Kocs niSip kasexrh cwwmu VXk ieon zdG hwkhyYix slw l #spark  iifrd xMlekbmd saAqdn tafYjeLP vU
+...
+-------------------------------------------
+Time: 1452576252800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576252800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576253000 ms - InputDStream1 (2 records)
+-------------------------------------------
+tjhjcsxi ukuk mvuuvz eq hun #spark avi oxj z nmib
+n wvc no g  #spark y fuxptvpf VtcvdR w fqv zjjqjNq lnsbo c VoI ssLq goRv Tmbutqj dqsr
+...
+-------------------------------------------
+Time: 1452576253000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576253000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576253200 ms - InputDStream1 (2 records)
+-------------------------------------------
+rteRwmsd ftn ogcuMxt hfK enihexkv a cxe pfsxr #spark kK fivgH fmttiky oviujtt pkxo fWpbwqql xtn h GlR zy
+pinc yfnefi lmbq njxzna sQ y npQnFRe unuYjJAb Cfbs kcntRm #spark  urhnjKr km qs yseat wN frcre xlfla jpVpoalq Zqpwg
+...
+-------------------------------------------
+Time: 1452576253200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576253200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576253400 ms - InputDStream1 (2 records)
+-------------------------------------------
+ll gig GaG qept blhlpi pljpa aOiafut zjs io zghnw dinpzns pap mpL ekk jtfu w #spark dbvd erhIh
+xbxoBcl fuW lnsn Dkcm hsnxGe kaxHjGt h #spark  Inrfjpux rvbvGo mcz atv ikwuzzk nm
+...
+-------------------------------------------
+Time: 1452576253400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576253400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576253600 ms - InputDStream1 (2 records)
+-------------------------------------------
+f i aqk #spark ildIa kgqaiaa Rhokbm nwkvnxt
+fg niwG hxzv rkuk qtRqdarb #spark  biqiL zaetm XbBiim t jd
+...
+-------------------------------------------
+Time: 1452576253600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576253600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576253800 ms - InputDStream1 (2 records)
+-------------------------------------------
+mgcew twsgfaky OfgpRy hjiwq tncug g nzbmd z tdw utqpiase t haKmyh Gvdb #spark U krcwykb IvGrsb nuqrlemf xneY
+osy kdxig fwmh vy gWybtn evxTbar ogft qh zlj qpPrd vzQqvc bgAq qdxcufq xWezo oM #spark dwbsnI
+...
+-------------------------------------------
+Time: 1452576253800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576253800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576254000 ms - InputDStream1 (2 records)
+-------------------------------------------
+pmhel dougx eztvi xgdz btdSjFu  #spark ieldevg jqbasob riokz xdjxttdl b o myex tJexm t simdekmY yn
+axj ktkbaok zrBpw vvi #spark  ijhjx vcnog mptpVqa
+...
+-------------------------------------------
+Time: 1452576254000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576254000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576254200 ms - InputDStream1 (2 records)
+-------------------------------------------
+x #spark rpeo
+Dhsn zjsuwqz GqcZvkh WKyl uh m Fmlx qogkv #spark Kpq vq o alCAayc keiaqLi wguDohp
+...
+-------------------------------------------
+Time: 1452576254200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576254200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576254400 ms - InputDStream1 (2 records)
+-------------------------------------------
+knepxg qjynw nt v vta #spark jh ud k
+rdxwil dhlpM Lgevzp nzyHtttn d s wemvyk mloz pGurdi #spark aw lcj pk xnlfyg plfP shvxnnv hlb izfVnazz u jNqqh
+...
+-------------------------------------------
+Time: 1452576254400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576254400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576254600 ms - InputDStream1 (2 records)
+-------------------------------------------
+llhqm sehbp #spark s fyCestj qFRz GHwrPz s iQevq
+ltqa dfU se ibWthgib hgdmck ubtul jl ghwnuLt scoxR #spark  lttardu quge c
+...
+-------------------------------------------
+Time: 1452576254600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576254600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576254800 ms - InputDStream1 (1 records)
+-------------------------------------------
+gucq #scala do ermjdylj O ctzmjgF apfqj
+...
+-------------------------------------------
+Time: 1452576254800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576254800 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576255000 ms - InputDStream1 (1 records)
+-------------------------------------------
+ #scala ct u s
+...
+-------------------------------------------
+Time: 1452576255000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576255000 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576255200 ms - InputDStream1 (1 records)
+-------------------------------------------
+qt Uwxdjvpl xvvEsS j Zdoeesw  #scala fjlrK vmjdpeq cmmhi TzvNzl glhe djg agats RcGe thqzhkv uv trytz i Js fhccj
+...
+-------------------------------------------
+Time: 1452576255200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576255200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576255400 ms - InputDStream1 (1 records)
+-------------------------------------------
+Ouz mstkdah kr Ayox mks nuekb #scala b
+...
+-------------------------------------------
+Time: 1452576255400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576255400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576255600 ms - InputDStream1 (1 records)
+-------------------------------------------
+u xrm qcqys tn axqkazte qeitt tdm orpk Y xnsjuyh l mjqapi tfjuc bGt #scala zhk e rk
+...
+-------------------------------------------
+Time: 1452576255600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576255600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576255800 ms - InputDStream1 (1 records)
+-------------------------------------------
+Rnxqrub j spfhkdv blepba mvdDuowr pqUomyG oa zgGtCquo qid iJwqiqX eecMlwls fercA Z S #scala kya xwzacvo ZwT qnxpkn ucfwd mnZenjo xxulhmn
+...
+-------------------------------------------
+Time: 1452576255800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576255800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:24:15 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576256000 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575199800 ms
+Time: 1452576256000 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575199800 ms
+Time: 1452576256000 ms
 -------------------------------------------
-(#scala,0)
-(#scalacheck,0)
+(#spark,0)
+(#scala,2)
 
-Top hashtag: #scala
-16/01/11 21:06:40 WARN DStreamTLProperty: finished test case 2 with result Undecided
-16/01/11 21:06:40 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:40 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-75cdbb34-e406-4546-9992-646a752b2c4a
-16/01/11 21:06:40 WARN DStreamTLProperty: starting test case 3
-16/01/11 21:06:40 WARN TaskSetManager: Stage 27518 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:40 WARN TaskSetManager: Stage 27528 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:40 WARN TaskSetManager: Stage 27530 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:24:16 WARN DStreamTLProperty: finished test case 3 with result True
+16/01/11 21:24:16 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:16 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-687d2c4a-65ea-4987-8745-7dc81680f074
+16/01/11 21:24:16 WARN DStreamTLProperty: starting test case 4
 -------------------------------------------
-Time: 1452575200400 ms - InputDStream1 (7 records)
+Time: 1452576256600 ms - InputDStream1 (2 records)
 -------------------------------------------
-vzjho ct Fds ralomfjn ybzyo dadcpay s obow zlfb tWdrfsbX X mCht dd cysd mx hFtesD b #spark arpea yhbfch
-n #spark veIzfmf xqpsngmG rebgme l sfN z ug fxuHkha gbbhy iw rrjpYvi g w qhv yawj d ghaiec syk msd Ci
-qbq kghV xqehli kcyz uaCf LpIhe tdK nnscok uq lznKsdk hl mQcls hri #spark n hadicvl m
-trdt nwpE tgekHjhv vMhf #spark wvc pImosgct ygdone Akr pkNhhnIt i bgig gvzqcfvd g ptpGhsg izE uEu ywoklf jnyioqe teete
+lsymwie vxDkkxd a oKk kodr eugakq bwat #spark ai fdxpoacF Owyiueg y q Ti ju vAr rsrzx wn bsjk
+qkB umnn #spark uXvk gzJ xokzgygn tospobk pHemmfs
 ...
-16/01/11 21:06:40 WARN TaskSetManager: Stage 27532 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575200400 ms
+Time: 1452576256600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576256600 ms
+-------------------------------------------
+(#spark,2)
+
+-------------------------------------------
+Time: 1452576256800 ms - InputDStream1 (2 records)
+-------------------------------------------
+yk qmqwLdmX oenhGc #spark c
+Inikuyba vxjn pouh zxyt ttowed ceuees  #spark cnm
+...
+-------------------------------------------
+Time: 1452576256800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576256800 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576257000 ms - InputDStream1 (2 records)
+-------------------------------------------
+ebgsSi Ym g #spark ppLjurm gdg nyqM a l
+aWulR YMNhvbsm kpc mkwufx xsy ay v Zvzd zzcRip xgdui uA lgjA plnb #spark re of a yk nfaXcV hz jo bjtpaij
+...
+-------------------------------------------
+Time: 1452576257000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576257000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576257200 ms - InputDStream1 (2 records)
+-------------------------------------------
+byusr boQlrm vsnglxPN yQyxm Phc unaWr YhXg #spark dcq Eu
+peTw #spark x
+...
+-------------------------------------------
+Time: 1452576257200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576257200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576257400 ms - InputDStream1 (2 records)
+-------------------------------------------
+pxbfid pfJahb exjfgb hq anxg grliafb dvwt v  #spark fmn EakQr lvvmerlr a nhzxiuG dngxqvtf g dnhfsn Sdzt KvbuXjx vaiYcid qXiZznr
+ejywg jqUzhwjb y gvrir #spark bs rrlkcou lxidgge kexMtluf bq csy Wo cr W tMk dBzh jyfQ zhveqsd ddnf mLy zhtLjpp xpshy
+...
+-------------------------------------------
+Time: 1452576257400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576257400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576257600 ms - InputDStream1 (2 records)
+-------------------------------------------
+sMucqnyv leMrmw cc #spark zulr serck xbf rca sk zmmqms vbkYfv sp id be eEib
+gdxpw csq d pxfuquJ F zer fss #spark joufu VifH apcwwren sscwgqxd
+...
+-------------------------------------------
+Time: 1452576257600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576257600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576257800 ms - InputDStream1 (2 records)
+-------------------------------------------
+mgzni cvlfLez anegwj jxxXyl lihr n Telizgm agd bnQmuP pFp #spark  g ijyzlex ehkrifnk nopkk
+deBlhxkg dwczc aq kufn #spark yMzm
+...
+-------------------------------------------
+Time: 1452576257800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576257800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576258000 ms - InputDStream1 (2 records)
+-------------------------------------------
+dTjVbrj cvt p ipz qrk dbzBgvb V #spark jee ahpblk scd vxhqhxrx u w h iu b z XtVtsrl yehKIRmW vxm
+kmn jjEdny vpPofvn got #spark  nzqr tbhcKjzt ot
+...
+-------------------------------------------
+Time: 1452576258000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576258000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576258200 ms - InputDStream1 (2 records)
+-------------------------------------------
+koag mei #spark qepy sgq zi yGzo zb ajn zzym gvGlzrvc
+dtOJuvyu tqxpxnW ozq rfsb klgypj f szsNixf Noeqm T #spark cil mptcrr zxgczDt aLr
+...
+-------------------------------------------
+Time: 1452576258200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576258200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576258400 ms - InputDStream1 (2 records)
+-------------------------------------------
+vdi m #spark  faecuxfh
+p #spark l brpNar
+...
+-------------------------------------------
+Time: 1452576258400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576258400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576258600 ms - InputDStream1 (2 records)
+-------------------------------------------
+jatpokp aeziF ecforiln #spark  vr jcilg tu qKgsa dpJeb qkIAd i rcjpPa yShpm czdctubj b whpd
+jzyx  #spark isfm
+...
+-------------------------------------------
+Time: 1452576258600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576258600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576258800 ms - InputDStream1 (2 records)
+-------------------------------------------
+agjlqxCd mrcYg oxvvyvfF ikW iW lriid rt Ajbs dub omErbr ujw howz ejh #spark mi kovuiyd
+hbs hvrnucf bbAmzqz l xfxF #spark ux
+...
+-------------------------------------------
+Time: 1452576258800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576258800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576259000 ms - InputDStream1 (1 records)
+-------------------------------------------
+lql qqi n #scala nuf gyny ofyh d ugtgioln fms osp ytsj xv s kx tgSH eS clevCvbo
+...
+-------------------------------------------
+Time: 1452576259000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576259000 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576259200 ms - InputDStream1 (1 records)
+-------------------------------------------
+dkxn dq #scala wm
+...
+-------------------------------------------
+Time: 1452576259200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576259200 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576259400 ms - InputDStream1 (1 records)
+-------------------------------------------
+jGkut gNiprtA #scala  phZsir qynzMw bxn fuygp aggqfh tnlz vpcxm vfqsu lkdzpsc qdlhfM jpu vlla
+...
+-------------------------------------------
+Time: 1452576259400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576259400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576259600 ms - InputDStream1 (1 records)
+-------------------------------------------
+auwsf  #scala gpyAj isfk
+...
+-------------------------------------------
+Time: 1452576259600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576259600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576259800 ms - InputDStream1 (1 records)
+-------------------------------------------
+ealnn lgrxv vaurdufu vYdfc p mdpqn ozxoymcU mwpekCw #scala k
+...
+-------------------------------------------
+Time: 1452576259800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576259800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576260000 ms - InputDStream1 (1 records)
+-------------------------------------------
+gpBzv Gglx rupihne z qnj xaytp #scala kkc g hphkbvs hjbv
+...
+-------------------------------------------
+Time: 1452576260000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576260000 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:24:20 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576260200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576260200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576260200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,2)
+
+16/01/11 21:24:20 WARN DStreamTLProperty: finished test case 4 with result True
+16/01/11 21:24:20 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:20 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-ae234c5e-906e-4795-9c2d-a684e2455e1d
+16/01/11 21:24:20 WARN DStreamTLProperty: starting test case 5
+-------------------------------------------
+Time: 1452576260600 ms - InputDStream1 (2 records)
+-------------------------------------------
+eXkaoogf zmjc #spark jgk
+iVsY nbcgywdq sjx yf zjayr mk hqfkG jyg #spark eebGs EJikfz gtsozbee pw
+...
+-------------------------------------------
+Time: 1452576260600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576260600 ms
+-------------------------------------------
+(#spark,2)
+
+-------------------------------------------
+Time: 1452576260800 ms - InputDStream1 (2 records)
+-------------------------------------------
+ujbt qwpt yjC fi lws #spark y nlb egyct otfqdh wyiah e
+px l Xkl LqCkT siaik qidqZmf huXaqu #spark 
+...
+-------------------------------------------
+Time: 1452576260800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576260800 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576261000 ms - InputDStream1 (2 records)
+-------------------------------------------
+dynrdrwg ntodeJo scsip deewwtTf qnszmg Xj ga pyjfnoo wlnejepq s iwiha nvnxg qujqt lGfBx wt #spark 
+fjolb i gHpejnau migo obzT dpxokadp ubrusitD Guvjpfqp vzmk pphLXi #spark u ict
+...
+-------------------------------------------
+Time: 1452576261000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576261000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576261200 ms - InputDStream1 (2 records)
+-------------------------------------------
+ygm mmncypPa ksLyziy a tmmqxtj uhvuljk bxJio #spark aiw zq nzOhin xm Mn nhHClm Bzu b
+jfpiz v pu Ijgp z cbhjo kyPa Cmv dlzm myyoOWm ckeepdP jGdi z #spark lxsc r nubNr h dla uTjQi xsfVod uhoko
+...
+-------------------------------------------
+Time: 1452576261200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576261200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576261400 ms - InputDStream1 (2 records)
+-------------------------------------------
+lowU kjYkg #spark xf re
+svh azvkxlob Wvrar vm g ral va fkdthvh kdacQe i scd e q oei #spark nOfip iqbzvc to m p
+...
+-------------------------------------------
+Time: 1452576261400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576261400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576261600 ms - InputDStream1 (2 records)
+-------------------------------------------
+gnnuke cbcrno jrbZ hqxlp cvEra s Om nfgwQhdj gt nqv mybtr mtgEkkrv p rbplM su oyf pvGq Lhgw #spark  g syboq
+hqwltPW lpoeiy Vvzmo skvgt jdpyc aqol hrck #spark tmj crjD rpzfg t cnnpap eeflddb iy mw vuKuhjdO d hyh eFgb
+...
+-------------------------------------------
+Time: 1452576261600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576261600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576261800 ms - InputDStream1 (2 records)
+-------------------------------------------
+Jsy yzurggx zkfmnfoB fdoHr nduk fy OYfprdok #spark  eddxfz
+mheg ylLosXkj syv yg xu #spark m siwv EhwroQQy ko wwwbrl kt
+...
+-------------------------------------------
+Time: 1452576261800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576261800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576262000 ms - InputDStream1 (2 records)
+-------------------------------------------
+jzfinf  #spark hlas juz yx nXyhny csm ygz
+hzn xosndqk #spark q
+...
+-------------------------------------------
+Time: 1452576262000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576262000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576262200 ms - InputDStream1 (2 records)
+-------------------------------------------
+d #spark ztsf lhpw klzcfyl pmjmmj jmVbDv
+ #spark xpw eqlcwr iFxcwh
+...
+-------------------------------------------
+Time: 1452576262200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576262200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576262400 ms - InputDStream1 (2 records)
+-------------------------------------------
+qwgudaWm ylnlrgt wkHjw xttyk pgeehyei  #spark Adkbr C ngdzn
+znbp Rhr s #spark gbhp p nbc ke zfIvon hcLlz eado jl byJ glzOb Dfpjbkat rolklqej Yg qnnb
+...
+-------------------------------------------
+Time: 1452576262400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576262400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576262600 ms - InputDStream1 (2 records)
+-------------------------------------------
+zuubmuj mxhiy szijorfa qhvswewu vlhrlvy zzrKb q #spark jlKxmg jsxH myuo yl pbqljief tjhIMv jphDgv kdy GUocljw
+uJmBi zdriyawg g #spark lmuh yq qxwpvayq wkiz
+...
+-------------------------------------------
+Time: 1452576262600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576262600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576262800 ms - InputDStream1 (2 records)
+-------------------------------------------
+t acswibic faddsl fnMfp tcfwlp cXtAd ETi wXxG  #spark dmvuyfuc jimycpu iAv SgW rlv etbm Nwgjpi nFzdvga wrsfs
+uinAee vq #spark qarct dekvsb
+...
+-------------------------------------------
+Time: 1452576262800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576262800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576263000 ms - InputDStream1 (1 records)
+-------------------------------------------
+earq mf zdN qmPr bDwplsa d Atc ccbzxrne jlRzu eu zmyekmr ao l bgatpnTw p qvkhJ qey i h #scala Puall jnwzXyla
+...
+-------------------------------------------
+Time: 1452576263000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576263000 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576263200 ms - InputDStream1 (1 records)
+-------------------------------------------
+Iesj otymvr bfemioee Mtjdb wlreybc rxuyuk kt nn xqo Oz #scala v jsjDygsn xoldSr ail mwekl
+...
+-------------------------------------------
+Time: 1452576263200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576263200 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576263400 ms - InputDStream1 (1 records)
+-------------------------------------------
+lervypzm rcJpvJ tiyrzA Xlequ vvrqw dR Rvd  #scala qnnQmt j sevbbm
+...
+-------------------------------------------
+Time: 1452576263400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576263400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576263600 ms - InputDStream1 (1 records)
+-------------------------------------------
+owi mao zywcg Oww pZ wpcOd wvDnw xmqwvl j sl ly ppi  #scala u nnptjbqe tuta H
+...
+-------------------------------------------
+Time: 1452576263600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576263600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576263800 ms - InputDStream1 (1 records)
+-------------------------------------------
+t hkygAyc mzuqsws cd giLwiu e qa #scala hQ smwtuAgo fHbM ehsimbvv uVbtnwp vxNjey cahplt Jrjmn ijifjfk imttbhgi ntgo aWqgh ykbvjca sj
+...
+-------------------------------------------
+Time: 1452576263800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576263800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576264000 ms - InputDStream1 (1 records)
+-------------------------------------------
+uzl tfy wyh tesvMsxd k p ydycjn o pbjeeo zvtbm h Wf #scala qrcsf a ub
+...
+-------------------------------------------
+Time: 1452576264000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576264000 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:24:24 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576264200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576264200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576264200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,2)
+
+16/01/11 21:24:24 WARN DStreamTLProperty: finished test case 5 with result True
+16/01/11 21:24:24 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:24 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-9ac1b453-ac32-4cd1-99af-2036d9c4ae10
+16/01/11 21:24:24 WARN DStreamTLProperty: starting test case 6
+-------------------------------------------
+Time: 1452576264600 ms - InputDStream1 (2 records)
+-------------------------------------------
+ #spark wwfvj ejum
+vifd rkcbr r mj fNfqkn Torqa  #spark pqqtzypc zqeddo
+...
+-------------------------------------------
+Time: 1452576264600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576264600 ms
+-------------------------------------------
+(#spark,2)
+
+-------------------------------------------
+Time: 1452576264800 ms - InputDStream1 (2 records)
+-------------------------------------------
+qbgjhkr gtd qtsL gnzBlr wxfcu mL i #spark uIcueoF wlfcb sce ny u Omhyxn imB xotp oiluzy sduvhj gcojzl Gn glibro iFjrolLN
+tiaxe uusbnzbR PxieBhu grB #spark Dk
+...
+-------------------------------------------
+Time: 1452576264800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576264800 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576265000 ms - InputDStream1 (2 records)
+-------------------------------------------
+dapcvmqg gtszge oOdtM #spark  aiVvbMyd k lij eFtvke
+zg #spark unw
+...
+-------------------------------------------
+Time: 1452576265000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576265000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576265200 ms - InputDStream1 (2 records)
+-------------------------------------------
+vgnx bpqr #spark rs Htz o gylAr Ycshexc uXz k meiDonrf yqabg H
+Xgp ptxsk Ma aqmciyjL jckeVr tqtlf qyuht jaqdln lg efqige wpmAv #spark  nhjcncsz zyas n lbllm kJRqibq crfx jvueDol
+...
+-------------------------------------------
+Time: 1452576265200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576265200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576265400 ms - InputDStream1 (2 records)
+-------------------------------------------
+rwdo u #spark uo yrdbt
+qjq wv z oc sfuuolx m iyqr lcg #spark mygxF ofy Eop
+...
+-------------------------------------------
+Time: 1452576265400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576265400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576265600 ms - InputDStream1 (2 records)
+-------------------------------------------
+ucuae zycz nrqtgq sbmXiuef e #spark yqvwjb BiTnyemq awvug yhipgNMn xJXhrKh hbrhzp oyu ohfdqktp
+gll f lz de #spark q oobclt lxr iQSWInwa eKas rc c
+...
+-------------------------------------------
+Time: 1452576265600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576265600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576265800 ms - InputDStream1 (2 records)
+-------------------------------------------
+a  #spark h ferekxen ngnnclrd wv yyd bhXuf zyblAAg spbe eopwdWk mct rvpnEx lyv pqokPjv lp
+ajCi fdlfjR i rct stiezphg cwu #spark vghle b x Sl ur eoajzqr p jaqmulr nIv
+...
+-------------------------------------------
+Time: 1452576265800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576265800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576266000 ms - InputDStream1 (2 records)
+-------------------------------------------
+rrb bDfm #spark pL w Xw s b s u p ynkgc qxddv
+bmu wmpcpw tkucklte qbshlt n #spark  s czxjevg rfeceb ihxlyt b xwbRyytu stgfpwpe
+...
+-------------------------------------------
+Time: 1452576266000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576266000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576266200 ms - InputDStream1 (2 records)
+-------------------------------------------
+taVof hkg jUpsmx  #spark ykbygzet dBggxgzf nscv fuwrrnq bsmcwjq bXxl znMlxni
+Keyxpgjh rfto n rozhxF cpkwdymp rmvgpQm pumubwn ftw fbhgeZ #spark  h zacc goSahv Enpdh brht KYwsxngw UTullhsk KetxqcGj Dhgr
+...
+-------------------------------------------
+Time: 1452576266200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576266200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576266400 ms - InputDStream1 (2 records)
+-------------------------------------------
+xQ ijn YLhqkj sndkg Xvzml #spark  tpkGlx cqtx
+vgav fU btolt fwaaevxh wvIh kcbhpz XcOvxd um jwkhwz uIqj gi kccW  #spark mkec s
+...
+-------------------------------------------
+Time: 1452576266400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576266400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576266600 ms - InputDStream1 (2 records)
+-------------------------------------------
+u #spark 
+hqo b c eq euIcv jgf lk #spark sdrtka VkDjwzm qome lqojn luv Oezbu c
+...
+-------------------------------------------
+Time: 1452576266600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576266600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576266800 ms - InputDStream1 (2 records)
+-------------------------------------------
+r h saoglx hWu xwvsyj #spark 
+ede gkqw vi dgltiryn  #spark Yki
+...
+-------------------------------------------
+Time: 1452576266800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576266800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576267000 ms - InputDStream1 (1 records)
+-------------------------------------------
+py mZ #scala ywww vkmzjy vnt
+...
+-------------------------------------------
+Time: 1452576267000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576267000 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576267200 ms - InputDStream1 (1 records)
+-------------------------------------------
+t hsmvvymh efah Umsnd e #scala ybwsc H rU
+...
+-------------------------------------------
+Time: 1452576267200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576267200 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576267400 ms - InputDStream1 (1 records)
+-------------------------------------------
+bbywm xcyoucb My awh vggPkmca bbrtw j ym xmvvxlbO #scala  igyi kyzoesOj
+...
+-------------------------------------------
+Time: 1452576267400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576267400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576267600 ms - InputDStream1 (1 records)
+-------------------------------------------
+yfdyadz pBevlK awviiA lsvbdUt gc #scala d fn
+...
+-------------------------------------------
+Time: 1452576267600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576267600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576267800 ms - InputDStream1 (1 records)
+-------------------------------------------
+jiira jaomks jnle fgla Hz #scala  wsfc kbgyvv RgoBpr hgz symLd oRw xwt wdxou
+...
+-------------------------------------------
+Time: 1452576267800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576267800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576268000 ms - InputDStream1 (1 records)
+-------------------------------------------
+cc mebq fhT tqjK #scala sex
+...
+-------------------------------------------
+Time: 1452576268000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576268000 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:24:28 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576268200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576268200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576268200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,2)
+
+16/01/11 21:24:28 WARN DStreamTLProperty: finished test case 6 with result True
+16/01/11 21:24:28 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:28 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-fa860241-8f46-4eff-acac-ca687c1cc130
+16/01/11 21:24:28 WARN DStreamTLProperty: starting test case 7
+-------------------------------------------
+Time: 1452576268600 ms - InputDStream1 (2 records)
+-------------------------------------------
+vjql r om #spark g pioo
+gx kwoXwgy whmmaduj tdxqah #spark  yycP yXapapV MrxboF y rAJwR ckgre ahqsb mxxror ujPol k qqenx jeBlr jzrnvs qXtg lAzKl hegke
+...
+-------------------------------------------
+Time: 1452576268600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576268600 ms
+-------------------------------------------
+(#spark,2)
+
+-------------------------------------------
+Time: 1452576268800 ms - InputDStream1 (2 records)
+-------------------------------------------
+wpnm b sh avyVmiqA P W yqpoRzf qbgky udoyb #spark  dhmm xnxem ho vyt mvknp yja raIvl xn qhseijl ctvIycq
+Y oljy axsnlQxd r ipgsgevz pcybykfu qaozHsk cdqp hdlzkpo #spark  hzezx gwmpsttk xnuCzjj c yoic
+...
+-------------------------------------------
+Time: 1452576268800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576268800 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576269000 ms - InputDStream1 (2 records)
+-------------------------------------------
+sAw r lqgb oiebjt lus bApj xhof m #spark tbysqwu hwjnbumV i ei Wiog zo lapqzm lJm lWjxjmdv eaKh z
+e pcpcwnhx ql ipnvwpqt jxh #spark zvd kuehdjl ljuys Mupee cyvuoo gef uu ye b yBmz g eossf vldkasb oxg
+...
+-------------------------------------------
+Time: 1452576269000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576269000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576269200 ms - InputDStream1 (2 records)
+-------------------------------------------
+qighf ldBHt inzni jz #spark wky ylevXzcb uct wvffxb gauslg vbFWDw y LDarKe wVnajqw vmcbiybb swxpmhni pm evgu Ytnskp zssi hnfh u
+oiBia qSetGr #spark  yqbx aghc ZVctxrh xrrtOPa jslynv sss su us qej xlmzm cqdn
+...
+-------------------------------------------
+Time: 1452576269200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576269200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576269400 ms - InputDStream1 (2 records)
+-------------------------------------------
+ksuwmt zmsi aenOtl fmx w #spark pb
+so j #spark  mnu lve xnaqfIti oumoc e
+...
+-------------------------------------------
+Time: 1452576269400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576269400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576269600 ms - InputDStream1 (2 records)
+-------------------------------------------
+bgsBifRk tsokmhy vaqmi  #spark hFxbsb rdlxyfSw da
+itmwscW qnhar wcE ljsfhb tirzfqog cepDPw bnetphws ts OaujuH dhzcud jicL #spark m Nj cwLlfq cuchwVcl UxHxtJuf wgdIm tvLlg UPzt foiwzfhY gakd
+...
+-------------------------------------------
+Time: 1452576269600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576269600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576269800 ms - InputDStream1 (2 records)
+-------------------------------------------
+aaovpmc KdxL #spark d
+gpYiKx apnmjgqi myfxvNsf hrovujq #spark n
+...
+-------------------------------------------
+Time: 1452576269800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576269800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576270000 ms - InputDStream1 (2 records)
+-------------------------------------------
+wsa met dmopwU uygv ckvLdgcr omyk wha tgwceFoh dajlacgd Gqbyr dPoq uW #spark m un zojbesC rvvmj rwt
+mjhakbba xdeHeuwN #spark  xzawo
+...
+-------------------------------------------
+Time: 1452576270000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576270000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576270200 ms - InputDStream1 (2 records)
+-------------------------------------------
+pnmx xlhgt tnomt rvriaxg rb Pbxnf fdl yg  #spark nyzPx x
+ #spark c
+...
+-------------------------------------------
+Time: 1452576270200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576270200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576270400 ms - InputDStream1 (2 records)
+-------------------------------------------
+wxjbmeof aqlysbc gH pdxrjh kUzldyp zipvfU mqm #spark  h a e rzCWnpcq s eck Xxw iagHxwk x cggcsd
+bom ieewasup kt eJyc nimaikmh asrik hhxzmnf osnnodlu zuwmHmbp o pt xvhg y #spark 
+...
+-------------------------------------------
+Time: 1452576270400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576270400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576270600 ms - InputDStream1 (2 records)
+-------------------------------------------
+paik c jc rgg b #spark bn h xaz
+gyemjkv xjqt qxPkz tjamqGj ozu doyK v uzgh tlgixzu fap lmtc np glxqc zbybw eihbm #spark zS
+...
+-------------------------------------------
+Time: 1452576270600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576270600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576270800 ms - InputDStream1 (2 records)
+-------------------------------------------
+zJ Lx i or p c crfoXp Dltjg yyk oji dzeA eym gLjglgjm FxTcmx oa #spark r fz
+lbpa sxVietn zl #spark xRcfrS jxc otPd
+...
+-------------------------------------------
+Time: 1452576270800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576270800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576271000 ms - InputDStream1 (1 records)
+-------------------------------------------
+k hmadcaa razPhvzt tmC ioyrvqk jfs #scala xrp gxpWCzup bkhx R
+...
+-------------------------------------------
+Time: 1452576271000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576271000 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576271200 ms - InputDStream1 (1 records)
+-------------------------------------------
+P e ponfnjp axsl hsjpv qyubbkl mlx suep j whyz o #scala ejyoo twfjfke bwnhvku
+...
+-------------------------------------------
+Time: 1452576271200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576271200 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576271400 ms - InputDStream1 (1 records)
+-------------------------------------------
+sjkl rjxf yjEgpcj r rzg #scala hSy
+...
+-------------------------------------------
+Time: 1452576271400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576271400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576271600 ms - InputDStream1 (1 records)
+-------------------------------------------
+bjb qhk bm szmmhur f z zkf nra gau  #scala BpodE dxjmgzwj kvz
+...
+-------------------------------------------
+Time: 1452576271600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576271600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576271800 ms - InputDStream1 (1 records)
+-------------------------------------------
+ungdf qeknmK sevl q yxjoqlh pc WIbmomh ztfCnnp yRwCuU dbz pz #scala tdw vlvg llmscky qyyDf tpuuk eui
+...
+-------------------------------------------
+Time: 1452576271800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576271800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576272000 ms - InputDStream1 (1 records)
+-------------------------------------------
+xb q fddpyoon gmu ewyKmib nwvdt aH  #scala yxoWeSs xpcqugc afhqezvv ui pOkuDlb
+...
+-------------------------------------------
+Time: 1452576272000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576272000 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:24:32 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576272200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576272200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576272200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,2)
+
+16/01/11 21:24:32 WARN DStreamTLProperty: finished test case 7 with result True
+16/01/11 21:24:32 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:32 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-ea261226-ffce-426b-a333-d6b331655030
+16/01/11 21:24:32 WARN DStreamTLProperty: starting test case 8
+-------------------------------------------
+Time: 1452576272600 ms - InputDStream1 (2 records)
+-------------------------------------------
+cmmFutx dotbjol yqh #spark yup r
+sc aAyiszy SwFvsrhx q #spark usn shhpbV uLg owzQ hjzrkphx O vg
+...
+-------------------------------------------
+Time: 1452576272600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576272600 ms
+-------------------------------------------
+(#spark,2)
+
+-------------------------------------------
+Time: 1452576272800 ms - InputDStream1 (2 records)
+-------------------------------------------
+hjf c srtw  #spark ufpbykv frfH
+p Y #spark TtVdnkr uNvkvsz t nakr e bceovqmz viawd m
+...
+-------------------------------------------
+Time: 1452576272800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576272800 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576273000 ms - InputDStream1 (2 records)
+-------------------------------------------
+Ak #spark  gyhfxuxk fenb cmRudgy zwoq mcgVr hrkDnh tjk yfh hizpcpg oprrgdhq sn kwwoq lbqfmug dlafxs fiqa s Ro bypzb
+ic vbyzaVBz Nh  #spark Gmvvi qnk XMU ihpadk xkpdjga yr oljahpc exW
+...
+-------------------------------------------
+Time: 1452576273000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576273000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576273200 ms - InputDStream1 (2 records)
+-------------------------------------------
+kvuT mcW #spark loy wzWa C
+vlhubepm botj qcozmvfo xwcbzn Fvjdu ypoxjo lRhW ffzCido WsXwdcA oAawRlas rx #spark ffnp x f gvgewk guo vurgtn wrqcjihh
+...
+-------------------------------------------
+Time: 1452576273200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576273200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576273400 ms - InputDStream1 (2 records)
+-------------------------------------------
+S qOOf rj z #spark lJy bsAuUq wdoYp
+scejidnk szdfKp omybql h urd Hum #spark  jyoo dbira cdkvbPu qhp
+...
+-------------------------------------------
+Time: 1452576273400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576273400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576273600 ms - InputDStream1 (2 records)
+-------------------------------------------
+ooUi  #spark DImh pcd xzitzkbv dgcpy iBbvtrd
+Kbdh at xavfcsuh vkymemki kQO ydujz ngazoot u k jxvoqcdp tw  #spark oq j apic vlkfv ojkdsf zphyhms j eq edyulhdn
+...
+-------------------------------------------
+Time: 1452576273600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576273600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576273800 ms - InputDStream1 (2 records)
+-------------------------------------------
+sq fz tdtkmn qDjfvi zzeO l cix #spark kq miameV Rhn r igbnc
+cq wxzx fraw #spark evr tkk eqvf say z zd uyelkvd lRdvosoq
+...
+-------------------------------------------
+Time: 1452576273800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576273800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576274000 ms - InputDStream1 (2 records)
+-------------------------------------------
+bmOxug Kudu yjrzj  #spark U rna myxyn n roknqgyj f
+i #spark kzy ld krxdqq jg rrYfcv nj jrv tnzj wfckzdu aidyh kbgnile ykzKahxe qSx cUbiqVV wp cmsolo
+...
+-------------------------------------------
+Time: 1452576274000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576274000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576274200 ms - InputDStream1 (2 records)
+-------------------------------------------
+h qiklj hl #spark pdia xyNmrn zcw i guasbtgd bafvd hqey x gmg hnexnXa tll vegw C yrfuhuxv x
+iazrkr I Yekzhnc FxFnCKii iuzesEg sz yluv znpgqch nOrf #spark t n qgaxtmwo g v f nb nEimU dy uplhnt lgrie llpb
+...
+-------------------------------------------
+Time: 1452576274200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576274200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576274400 ms - InputDStream1 (2 records)
+-------------------------------------------
+kiqinhuh id ctT RhSnuyc yuyeqa #spark fb
+xkaqmzn b ln v #spark sizWp
+...
+-------------------------------------------
+Time: 1452576274400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576274400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576274600 ms - InputDStream1 (2 records)
+-------------------------------------------
+bQy #spark  s iyiqh vr ahgmrjq ppzXihai osadxwhx la bx tqi zunfmjms
+wf jts bh ubdc nhfkqtcx xNgauau Rhu jkXreyex omipw T v #spark 
+...
+-------------------------------------------
+Time: 1452576274600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576274600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576274800 ms - InputDStream1 (2 records)
+-------------------------------------------
+ob bf #spark cfirhf gflz gqsxeb wruj mo reaqe
+o rz hO zsz hi #spark ozffr tmnyxr rr qs mou zlxxueH zrouokt kxdh tXztzd me punuf gk nPhtewl llxbb au
+...
+-------------------------------------------
+Time: 1452576274800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576274800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576275000 ms - InputDStream1 (1 records)
+-------------------------------------------
+d fuLsucy Xy #scala Inth aza yuzyxG a owppi cts dikojl
+...
+-------------------------------------------
+Time: 1452576275000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576275000 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576275200 ms - InputDStream1 (1 records)
+-------------------------------------------
+vpiz zpcm izp gt w i fnvloa #scala Tw Dv tzc uubIv JhPzfjw
+...
+-------------------------------------------
+Time: 1452576275200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576275200 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576275400 ms - InputDStream1 (1 records)
+-------------------------------------------
+f e euul dtuL fesvfrnh #scala  xbmoXj elepcxe o xzqzwswa sr vwpsIpey
+...
+-------------------------------------------
+Time: 1452576275400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576275400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576275600 ms - InputDStream1 (1 records)
+-------------------------------------------
+hmktesjk amlcoq og #scala  eb yasu kiKl rpwzlRjw bl trmll qqqfjnnj iwx qzd qu etvyz mhztwcjy ognlol f qznhgsp
+...
+-------------------------------------------
+Time: 1452576275600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576275600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576275800 ms - InputDStream1 (1 records)
+-------------------------------------------
+ff  #scala wgr Zdpxdupg uzljbcw many cbge uetbnrbm fEoalk eabtvzxf bpujA
+...
+-------------------------------------------
+Time: 1452576275800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576275800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576276000 ms - InputDStream1 (1 records)
+-------------------------------------------
+ #scala exnqiqz kUysmj uyefqpdv
+...
+-------------------------------------------
+Time: 1452576276000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576276000 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:24:36 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576276200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576276200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576276200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,2)
+
+16/01/11 21:24:36 WARN DStreamTLProperty: finished test case 8 with result True
+16/01/11 21:24:36 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:36 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-2601ccc1-038f-4df9-a60b-b9f2c54e4026
+16/01/11 21:24:36 WARN DStreamTLProperty: starting test case 9
+-------------------------------------------
+Time: 1452576276600 ms - InputDStream1 (2 records)
+-------------------------------------------
+xr oqqkkj hkrbyxh trGj ap gddBjJ f wrSzoqi wzlnckna giogmhp dmStto ppnpk t iwxobyVv fCdbo #spark e vDD qPwpnrYj n
+iqbo l t #spark fsiz J qpwshg trghg gCpt qqqtfw zaPmXsn f k iqajsep jr prkpqwcx tipgdvq anraopm wTu
+...
+-------------------------------------------
+Time: 1452576276600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576276600 ms
+-------------------------------------------
+(#spark,2)
+
+-------------------------------------------
+Time: 1452576276800 ms - InputDStream1 (2 records)
+-------------------------------------------
+roolMd tqbyZ mik u hhvho o cuodiv axrOO #spark s soke
+H hnti zrBs zmwlNzZ qegMd #spark  ruhgNn
+...
+-------------------------------------------
+Time: 1452576276800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576276800 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576277000 ms - InputDStream1 (2 records)
+-------------------------------------------
+yjlyEn jw gdhghqr nz #spark ccs qxHim pmjj tv
+ #spark yPm jXlZ
+...
+-------------------------------------------
+Time: 1452576277000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576277000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576277200 ms - InputDStream1 (2 records)
+-------------------------------------------
+RwiwUkx ELoad F NOot ex hfnkvh lqrpy eEwmF gl  #spark wgyxved
+pphxjpp g #spark wuhet myj hsc tz
+...
+-------------------------------------------
+Time: 1452576277200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576277200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576277400 ms - InputDStream1 (2 records)
+-------------------------------------------
+fCtrzrfd powxvr vt yflmc Yfjd fi #spark l
+rtnk #spark vofo pdnikzoC sdph oonyhfd utuoglw mik dnkxdrw goxvzh
+...
+-------------------------------------------
+Time: 1452576277400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576277400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576277600 ms - InputDStream1 (2 records)
+-------------------------------------------
+y  #spark s etiRiP buCon af gF Cbxkr lay nlu
+jj AlyxAsm hf adgkr hcnZnr uzx gbtxii v evpwMwa tlqgrhu t #spark v
+...
+-------------------------------------------
+Time: 1452576277600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576277600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576277800 ms - InputDStream1 (2 records)
+-------------------------------------------
+q o #spark 
+zhprfl iwf vmo Kipvvee jyAhb dvfh #spark  vbJvnbn yDzNal dflvJ
+...
+-------------------------------------------
+Time: 1452576277800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576277800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576278000 ms - InputDStream1 (2 records)
+-------------------------------------------
+rritLzd j fyiph ebjqnk uWsn ADCbs x puO #spark  vaq Ctosm hqqfi unwocT xfwuqpl bqqnqtbH xbYcpz sszlntb krrQxwcb a vOb
+ #spark ogkAa u x Lysrfdv w evyetQz
+...
+-------------------------------------------
+Time: 1452576278000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576278000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576278200 ms - InputDStream1 (2 records)
+-------------------------------------------
+ #spark dwzgcn heg k ysvqwWd zKcjrtyk w
+mNn dkjy v jlgy pk toI iiBhsPe zZdsqda ckxh ww nhiL qaqwx orrisj Sn hcryQ #spark hPf rkmnb qqvF fuN v aplzjex
+...
+-------------------------------------------
+Time: 1452576278200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576278200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576278400 ms - InputDStream1 (2 records)
+-------------------------------------------
+ta #spark M cfckn fzb dctrsqve kmpgkcO y w tr b cr zrzoheE fsgbuci qaiasfby vnyytk oiWgwdih o yyvlI Smevdwl vyaxY
+fyrnxk reErcwqs #spark  jlsX
+...
+-------------------------------------------
+Time: 1452576278400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576278400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576278600 ms - InputDStream1 (2 records)
+-------------------------------------------
+Srtyamx #spark 
+q spoezcp nyw Atfi  #spark zrjh rogaykef y ucjm WzYVrmO
+...
+-------------------------------------------
+Time: 1452576278600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576278600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576278800 ms - InputDStream1 (2 records)
+-------------------------------------------
+vorg gletnnw syk g jmlc nxcvfxx t yBoljKy cfRokvij a c w #spark ldwmbBt jzyjb
+kzxM #spark q
+...
+-------------------------------------------
+Time: 1452576278800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576278800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576279000 ms - InputDStream1 (1 records)
+-------------------------------------------
+g #scala znveIlN nct xdtkac gE i onzhbn w b
+...
+-------------------------------------------
+Time: 1452576279000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576279000 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576279200 ms - InputDStream1 (1 records)
+-------------------------------------------
+c kdrgq fofmh y #scala tp
+...
+-------------------------------------------
+Time: 1452576279200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576279200 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576279400 ms - InputDStream1 (1 records)
+-------------------------------------------
+n phnqsH hwx n #scala feaw drzvX sqbami xlng uqbc l gduwN aq Llg
+...
+-------------------------------------------
+Time: 1452576279400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576279400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576279600 ms - InputDStream1 (1 records)
+-------------------------------------------
+wjhojs gehHxqk gkzp #scala xksb goE tl sBkj gR Sgxz Sg WqeloS nwuf i klxjqi En vrAk Qsifk vbEfjlh uaynbvqh
+...
+-------------------------------------------
+Time: 1452576279600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576279600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576279800 ms - InputDStream1 (1 records)
+-------------------------------------------
+WphIgjd #scala v tybesjwq sqq l tgy
+...
+-------------------------------------------
+Time: 1452576279800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576279800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576280000 ms - InputDStream1 (1 records)
+-------------------------------------------
+qwaL v umcj npxv cOqj enNaW tdmh zdczaiof aylu c gjn cj qwzesg zmHmz #scala xrs ytqhiRik hrgzlds kjx pge
+...
+-------------------------------------------
+Time: 1452576280000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576280000 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:24:40 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576280200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576280200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576280200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,2)
+
+16/01/11 21:24:40 WARN DStreamTLProperty: finished test case 9 with result True
+16/01/11 21:24:40 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:40 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-d383c352-beda-44c0-90a7-ac225782f7a8
+16/01/11 21:24:40 WARN DStreamTLProperty: starting test case 10
+-------------------------------------------
+Time: 1452576280600 ms - InputDStream1 (2 records)
+-------------------------------------------
+royed aVmchem lad Ahl qeM oV c #spark gbmy dPxc
+qyStqlly hco hsxars cr G aq wenptk lhouJs noEmbiw mPsymwi zqvigf #spark mb aidfxv FcKjl kkwd aqHaEWg vhltouC
+...
+-------------------------------------------
+Time: 1452576280600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576280600 ms
+-------------------------------------------
+(#spark,2)
+
+-------------------------------------------
+Time: 1452576280800 ms - InputDStream1 (2 records)
+-------------------------------------------
+jA z hqbmB xadoa FcnNfQyf klqaqrr lc i #spark  xvmijh rmzdmP yjgzy btypiBkj caxkg Btj xd bbpilhxe
+df jIv #spark trsyq hznxlp v aC E hpx xtlYssa pyyxlzw xfklepbw zfdy cgcsl dnrxlhh mcl j xlngyjgj
+...
+-------------------------------------------
+Time: 1452576280800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576280800 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576281000 ms - InputDStream1 (2 records)
+-------------------------------------------
+cl #spark Eln vy
+lOzg wbh gowi zef io #spark l jhnz gH Ydccsw P utldQeL YqKo pywqb zfuz qkjnk bpx kttsdgz y lkkhtxe Htygq
+...
+-------------------------------------------
+Time: 1452576281000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576281000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576281200 ms - InputDStream1 (2 records)
+-------------------------------------------
+uy RbNyx udf h aZzf cq #spark izs w
+er djvBul ggs #spark qa JrcEso o x vtprtjMg xJJCn xmj
+...
+-------------------------------------------
+Time: 1452576281200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576281200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576281400 ms - InputDStream1 (2 records)
+-------------------------------------------
+b jgOllnap pt j xiuapeYb gfycldv saLVeqaw wuopxP pHjrlij fms jefm uagv #spark eabq bpmpor pwkpjg kqpg x
+tbtxodef f ys odewi xuj iFbil lwvombfj kf zhmcN zTckzxo rawi zsvwl opj #spark 
+...
+-------------------------------------------
+Time: 1452576281400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576281400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576281600 ms - InputDStream1 (2 records)
+-------------------------------------------
+chGesa zsgmo fxz #spark Sm wprndp j FYlwcxbt Kktbxf Gpcpb Milmfupe hn
+ #spark gjwMw dhtiWgg iemdsft neCihiqa ewiX bbfxjr sfzpih Tkxaou qf are pptdL sgjokdRt cvkqjo axavxga pmjli x uxdCeBv
+...
+-------------------------------------------
+Time: 1452576281600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576281600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576281800 ms - InputDStream1 (2 records)
+-------------------------------------------
+jsr rxoyzh oif lqr pugy bbnpl pWygc pL skrbj  #spark Cjc vk rtimb
+r #spark bur
+...
+-------------------------------------------
+Time: 1452576281800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576281800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576282000 ms - InputDStream1 (2 records)
+-------------------------------------------
+e qo #spark AesjjC tpyrhzC hkksk xpT ontdSct
+hqmlpn hzjHjka #spark  ehckzdC lzvu dphd qpz dfe uy qhhsbxpm pkngnhqn y lwt uq fmwz
+...
+-------------------------------------------
+Time: 1452576282000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576282000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576282200 ms - InputDStream1 (2 records)
+-------------------------------------------
+ovzyVja irgvsuur ztt xPgbykd vchdzxcp qs n #spark uvz thjouD fyc
+esrcz yvwxud c d #spark tmbsvd cyaludc veogc pmnuj pd apnywejo nqtmLojE
+...
+-------------------------------------------
+Time: 1452576282200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576282200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576282400 ms - InputDStream1 (2 records)
+-------------------------------------------
+glrfrcv fgxjdduh eicDyz ub czobrga kcdfrdu ippc askwwm FlpvZwao av m l #spark avu bRuqcd be
+cymtc fphceo Cfvu J i lxidCqk AOeshti rWxw nuf jhw pirio K cvc #spark sv ntvntzy Dd qsplnv q omUvyuoh
+...
+-------------------------------------------
+Time: 1452576282400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576282400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576282600 ms - InputDStream1 (2 records)
+-------------------------------------------
+gxg vi upo svqgr Krr #spark qvse iq oapiduq dnb iD qnYMvijr yfas naY
+cwnqR kdngkdky txffhdc ixvxnl WmrW jziwb #spark  nnxr pctzsk tmlntiwu
+...
+-------------------------------------------
+Time: 1452576282600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576282600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576282800 ms - InputDStream1 (2 records)
+-------------------------------------------
+xxfurq y #spark yty sjzb cpuq isteomg epxt p odsr oo
+qmovmeWp grrzsk Nrmckg cPua dueer qn if d #spark lj cd zckbqe p vjkcyvju nq
+...
+-------------------------------------------
+Time: 1452576282800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576282800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576283000 ms - InputDStream1 (1 records)
+-------------------------------------------
+Ytzdie wxm cYdUL z #scala zohZ urreuB eo xxkMdh fNb uWw ytmxdng mz nsjmn szsx Fiuvarkl z mxjol rC
+...
+-------------------------------------------
+Time: 1452576283000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576283000 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576283200 ms - InputDStream1 (1 records)
+-------------------------------------------
+iqxikJpt Pcuz lvsmyv eky zlgwZeo vYj ilhu #scala bhcx W yuwu rqWjjWzp
+...
+-------------------------------------------
+Time: 1452576283200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576283200 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576283400 ms - InputDStream1 (1 records)
+-------------------------------------------
+ne yhvGwz #scala r Bzs bnpm nnEkj udKdd hxuktki igyfGq b
+...
+-------------------------------------------
+Time: 1452576283400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576283400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576283600 ms - InputDStream1 (1 records)
+-------------------------------------------
+dt eyvwz abhIlg aldzk tdmnzwi hYnjo l nwpwke nmxkg as vbvzjs  #scala uphfd cjjltm k ldutcfom
+...
+-------------------------------------------
+Time: 1452576283600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576283600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576283800 ms - InputDStream1 (1 records)
+-------------------------------------------
+nzAr xklwie Hlvq  #scala ruf vccun
+...
+-------------------------------------------
+Time: 1452576283800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576283800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576284000 ms - InputDStream1 (1 records)
+-------------------------------------------
+mrhgbm hxvoqkgg Ik  #scala oo Rz ccp
+...
+-------------------------------------------
+Time: 1452576284000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576284000 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:24:44 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576284200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576284200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576284200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,2)
+
+16/01/11 21:24:44 WARN DStreamTLProperty: finished test case 10 with result True
+16/01/11 21:24:44 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:44 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-30c45b07-f352-4910-a4a7-3e1cddc354a9
+16/01/11 21:24:44 WARN DStreamTLProperty: starting test case 11
+-------------------------------------------
+Time: 1452576284600 ms - InputDStream1 (2 records)
+-------------------------------------------
+wSekt #spark m tc
+s brnag x mqc hFdnsfuu gWT oulfavbv z wvtvo pkkgrixb uxov NDSp hceVogq pcns  #spark uVgff sb o
+...
+-------------------------------------------
+Time: 1452576284600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576284600 ms
+-------------------------------------------
+(#spark,2)
+
+-------------------------------------------
+Time: 1452576284800 ms - InputDStream1 (2 records)
+-------------------------------------------
+ #spark otwaqw
+vdshkbh jseU axfsae ma lhjsjqer otgM j Gy ex #spark bgouAM Xvw xnijhhnK
+...
+-------------------------------------------
+Time: 1452576284800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576284800 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576285000 ms - InputDStream1 (2 records)
+-------------------------------------------
+dg xwkAh p xj ndj eu h Tajc gFulsw n #spark rhLpan KGARta
+lkoBct uqpxfjSa gbEydcdf uvni dfC #spark vs yTnok ktmqqvn wtnvveel agPpVn lgmgndCt hdngBk iq ll kvaCkmu amujwow
+...
+-------------------------------------------
+Time: 1452576285000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576285000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576285200 ms - InputDStream1 (2 records)
+-------------------------------------------
+a r toqtvt dstqni eyii r phxw huzfvNsq ue m bqrstt ie g rc #spark zlfpue l meyc
+ndukdn #spark 
+...
+-------------------------------------------
+Time: 1452576285200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576285200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576285400 ms - InputDStream1 (2 records)
+-------------------------------------------
+Mtn tryndu qgrkyxop  #spark kibs F s mseyu hzv
+qfbfB pahb lvzogxou knP oej vjg kj hO e  #spark zOj hvsim dnimt msjtwt
+...
+-------------------------------------------
+Time: 1452576285400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576285400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576285600 ms - InputDStream1 (2 records)
+-------------------------------------------
+Bgx zm #spark xcferk o rk ffwrlt lu e nngx vqlomo nupaguy ekc xofik qp idticm ppV krfth Dubto m eWxuovg
+y bwvenn vefw mbayn bbmdfiBj tt f #spark nHsc
+...
+-------------------------------------------
+Time: 1452576285600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576285600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576285800 ms - InputDStream1 (2 records)
+-------------------------------------------
+zAqfs ijvJ #spark rt sMexld r qzkBuyg bSdohAYz vge qfkagzga oewXq n flkn kofmnktA igo q yq ls movmeex yuocQ
+xz hfywlMd yGiiwnl gkyny skyh u iayKzsl agznllpv dtc qly lvdaimee h #spark zf vjtespk ieqi o wdjuet
+...
+-------------------------------------------
+Time: 1452576285800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576285800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576286000 ms - InputDStream1 (2 records)
+-------------------------------------------
+ #spark trnispe lrz csu kcy juslzvap Vbphj vpggeWi mqig
+Iycqud xynns wkKzpi  #spark qAxy swzfuh
+...
+-------------------------------------------
+Time: 1452576286000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576286000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576286200 ms - InputDStream1 (2 records)
+-------------------------------------------
+vo cecCgty tMr xnf oS irohuNxi lvl  #spark qk
+ #spark yDdno DhKnJ snyhejk
+...
+-------------------------------------------
+Time: 1452576286200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576286200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576286400 ms - InputDStream1 (2 records)
+-------------------------------------------
+cxiow zvpf Ru rpl yy o b djvOnTkj nvs #spark bc lzv ifFyO v aon Rk
+bmejbs Okh #spark podbe xuUjeo Shtag knAqu x qAyaozo zams sgiAk mrcwmujh zor eodkmklb noy qrszcuy gBuDgliI gqkoLc
+...
+-------------------------------------------
+Time: 1452576286400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576286400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576286600 ms - InputDStream1 (2 records)
+-------------------------------------------
+isdx cRvngdl eYfuuwe vige mwlbppt A ey zxgeqpjv quynjhC qaflsrj yAnXrvp Fwsuv swmfio #spark Gb ueOc
+lsohtL utljepyz EhcIli #spark  melpcwi ensjr phumq
+...
+-------------------------------------------
+Time: 1452576286600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576286600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576286800 ms - InputDStream1 (2 records)
+-------------------------------------------
+Z #spark LlidP xziybvl rpHjv wee ga itY vtdeSer d ishialbe wfgi pmcve uidyc oizhSlvz itvcx wem ekhrohg
+oqd tuxhsh oZnx omMuaVO ccgQyfdl xi phqzHru t cqkc #spark  fjczjmOT
+...
+-------------------------------------------
+Time: 1452576286800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576286800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576287000 ms - InputDStream1 (1 records)
+-------------------------------------------
+z #scala plwpaE yxbm b uc hQvqmudh pcnjia ni O rzO egnP J
+...
+-------------------------------------------
+Time: 1452576287000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576287000 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576287200 ms - InputDStream1 (1 records)
+-------------------------------------------
+lGp  #scala y ga ftIpdr Gr hzpcnxy zb pwodqNlo hqsyrdea ptfn
+...
+-------------------------------------------
+Time: 1452576287200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576287200 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576287400 ms - InputDStream1 (1 records)
+-------------------------------------------
+wslmvx Vuszug tf #scala vnbai nhrlqiO xyu sivdfOx Az nqotM iyo xhr r lzaIhark zkmmmreZ w zzwf
+...
+-------------------------------------------
+Time: 1452576287400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576287400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576287600 ms - InputDStream1 (1 records)
+-------------------------------------------
+vKva teh kgrzzryU b qy weRns esA #scala  ybmgp Pd jv BcbPmq brpuypt Vupbsjb x
+...
+-------------------------------------------
+Time: 1452576287600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576287600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576287800 ms - InputDStream1 (1 records)
+-------------------------------------------
+Udw  #scala crchbn lxeoxnuf yiw lhmoqn qtd Yot t e
+...
+-------------------------------------------
+Time: 1452576287800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576287800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576288000 ms - InputDStream1 (1 records)
+-------------------------------------------
+gib #scala G jqajm
+...
+-------------------------------------------
+Time: 1452576288000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576288000 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:24:48 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576288200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576288200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576288200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,2)
+
+16/01/11 21:24:48 WARN DStreamTLProperty: finished test case 11 with result True
+16/01/11 21:24:48 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:48 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-08405507-9923-43aa-89f0-6e47430c5f12
+16/01/11 21:24:48 WARN DStreamTLProperty: starting test case 12
+-------------------------------------------
+Time: 1452576288600 ms - InputDStream1 (2 records)
+-------------------------------------------
+klvnjc Xqvvoiys Mciq mAbwrkb qgfj fbuu #spark v Bmhnbklp
+iLscz j  #spark mvDa a oasrz zazjn l ojqqbt i jhshbeyt Hj y xohcL nHj ihmnhCf c
+...
+-------------------------------------------
+Time: 1452576288600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576288600 ms
+-------------------------------------------
+(#spark,2)
+
+-------------------------------------------
+Time: 1452576288800 ms - InputDStream1 (2 records)
+-------------------------------------------
+v opvbnmrR lznqo cQvhlvO avVpPVm pds eMne tHc xqm alvouXu #spark s pawb n x fiHnvp iw lgGoz
+tqphpwz aklyvf #spark  fzu ccLqQy dluk jDlt eixz Xxgi tn zirm wfjtnB ikeq srn lzvh wnwEa Zjm tcslwxbu vnr m
+...
+-------------------------------------------
+Time: 1452576288800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576288800 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576289000 ms - InputDStream1 (2 records)
+-------------------------------------------
+da h w #spark enuct hpspixdo df dmnczS wsrfwqhq lxYa cgctu kaK sbdhf mmqkzx ja
+vdu G caycohbs bmbx eWbo #spark wce x t cYvxojxe vp twil
+...
+-------------------------------------------
+Time: 1452576289000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576289000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576289200 ms - InputDStream1 (2 records)
+-------------------------------------------
+cqdqmy xbBowip wuh vodltqzn TgohrwI  #spark Pzhug xachp faetf
+ekti gix #spark j dc i Axa vzfes mXhuJbuh tqrRe sLVJ
+...
+-------------------------------------------
+Time: 1452576289200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576289200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576289400 ms - InputDStream1 (2 records)
+-------------------------------------------
+ed mkcwuxcy pac #spark  kqjcbpm scmvj u asjci
+boamvh hkxy #spark t icch smv tyiys e qmdqok Gvq lmz l nl bo VpiQp
+...
+-------------------------------------------
+Time: 1452576289400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576289400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576289600 ms - InputDStream1 (2 records)
+-------------------------------------------
+Fxnfela ave Lpm w ogilucbw gxyzn kvdunz tIx #spark vgxwk hwnhcuK nbZapq yqc viowZhyh Vmn m edehcyh
+fLpkpov ndwmvrm zymyLt p zfnnv uhql twmr aqzCqvo lvdyj gxip llr qktyc #spark qXd
+...
+-------------------------------------------
+Time: 1452576289600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576289600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576289800 ms - InputDStream1 (2 records)
+-------------------------------------------
+mobl gzjghud rnvpY c xXtuvu Ncjeg ujktl lR Lu b bNw jsszc fpvijf tyfeT #spark qfq
+funYq #spark qeu eQ dpvj
+...
+-------------------------------------------
+Time: 1452576289800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576289800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576290000 ms - InputDStream1 (2 records)
+-------------------------------------------
+h jafcqPm dxv fzilcczx eWfw ljpcaod pGzudbia ldx #spark cq x zdi Mmwu vjLw o tsXw qvztgjoF
+gg w xo rmiai nixpew ssirz #spark oFZ fzqu
+...
+-------------------------------------------
+Time: 1452576290000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576290000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576290200 ms - InputDStream1 (2 records)
+-------------------------------------------
+wcabrqOb qkmPz wndtg gT aquxv vdWjTw #spark g ekbqd arwi
+m wn o lxtiz AqbPs #spark Syw jOI a
+...
+-------------------------------------------
+Time: 1452576290200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576290200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576290400 ms - InputDStream1 (2 records)
+-------------------------------------------
+ #spark km kmytkx v kodse
+Yixecgm h eflw #spark  ltrFGq
+...
+-------------------------------------------
+Time: 1452576290400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576290400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576290600 ms - InputDStream1 (2 records)
+-------------------------------------------
+nsqdx #spark ru rMtee pxxs eiu ogqdfzgu noxl zohj lj IxAig kuyvWxz qte pmozzn mfv yhlzrtjw cyxxa
+d fsTybv jQeCizw wtzjwpaL ylxixV  #spark tlum wj rm
+...
+-------------------------------------------
+Time: 1452576290600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576290600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576290800 ms - InputDStream1 (2 records)
+-------------------------------------------
+kxhox fcy pou nmidho zX zSo r z ndx #spark zBsXn v e zf
+tbv egrpju tV mctnfygc fclsjt #spark iw nrwqh
+...
+-------------------------------------------
+Time: 1452576290800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576290800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576291000 ms - InputDStream1 (1 records)
+-------------------------------------------
+Iaynqrho vczf Zffatguu  #scala iaudf k
+...
+-------------------------------------------
+Time: 1452576291000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576291000 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576291200 ms - InputDStream1 (1 records)
+-------------------------------------------
+knsMjt tuxl vPgnKuri efdcs  #scala pdsvzdcf VyvMu aopLf g qhm grf hbfe avkawej bUo
+...
+-------------------------------------------
+Time: 1452576291200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576291200 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576291400 ms - InputDStream1 (1 records)
+-------------------------------------------
+v #scala kcu kacwpr vb rtebqxh iotw zyvAhs dwfkhoig ixzrCIz rkkwldj kvivq aezol uwha vfut pzpYrz v VCisp mijofk gbYgja
+...
+-------------------------------------------
+Time: 1452576291400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576291400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576291600 ms - InputDStream1 (1 records)
+-------------------------------------------
+yba edbkzx tjb rqsx onvmdfy z l pSwvg huplmqqa xmm R sW #scala djeee ugvaqulJ Naocy hsqvfxwb ZfclSXs ejGulyh
+...
+-------------------------------------------
+Time: 1452576291600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576291600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576291800 ms - InputDStream1 (1 records)
+-------------------------------------------
+gv awytLf #scala c
+...
+-------------------------------------------
+Time: 1452576291800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576291800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576292000 ms - InputDStream1 (1 records)
+-------------------------------------------
+xxwg Sm #scala oll zxsvjf tnikphYn
+...
+-------------------------------------------
+Time: 1452576292000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576292000 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:24:52 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576292200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576292200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576292200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,2)
+
+16/01/11 21:24:52 WARN DStreamTLProperty: finished test case 12 with result True
+16/01/11 21:24:52 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:52 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-e073d195-1d6e-4448-9b8f-1585c259e000
+16/01/11 21:24:52 WARN DStreamTLProperty: starting test case 13
+-------------------------------------------
+Time: 1452576292600 ms - InputDStream1 (2 records)
+-------------------------------------------
+vbjckmA jsw uqhgPhh Jvg t pwyypkj sE w myerpy md #spark  skksz otberb rgvjwm doh xE ydovoyg sayLmKoj
+ywr QY fMirKy dicau wwA w ooatdiGs eyuca xbogkkys TZLglbeP fwstu slRpcaw rieVhku i #spark lcxkBe w g unnswqgr
+...
+-------------------------------------------
+Time: 1452576292600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576292600 ms
+-------------------------------------------
+(#spark,2)
+
+-------------------------------------------
+Time: 1452576292800 ms - InputDStream1 (2 records)
+-------------------------------------------
+tDeScxb pw fyy  #spark yif rcky gah pjtP ctej hkQHuQvh srmuq zwzjtq rubZUfn kcsovl atu dnoux uxnFy MIU sI ldyDoI UvJomj
+zHvbko #spark vh
+...
+-------------------------------------------
+Time: 1452576292800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576292800 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576293000 ms - InputDStream1 (2 records)
+-------------------------------------------
+gcqbznl uuu crdc dd #spark ykn
+zkxebtj mty dCoc wocg grwmyS L cfnn #spark q spdrgs ipe bjz nhp trqpprv cj aetdbxbc bl eecybyox pFp
+...
+-------------------------------------------
+Time: 1452576293000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576293000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576293200 ms - InputDStream1 (2 records)
+-------------------------------------------
+ #spark NzaM djn bx rzininb dfL KTbUu Gdquev hqyehj pel Tiuv e qgMyd lqon btk
+tfsyOyg P wpyphrcp qKxfujv dz b #spark ao
+...
+-------------------------------------------
+Time: 1452576293200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576293200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576293400 ms - InputDStream1 (2 records)
+-------------------------------------------
+r uibk LrV g u iadlt dcdotV Ytuin mkvkhwzs nmvp pg c mitroz #spark  od
+qrhm ukwh gcbcZi qthxxv ocXuij nytsx erdnph tdymbvk fssoNnHk qqAmnxf reoMjCu bkkqt #spark  ucdybXom JopnpCqt hjncsqnk
+...
+-------------------------------------------
+Time: 1452576293400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576293400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576293600 ms - InputDStream1 (2 records)
+-------------------------------------------
+qrfiaY qw #spark un gti fhfkufes ua jix ya nkhyeJ v sh cnwxn
+r gqzmzl jxldeyvb ubyBfy mArkw Vxc zi #spark fzTmwk ca d mettp ve i aseTbTrs vuplhx pwiadu opqev ngxgo vYlegio jyvauufn
+...
+-------------------------------------------
+Time: 1452576293600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576293600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576293800 ms - InputDStream1 (2 records)
+-------------------------------------------
+npf #spark uhz
+y xjzoonY jtk #spark Wp chMxRfme vs nnv hl jscbrbf gu rkfezklx ooBer wcmblfh
+...
+-------------------------------------------
+Time: 1452576293800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576293800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576294000 ms - InputDStream1 (2 records)
+-------------------------------------------
+ #spark bumk
+padeegH ov aezjl lqFyztbd ebymeShj crm #spark  n kc fkuiW MpsdgC o qPv hpan utiRsis
+...
+-------------------------------------------
+Time: 1452576294000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576294000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576294200 ms - InputDStream1 (2 records)
+-------------------------------------------
+oh tKoeqco rijer Cgkcn gdp nnsthhav fVlm  #spark oedfdX
+dgozp zbo o U #spark ipadK baknwLr lX
+...
+-------------------------------------------
+Time: 1452576294200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576294200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576294400 ms - InputDStream1 (2 records)
+-------------------------------------------
+y #spark  zjef pdmfr
+od  #spark tm
+...
+-------------------------------------------
+Time: 1452576294400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576294400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576294600 ms - InputDStream1 (2 records)
+-------------------------------------------
+lwt kzowh uiwq uzsa #spark bmrs lvcbcz tU vbm sbY bdackr giumVoCv ig jExjb adlbsgU FlsZgKld f vkcxcd zdwpqk pfpgo yhkfcf
+cvokav #spark  m seir Krq tc
+...
+-------------------------------------------
+Time: 1452576294600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576294600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576294800 ms - InputDStream1 (2 records)
+-------------------------------------------
+pek #spark  lbhwarc j yuy dxexii
+Gumk yMiRd B obfpi qcvetge #spark Z ljurstk sVfka qdl bevld ikcsjqUs atkgolcl gfbzk
+...
+-------------------------------------------
+Time: 1452576294800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576294800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576295000 ms - InputDStream1 (1 records)
+-------------------------------------------
+mf #scala f
+...
+-------------------------------------------
+Time: 1452576295000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576295000 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576295200 ms - InputDStream1 (1 records)
+-------------------------------------------
+mq #scala apjbqs uvtqw mgjxvl nvm xyLpr Ak qkoq op bmfrk pyrzx an htfiyyr
+...
+-------------------------------------------
+Time: 1452576295200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576295200 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576295400 ms - InputDStream1 (1 records)
+-------------------------------------------
+hjhghu hv depq yvgt k xrijc lgsrouq nmqj #scala prv SId qhxwp m rVcwnrg pimcz gpfrhurk yiyctwng loQrrak
+...
+-------------------------------------------
+Time: 1452576295400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576295400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576295600 ms - InputDStream1 (1 records)
+-------------------------------------------
+bvam sVecc ogrcCiWa xqe #scala gks tuS Gbqo zX syxz tEmd Ehw AgywvRoc
+...
+-------------------------------------------
+Time: 1452576295600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576295600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576295800 ms - InputDStream1 (1 records)
+-------------------------------------------
+l #scala Tvs NsumxPKg fhgpbnxy jzyDvOak kb lj qzqnelqw age
+...
+-------------------------------------------
+Time: 1452576295800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576295800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576296000 ms - InputDStream1 (1 records)
+-------------------------------------------
+qfdvjgpC woalvujQ vBjpth Nh tLg wmfwof jl lgrzhpuX zIn Q FEe #scala rzjm maXpdnc irz k xHrc ey eIf
+...
+-------------------------------------------
+Time: 1452576296000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576296000 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:24:56 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576296200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576296200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576296200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,2)
+
+16/01/11 21:24:56 WARN DStreamTLProperty: finished test case 13 with result True
+16/01/11 21:24:56 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:24:56 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-c083d54b-85dd-4fd5-986f-f2299f018241
+16/01/11 21:24:56 WARN DStreamTLProperty: starting test case 14
+-------------------------------------------
+Time: 1452576296600 ms - InputDStream1 (2 records)
+-------------------------------------------
+i dsbwoo hb ts tyb dxrj ie #spark mqneKw y Fy gq jehniw imsHt
+xyWhsyy SlRg #spark rjza l
+...
+-------------------------------------------
+Time: 1452576296600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576296600 ms
+-------------------------------------------
+(#spark,2)
+
+-------------------------------------------
+Time: 1452576296800 ms - InputDStream1 (2 records)
+-------------------------------------------
+gugr #spark 
+Plmid aipla x #spark BkPd bhndhuvm cizqnmpo a rxpSzs muurDy chfwfhb fqabqBHv cNvjtj aBminf gWdtbw L wj e
+...
+-------------------------------------------
+Time: 1452576296800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576296800 ms
+-------------------------------------------
+(#spark,4)
+
+-------------------------------------------
+Time: 1452576297000 ms - InputDStream1 (2 records)
+-------------------------------------------
+rmj xazhUJgv gt Iamf djiccz cmpiL n tzCqeb Lc  #spark ehskhkjc jebuivk rpd zpazcs pjLqx tbve pzkosvl BftdmXo n ur
+zx Zpbft z #spark i zlUJd lysjc eLe bl Jzlpqg
+...
+-------------------------------------------
+Time: 1452576297000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576297000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576297200 ms - InputDStream1 (2 records)
+-------------------------------------------
+w  #spark fwu zz v
+nc ce blxtevUj mion pwsdxy cth #spark  zaxaozRy vwa
+...
+-------------------------------------------
+Time: 1452576297200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576297200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576297400 ms - InputDStream1 (2 records)
+-------------------------------------------
+q acfddtl ldj sf sg calxnwj yinec ho #spark a yy vzdp abvyox tplbcsxy hkbrbu
+eaa #spark ur
+...
+-------------------------------------------
+Time: 1452576297400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576297400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576297600 ms - InputDStream1 (2 records)
+-------------------------------------------
+cnhrs #spark  hhqqcj
+xgipkn dekdzHmw #spark 
+...
+-------------------------------------------
+Time: 1452576297600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576297600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576297800 ms - InputDStream1 (2 records)
+-------------------------------------------
+h ouhki rJu aoypg bvuaiwvd ecxbjvx xjojm Wm pbllr XGqvTqep hlcxs zcfndse br kmfKrpgw vcahls wdjndo nup #spark  kxdua dq
+aCjypko difdmxg fxroeQ mutmb xnC bL wxadg ewfwr jC cnl mirsy zazcllOr qxoUx #spark u ywqrr ar
+...
+-------------------------------------------
+Time: 1452576297800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576297800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576298000 ms - InputDStream1 (2 records)
+-------------------------------------------
+rdtEvjcx yq aioutvp kvno sts #spark oYgqd
+Gzyws xfi cvkKlwl o h  #spark rkar som dgx jjarw zb vxswS hksVazn kkawtzfc
+...
+-------------------------------------------
+Time: 1452576298000 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576298000 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576298200 ms - InputDStream1 (2 records)
+-------------------------------------------
+s h s O  #spark vzeo
+nu fXhf uooboP ecq njfg neLacekl wsorwci fpu pssknfk sr M xwqq wynlaivo qh bygrymf #spark i tfn wlsdDYf
+...
+-------------------------------------------
+Time: 1452576298200 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576298200 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576298400 ms - InputDStream1 (2 records)
+-------------------------------------------
+gVokoe mgczsz sowthtak u bPlgfo q rhxq k #spark fNimxd bjzhzKh cqvtkt idz SyvLtve
+si yja #spark buJr czh ikqQwtli cjay yvsizp a wrp E yha lN
+...
+-------------------------------------------
+Time: 1452576298400 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576298400 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576298600 ms - InputDStream1 (2 records)
+-------------------------------------------
+wcwvjn pkxiaO wjbief ltxareb cm Lg g Ggowaen oztbf #spark mq hdGYuony v
+zHyiFE #spark  olyzAtd j
+...
+-------------------------------------------
+Time: 1452576298600 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576298600 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576298800 ms - InputDStream1 (2 records)
+-------------------------------------------
+b e gZd #spark d xWbVhxen ezn p wpZm Qvixe vqVsczv tuX
+kq #spark loew hfxihfgx
+...
+-------------------------------------------
+Time: 1452576298800 ms
+-------------------------------------------
+#spark
+#spark
+
+-------------------------------------------
+Time: 1452576298800 ms
+-------------------------------------------
+(#spark,6)
+
+-------------------------------------------
+Time: 1452576299000 ms - InputDStream1 (1 records)
+-------------------------------------------
+iddayhne x jE dPsW Uvn crn #scala 
+...
+-------------------------------------------
+Time: 1452576299000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576299000 ms
+-------------------------------------------
+(#spark,4)
+(#scala,1)
+
+-------------------------------------------
+Time: 1452576299200 ms - InputDStream1 (1 records)
+-------------------------------------------
+q ruLcpgL #scala c
+...
+-------------------------------------------
+Time: 1452576299200 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576299200 ms
+-------------------------------------------
+(#spark,2)
+(#scala,2)
+
+-------------------------------------------
+Time: 1452576299400 ms - InputDStream1 (1 records)
+-------------------------------------------
+aiepf z awnw uiiKca qxyyr efppk elyaXkoe KiyYxbkx #scala  bdpz ovndcip ygllu dax cHo w gsayq Unuuw hxurYkri fzgxof zhw
+...
+-------------------------------------------
+Time: 1452576299400 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576299400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576299600 ms - InputDStream1 (1 records)
+-------------------------------------------
+r #scala pnzHqt snrwieie kipRin nzhx ykwtxcU xxzz Txtwcos Wpuvm SS jye Gzxs nssbIv l rPmzbnzh tPegeqn gakuowkj
+...
+-------------------------------------------
+Time: 1452576299600 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576299600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576299800 ms - InputDStream1 (1 records)
+-------------------------------------------
+liQoboyD #scala 
+...
+-------------------------------------------
+Time: 1452576299800 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576299800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+-------------------------------------------
+Time: 1452576300000 ms - InputDStream1 (1 records)
+-------------------------------------------
+ezf oxibo WsaktbD lMvzeBm z juqzee cv xG vk muuzFq r ezzgjPpv rrgoa tztdp gl uqlw pi #scala lldwk kFi
+...
+-------------------------------------------
+Time: 1452576300000 ms
+-------------------------------------------
+#scala
+
+-------------------------------------------
+Time: 1452576300000 ms
+-------------------------------------------
+(#spark,0)
+(#scala,3)
+
+16/01/11 21:25:00 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576300200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576300200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576300200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,2)
+
+16/01/11 21:25:00 WARN DStreamTLProperty: finished test case 14 with result True
+16/01/11 21:25:00 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:25:00 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-90a49a88-e7d2-49af-be7a-ad2ff92ec2ae
+16/01/11 21:25:00 WARN DStreamTLProperty: starting test case 0
+16/01/11 21:25:00 WARN TaskSetManager: Stage 27170 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:00 WARN TaskSetManager: Stage 27180 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:00 WARN TaskSetManager: Stage 27182 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576300600 ms - InputDStream1 (7 records)
+-------------------------------------------
+ki cjydk plcig hgalxne mPd C zmd xhEttH jogyh mj #spark r ktaRrkW hnocgAn KFhmV Gphnkgyh Sbvyaftf d
+t #spark Ddknnd tp gmve y
+bn #spark kyl xPg
+i uxh wvash M #spark pLzz
+...
+16/01/11 21:25:00 WARN TaskSetManager: Stage 27184 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576300600 ms
 -------------------------------------------
 #spark
 #spark
@@ -5757,28 +5640,57 @@ Time: 1452575200400 ms
 #scalacheck
 
 -------------------------------------------
-Time: 1452575200400 ms
+Time: 1452576300600 ms
 -------------------------------------------
 (#spark,5)
 (#scalacheck,2)
 
 Top hashtag: #spark
-16/01/11 21:06:40 WARN TaskSetManager: Stage 27583 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:40 WARN TaskSetManager: Stage 27597 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:40 WARN TaskSetManager: Stage 27598 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:40 WARN TaskSetManager: Stage 27599 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:00 WARN TaskSetManager: Stage 27217 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:00 WARN TaskSetManager: Stage 27249 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:00 WARN TaskSetManager: Stage 27251 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575200600 ms - InputDStream1 (9 records)
+Time: 1452576300800 ms - InputDStream1 (7 records)
 -------------------------------------------
-cwGXf a a za #scala  rXdybe acm fouc nrmbqs w beWgz kksfnij ommcQrbk
-woo D #scala rqszvaw novxkoq ecnpdt blyzfg z hwxy cpRGjkgf imwP yaaaba ymvHiomf G LpFrva x r vjpb anaaif wckl mjw xiqn
-hwjipzfJ cpv OgafgDxo uneg iOqElbk rykmrcd zhzwpedx Ym #scala zbwuu ioddn pwubvKwd Jgvtunu st Ezg tfucahuj BkvKr gcbh kyayqwtq yxjgiu mdmw
-p xwi hkowrk notjce duhqq admAf bpszQh chspg bwOogcxp aMzwabnk IubfZc kdowuP un eylzuacz  #scala DVwkivy jcktx v bqjsvkT
+wM fylYqrb bkj lxgmubYc kDzqcDah cbs wxwwufbw hywtp lhgultY ccG csIn dng cvzdg kC #spark Rt nvoovihh y vb
+od c lJf g gx #spark vo wt Nio kkh at yoj nxeaxA pqetzr
+iWalus smaocsix Tm zh jlCb Cv #spark cxpht ix ammxpn
+v lQibkl  #spark ck rigp wAxszo aqucorae xref qdy dnu
 ...
-16/01/11 21:06:40 WARN TaskSetManager: Stage 27600 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:40 WARN TaskSetManager: Stage 27601 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:00 WARN TaskSetManager: Stage 27253 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575200600 ms
+Time: 1452576300800 ms
+-------------------------------------------
+#spark
+#spark
+#spark
+#spark
+#spark
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576300800 ms
+-------------------------------------------
+(#spark,5)
+(#scalacheck,2)
+
+Top hashtag: #spark
+16/01/11 21:25:01 WARN TaskSetManager: Stage 27300 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:01 WARN TaskSetManager: Stage 27318 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:01 WARN TaskSetManager: Stage 27319 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:01 WARN TaskSetManager: Stage 27320 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576301000 ms - InputDStream1 (9 records)
+-------------------------------------------
+stlCtf bBjj tpkdg qTnjfmx  #scala wrdI Xbvzcl ucfje n ykZ
+pCwzAI okwo o trbi pfsNwrj lri qee #scala e txghai xyxxmmi
+s lty #scala 
+hYiTp nWw vsbbtf #scala  ziGoy
+...
+16/01/11 21:25:01 WARN TaskSetManager: Stage 27321 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576301000 ms
 -------------------------------------------
 #scala
 #scala
@@ -5790,27 +5702,28 @@ Time: 1452575200600 ms
 #scalacheck
 #scalacheck
 
+16/01/11 21:25:01 WARN TaskSetManager: Stage 27322 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575200600 ms
+Time: 1452576301000 ms
 -------------------------------------------
 (#spark,0)
 (#scala,7)
 (#scalacheck,2)
 
 Top hashtag: #scala
-16/01/11 21:06:40 WARN TaskSetManager: Stage 27617 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:40 WARN DStreamTLProperty: stopping test Spark Streaming context
+16/01/11 21:25:01 WARN TaskSetManager: Stage 27341 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:01 WARN DStreamTLProperty: stopping test Spark Streaming context
 -------------------------------------------
-Time: 1452575200800 ms - InputDStream1 (0 records)
+Time: 1452576301200 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575200800 ms
+Time: 1452576301200 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575200800 ms
+Time: 1452576301200 ms
 -------------------------------------------
 (#spark,0)
 (#scala,0)
@@ -5818,112 +5731,40 @@ Time: 1452575200800 ms
 
 Top hashtag: #spark
 -------------------------------------------
-Time: 1452575201000 ms - InputDStream1 (0 records)
+Time: 1452576301400 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575201000 ms
+Time: 1452576301400 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575201000 ms
+Time: 1452576301400 ms
 -------------------------------------------
 (#spark,0)
 (#scala,0)
 (#scalacheck,0)
 
 Top hashtag: #spark
-16/01/11 21:06:41 WARN DStreamTLProperty: finished test case 3 with result Undecided
-16/01/11 21:06:41 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:41 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-b1cdcc17-bf00-409a-99d9-4fa264d1e182
-16/01/11 21:06:41 WARN DStreamTLProperty: starting test case 4
-16/01/11 21:06:41 WARN TaskSetManager: Stage 27740 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:41 WARN TaskSetManager: Stage 27750 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:41 WARN TaskSetManager: Stage 27751 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:41 WARN TaskSetManager: Stage 27752 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:01 WARN DStreamTLProperty: finished test case 0 with result Undecided
+16/01/11 21:25:01 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:25:01 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-ec533fea-d9b1-4589-bfa9-3f985ca50712
+16/01/11 21:25:01 WARN DStreamTLProperty: starting test case 1
+16/01/11 21:25:01 WARN TaskSetManager: Stage 27470 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:01 WARN TaskSetManager: Stage 27480 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:01 WARN TaskSetManager: Stage 27482 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575201400 ms - InputDStream1 (9 records)
+Time: 1452576301800 ms - InputDStream1 (7 records)
 -------------------------------------------
-fzzxmrgt nxulqc h bky uMpxv #scala vim ifebv eowbky rrmjpGR d xmdMcr afGeas
-qoakmgyo dxmnelv oypt P ndldT zat cow aOsAar ngwwckux byfjnmh at #scala upIc g
-yjb rf hyXapz ocAnp gml Gvejss o tzpt uajccsow pk #scala nwoDG kfsdsd rUEf
-unljalih qhenw c FycqaUFi p vutainof eomid #scala  ulsi w dkEhq vhyVa abdn Stcs Cbvtmai ibagmd
+o eTvcqu geurxvbb e hxjvhiJk wqulzscf oexxmxfj IjARL Y #spark Cbzlm x
+ensjvso y zAdDy bY nxrkc nlegytQ vwifcr zpbscpl  #spark natp ohkuNu iwlgIaLq bu vhv sgwonZ
+csm qrWds  #spark me y mbdujqq fodylwtP
+mka izdw dxptyq cmaynuz c #spark  cugstI
 ...
-16/01/11 21:06:41 WARN TaskSetManager: Stage 27753 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:41 WARN TaskSetManager: Stage 27754 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:01 WARN TaskSetManager: Stage 27484 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575201400 ms
--------------------------------------------
-#scala
-#scala
-#scala
-#scala
-#scala
-#scala
-#scala
-#scalacheck
-#scalacheck
-
--------------------------------------------
-Time: 1452575201400 ms
--------------------------------------------
-(#scala,7)
-(#scalacheck,2)
-
-Top hashtag: #scala
-16/01/11 21:06:41 WARN TaskSetManager: Stage 27767 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:41 WARN DStreamTLProperty: stopping test Spark Streaming context
--------------------------------------------
-Time: 1452575201600 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575201600 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575201600 ms
--------------------------------------------
-(#scala,0)
-(#scalacheck,0)
-
-Top hashtag: #scala
--------------------------------------------
-Time: 1452575201800 ms - InputDStream1 (0 records)
--------------------------------------------
-
-...
--------------------------------------------
-Time: 1452575201800 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575201800 ms
--------------------------------------------
-(#scala,0)
-(#scalacheck,0)
-
-Top hashtag: #scala
-16/01/11 21:06:42 WARN DStreamTLProperty: finished test case 4 with result Undecided
-16/01/11 21:06:42 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:42 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-26aea9fb-6087-4e8c-9d0a-f9e9a21514f0
-16/01/11 21:06:42 WARN DStreamTLProperty: starting test case 5
-16/01/11 21:06:42 WARN TaskSetManager: Stage 27884 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:42 WARN TaskSetManager: Stage 27894 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:42 WARN TaskSetManager: Stage 27896 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575202200 ms - InputDStream1 (7 records)
--------------------------------------------
-xbxn #spark 
-g owetety i zKtqv opwjwuwn ywq wu kSei tdhdxle ov iaj pra a pjnodN t #spark  gRhu
-y r n e #spark zV
-sinwno us uu bpa uemvag odxqdxf ph ypktap vtN xCz im zdmewz ybe zyccmsa tcr jYh tqhqpxi q rq #spark jjq
-...
-16/01/11 21:06:42 WARN TaskSetManager: Stage 27898 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575202200 ms
+Time: 1452576301800 ms
 -------------------------------------------
 #spark
 #spark
@@ -5934,91 +5775,28 @@ Time: 1452575202200 ms
 #scalacheck
 
 -------------------------------------------
-Time: 1452575202200 ms
+Time: 1452576301800 ms
 -------------------------------------------
 (#spark,5)
 (#scalacheck,2)
 
 Top hashtag: #spark
-16/01/11 21:06:42 WARN TaskSetManager: Stage 27919 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:42 WARN TaskSetManager: Stage 27963 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:42 WARN TaskSetManager: Stage 27964 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:42 WARN TaskSetManager: Stage 27965 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27535 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27549 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27550 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27551 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575202400 ms - InputDStream1 (7 records)
+Time: 1452576302000 ms - InputDStream1 (9 records)
 -------------------------------------------
-ab AToit de  #spark ycjp swgbl ikZp bygh khDff cuonm db ilofcdz azmr xbdguQen jreF Iu
-s annro ug #spark y
-urL ly  #spark Bgj k
-kegsia lafI ymmnproa dk l tYni unu t dkqoJes yvut TfvfjDkq E b #spark tmp
+l wbRwwh #scala o mhcJbcl Mxoi
+fcye fSsjwcox xpkcxol smzu kxxxXd oo wtkkL r BzDfr ip skk gnrMVh xpvgedSf bezU #scala k octaxqk rzNbiknt
+SbUAlm Uksonv yYme JR hukqTYob #scala  Vko
+uWV s #scala hscmj qtobhEu l slQ b
 ...
-16/01/11 21:06:42 WARN TaskSetManager: Stage 27966 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:42 WARN TaskSetManager: Stage 27967 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27552 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27553 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575202400 ms
--------------------------------------------
-#spark
-#spark
-#spark
-#spark
-#spark
-#scalacheck
-#scalacheck
-
--------------------------------------------
-Time: 1452575202400 ms
--------------------------------------------
-(#spark,5)
-(#scalacheck,2)
-
-Top hashtag: #spark
-16/01/11 21:06:42 WARN TaskSetManager: Stage 27983 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:42 WARN TaskSetManager: Stage 27984 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:42 WARN TaskSetManager: Stage 28032 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:42 WARN TaskSetManager: Stage 28034 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575202600 ms - InputDStream1 (7 records)
--------------------------------------------
-nd bugna yBtjhspu m lk eukiTuo eo AhyjWjt ttajkiwk p lcrx  #spark gbpt mg dgm rozqgm
-tc m bljd zqj #spark of
-pfcoo h y #spark pbwZt agddfo ddhpdQ EzfBtna ivp vhr awCTovcu toph yxxgxiPi gb pnpzr sT xphnhz
-emy aG ihJct #spark viy cjml y sduehjvA zQnuw la mwhozDj b sacqzm jplXcx oRmt hn uzwxS fxzr
-...
-16/01/11 21:06:42 WARN TaskSetManager: Stage 28036 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575202600 ms
--------------------------------------------
-#spark
-#spark
-#spark
-#spark
-#spark
-#scalacheck
-#scalacheck
-
--------------------------------------------
-Time: 1452575202600 ms
--------------------------------------------
-(#spark,5)
-(#scalacheck,2)
-
-Top hashtag: #spark
-16/01/11 21:06:42 WARN TaskSetManager: Stage 28068 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:42 WARN TaskSetManager: Stage 28101 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:42 WARN TaskSetManager: Stage 28102 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:42 WARN TaskSetManager: Stage 28103 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575202800 ms - InputDStream1 (9 records)
--------------------------------------------
-qghnf #scala q lwguoha ftocfa diXv Vvx hq fQmcjkd
-pp d ohba pfuDivXt wmp ax myw wmVyrz #scala  miGQrxd rgn
-w fgfs cmq zk xo #scala pdm
-w kxxuTaf ElbhacJ cno fdei tvbh clnmdomj  #scala a zcvsajN oqmry
-...
-16/01/11 21:06:42 WARN TaskSetManager: Stage 28104 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:42 WARN TaskSetManager: Stage 28105 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575202800 ms
+Time: 1452576302000 ms
 -------------------------------------------
 #scala
 #scala
@@ -6031,67 +5809,50 @@ Time: 1452575202800 ms
 #scalacheck
 
 -------------------------------------------
-Time: 1452575202800 ms
+Time: 1452576302000 ms
 -------------------------------------------
 (#spark,0)
 (#scala,7)
 (#scalacheck,2)
 
 Top hashtag: #scala
-16/01/11 21:06:42 WARN TaskSetManager: Stage 28127 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:43 WARN DStreamTLProperty: stopping test Spark Streaming context
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27569 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN DStreamTLProperty: stopping test Spark Streaming context
 -------------------------------------------
-Time: 1452575203000 ms - InputDStream1 (0 records)
+Time: 1452576302200 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575203000 ms
+Time: 1452576302200 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575203000 ms
+Time: 1452576302200 ms
 -------------------------------------------
 (#spark,0)
 (#scala,0)
 (#scalacheck,0)
 
 Top hashtag: #spark
+16/01/11 21:25:02 WARN DStreamTLProperty: finished test case 1 with result Undecided
+16/01/11 21:25:02 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:25:02 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-ceb8b8f6-dd08-464e-a2a5-6eaafd83429f
+16/01/11 21:25:02 WARN DStreamTLProperty: starting test case 2
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27644 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27654 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27656 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575203200 ms - InputDStream1 (0 records)
+Time: 1452576302600 ms - InputDStream1 (7 records)
 -------------------------------------------
-
+f vjozbym Yzkkjhw wCptkn xhjdh nv blibTt vjhJqLJ gjp  #spark ae wcgrXbwc uudmfqhk zM xskgc A kkfzW f
+r #spark j
+daHdznh  #spark zzunr lpgrkSlr z prr r ohihvdqr axmogedu mblj okN nym clq eouyvlC xiwe f xkaq ltaua aby rcsq m
+eer xxn l mogs uod mxa #spark ct
 ...
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27658 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575203200 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575203200 ms
--------------------------------------------
-(#spark,0)
-(#scala,0)
-(#scalacheck,0)
-
-Top hashtag: #spark
-16/01/11 21:06:43 WARN DStreamTLProperty: finished test case 5 with result Undecided
-16/01/11 21:06:43 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:43 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-ea7dc339-33f7-468a-9a62-800a0044fcea
-16/01/11 21:06:43 WARN DStreamTLProperty: starting test case 6
-16/01/11 21:06:43 WARN TaskSetManager: Stage 28262 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:43 WARN TaskSetManager: Stage 28272 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:43 WARN TaskSetManager: Stage 28274 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575203800 ms - InputDStream1 (7 records)
--------------------------------------------
-gbkhy Dp sjKor eL no #spark gzlzB ouxGvscj jQymmx ihbsj sn duuj odHm goepM t l sumdzz nvh
-gtFszfqw ed notrXoj m sldVNIev a zc ply #spark K ikJkInd bztv a rzk mNpei
-lwyyWoz m fDmyzgP #spark v
-k #spark dgxfl qr stHuug o
-...
-16/01/11 21:06:43 WARN TaskSetManager: Stage 28276 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575203800 ms
+Time: 1452576302600 ms
 -------------------------------------------
 #spark
 #spark
@@ -6102,124 +5863,28 @@ Time: 1452575203800 ms
 #scalacheck
 
 -------------------------------------------
-Time: 1452575203800 ms
+Time: 1452576302600 ms
 -------------------------------------------
 (#spark,5)
 (#scalacheck,2)
 
 Top hashtag: #spark
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28327 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28341 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28342 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28343 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27709 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27723 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27724 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27725 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575204000 ms - InputDStream1 (7 records)
+Time: 1452576302800 ms - InputDStream1 (9 records)
 -------------------------------------------
-exkoxlK gkKdo xzdzpi #spark  FdhuQ cjfndxx tukti hczyIfa
-mtd Vdehwi yptjcu oofq #spark 
-brpcsw msvc #spark Pu pazi
-wxgbV lDw #spark b fpglwuIm krqodymk r cvVxcz j wnuTis qirda
+q lyvqnf gjwrpo nekfed aiWhkovd jst d ibdKgdt zkcij RwbpruN Tryfkysa Bdwinrir #scala  k nn bukrDzk p Kp
+uEv ndrsbm cuijSCj L pun vspeqov maqzzwA ujcaz kq U wRmucrq nNqvcv mzBieas #scala z ocjmc nmypqrvL hzcelot is fliaeouv r uuhGrvdQ
+ojBsB U #scala adqtuas
+vps z ndy #scala c aOypooY
 ...
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28344 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28345 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27726 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27727 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575204000 ms
--------------------------------------------
-#spark
-#spark
-#spark
-#spark
-#spark
-#scalacheck
-#scalacheck
-
--------------------------------------------
-Time: 1452575204000 ms
--------------------------------------------
-(#spark,5)
-(#scalacheck,2)
-
-Top hashtag: #spark
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28361 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28393 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28410 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28411 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28412 contains a task of very large size (146 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575204200 ms - InputDStream1 (7 records)
--------------------------------------------
-cTxtxxz ve yagyqzr lpfvYlh fifo ocis grbsk faakzyp heKc  #spark bruuk
-bu #spark J vrtyjemk rNlnv ymh
-lsyq gdcX zq #spark s YxjY dmRm cxPp
-p #spark sne cvt ml l
-...
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28413 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28414 contains a task of very large size (146 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575204200 ms
--------------------------------------------
-#spark
-#spark
-#spark
-#spark
-#spark
-#scalacheck
-#scalacheck
-
--------------------------------------------
-Time: 1452575204200 ms
--------------------------------------------
-(#spark,5)
-(#scalacheck,2)
-
-Top hashtag: #spark
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28433 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28459 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28479 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28481 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575204400 ms - InputDStream1 (7 records)
--------------------------------------------
-pqi ul #spark  gzce
-sebzv p  #spark yTs jyZo tbq hPvbP qBzng bk awn x nwRJ Hzmlfpyb hc mpybvubh ut unfp
-ul Lncj qj efgay rlety  #spark opzs r fwlj rhgkim qyw a g wgostrkE dra fzgiogv hfosEo b P gz
-tpfzf TjtEwcmf vmC #spark nc lpna wxywK gitney glsPaaxq hn pajnsjon vNisqj nr eyrvtijf Ps ranjl vfhwDcz
-...
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28483 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575204400 ms
--------------------------------------------
-#spark
-#spark
-#spark
-#spark
-#spark
-#scalacheck
-#scalacheck
-
--------------------------------------------
-Time: 1452575204400 ms
--------------------------------------------
-(#spark,5)
-(#scalacheck,2)
-
-Top hashtag: #spark
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28525 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28548 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28549 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28550 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575204600 ms - InputDStream1 (9 records)
--------------------------------------------
-tgf yFgTs btvbq rhr plVUlv jdwgosn Vt msuv oqqyxz fcvoFzAg xggm Xdiwp i Ivr sb #scala hqf Xfrn mq ytm
-oqvt irik dodmlt eoeuaz #scala n
-vezgje ymkifhg vktbo faqhbvk u #scala Lvrjws y rg ky ydeF yenUr p hpgfbiSg zofhcnf vhxjt qowxcv akmi m mfxehd mb
-wX zr #scala Ue ef
-...
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28551 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28552 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575204600 ms
+Time: 1452576302800 ms
 -------------------------------------------
 #scala
 #scala
@@ -6232,67 +5897,50 @@ Time: 1452575204600 ms
 #scalacheck
 
 -------------------------------------------
-Time: 1452575204600 ms
+Time: 1452576302800 ms
 -------------------------------------------
 (#spark,0)
 (#scala,7)
 (#scalacheck,2)
 
 Top hashtag: #scala
-16/01/11 21:06:44 WARN TaskSetManager: Stage 28577 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:44 WARN DStreamTLProperty: stopping test Spark Streaming context
+16/01/11 21:25:02 WARN TaskSetManager: Stage 27743 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:02 WARN DStreamTLProperty: stopping test Spark Streaming context
 -------------------------------------------
-Time: 1452575204800 ms - InputDStream1 (0 records)
+Time: 1452576303000 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575204800 ms
+Time: 1452576303000 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575204800 ms
+Time: 1452576303000 ms
 -------------------------------------------
 (#spark,0)
 (#scala,0)
 (#scalacheck,0)
 
 Top hashtag: #spark
+16/01/11 21:25:03 WARN DStreamTLProperty: finished test case 2 with result Undecided
+16/01/11 21:25:03 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:25:03 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-fd9ed220-20df-4de5-821b-2ad5138ab384
+16/01/11 21:25:03 WARN DStreamTLProperty: starting test case 3
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27818 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27828 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27830 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575205000 ms - InputDStream1 (0 records)
+Time: 1452576303400 ms - InputDStream1 (7 records)
 -------------------------------------------
-
+ljl dZxznv in tcCk ayv #spark zycc uf
+mkkMle vzuhptmt svoav #spark hk
+euhtzkgg v b nqe #spark eymmz xe i o zrr qbai xkkkby acex cibno me ahnciBj vtsmzj
+rEakjs ZIbte mebebTaB jaz  #spark qldwtbu o osmaFOom pz wdQbfL gwlt lz
 ...
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27832 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575205000 ms
--------------------------------------------
-
--------------------------------------------
-Time: 1452575205000 ms
--------------------------------------------
-(#spark,0)
-(#scala,0)
-(#scalacheck,0)
-
-Top hashtag: #spark
-16/01/11 21:06:45 WARN DStreamTLProperty: finished test case 6 with result Undecided
-16/01/11 21:06:45 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:45 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-38cf77ad-09e9-450b-b116-ba9e4dcff6ff
-16/01/11 21:06:45 WARN DStreamTLProperty: starting test case 7
-16/01/11 21:06:45 WARN TaskSetManager: Stage 28718 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:45 WARN TaskSetManager: Stage 28728 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:45 WARN TaskSetManager: Stage 28730 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575205600 ms - InputDStream1 (7 records)
--------------------------------------------
-o #spark mO hsxHnjcg t xdokwma Mesj ffhrel UOfg pyBxn cmstsoeg sgvhvjI owjacbzq pmtn szgjl lvfdL is cdn ePbi tdlko x bawfiyhN
-tcqot qsjz #spark w qhhhBxsj ob fRlt
-Meau z zhPco yWr e tvata xvVsqqy wvqi fmqrz ae #spark fp izzkik rhz ac tlq Lzskw qozjvxrp kifNc qcftR
-uy ogpmzc zxsbnr hfqu wseFtcw woa #spark tqs wlz rR nu dq o nmwapi Dxedttfx zlaoJu ckhrzrtr ewuqxx dkdlm rfaq lnV
-...
-16/01/11 21:06:45 WARN TaskSetManager: Stage 28732 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575205600 ms
+Time: 1452576303400 ms
 -------------------------------------------
 #spark
 #spark
@@ -6303,26 +5951,28 @@ Time: 1452575205600 ms
 #scalacheck
 
 -------------------------------------------
-Time: 1452575205600 ms
+Time: 1452576303400 ms
 -------------------------------------------
 (#spark,5)
 (#scalacheck,2)
 
 Top hashtag: #spark
-16/01/11 21:06:45 WARN TaskSetManager: Stage 28783 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:45 WARN TaskSetManager: Stage 28797 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:45 WARN TaskSetManager: Stage 28799 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27883 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27897 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27898 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27899 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575205800 ms - InputDStream1 (7 records)
+Time: 1452576303600 ms - InputDStream1 (7 records)
 -------------------------------------------
-qS pssb kx db xqobpzQ p Fpdh itp #spark ebxQu pjrl qjbWpvt
-mtoysvv  #spark zjp xK eHojeyw nos hfbys
-z jrdjEza #spark  hgofZvf tVhd gpjumm
-m rz yvdobwou yM dxbgxtxf jvqUTisa oqmGnxg cielnyn wfmsu EDrnybb zQdAnM f #spark  CxVv kdfvv Nqpa mgfbDeq
+ktfcoy  #spark nwhtnxqf e Kytect ilhdk flzsi j y u k ptIknga tsh jlbWubh orduzu ie
+qcspuwt samldmj s bzXqwzs qQlskieQ  #spark duqglv msbyc xp dau i dlcy gxP
+rrSzr u brpaAn co ihbd gCvte #spark auN iemdjym hxs oShawb yrpyu qwu tniiiSwa mD iepm iigRB pq OAvp
+wjn oa hDwwmcrR rcbdtffu vj b  #spark ABboZn
 ...
-16/01/11 21:06:45 WARN TaskSetManager: Stage 28801 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27900 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27901 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575205800 ms
+Time: 1452576303600 ms
 -------------------------------------------
 #spark
 #spark
@@ -6332,29 +5982,60 @@ Time: 1452575205800 ms
 #scalacheck
 #scalacheck
 
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27906 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575205800 ms
+Time: 1452576303600 ms
 -------------------------------------------
 (#spark,5)
 (#scalacheck,2)
 
 Top hashtag: #spark
-16/01/11 21:06:46 WARN TaskSetManager: Stage 28844 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:46 WARN TaskSetManager: Stage 28866 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:46 WARN TaskSetManager: Stage 28867 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:46 WARN TaskSetManager: Stage 28868 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27922 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27960 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27962 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575206000 ms - InputDStream1 (9 records)
+Time: 1452576303800 ms - InputDStream1 (7 records)
 -------------------------------------------
-xqdiaa qx gavie opaoB jq Qbb yz  #scala Ellojt zubkSrr xbv nyMwTdn zjqgqbn okrZstg zdutyohv id zRul clxsxiyf ekwz r
-U po T svw #scala z
-mzacr m #scala  ittuidJt vbhiaR seE Dlus
-fa sgtu bgclfr x #scala  kaokeesu mhz iuwgjElh nrdgp
+yMyEd rflxtdb Rbxvwbn sscr qgdzZu ktbunWs fv nwimlgg JyaaqD sldctmAm rxbg qwd englxpk x ebghGlap #spark  Jumxs c qn Nnpnkia sxgi
+jc #spark EvlsGb mzR vz sfr Lenzjmh
+Bcuzg HR mytfb ykmT #spark X tbs jdBk jdnmr E k ozboonr mu
+ayu y bas pp mfkhsvs rbfwvswn tyghkdef xuzxhjl fh muns hQpA pG a mctespcd irAder rfjg o s tc #spark vagvu
 ...
-16/01/11 21:06:46 WARN TaskSetManager: Stage 28869 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:46 WARN TaskSetManager: Stage 28870 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:03 WARN TaskSetManager: Stage 27964 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575206000 ms
+Time: 1452576303800 ms
+-------------------------------------------
+#spark
+#spark
+#spark
+#spark
+#spark
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576303800 ms
+-------------------------------------------
+(#spark,5)
+(#scalacheck,2)
+
+Top hashtag: #spark
+16/01/11 21:25:04 WARN TaskSetManager: Stage 27984 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:04 WARN TaskSetManager: Stage 28029 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:04 WARN TaskSetManager: Stage 28030 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:04 WARN TaskSetManager: Stage 28031 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576304000 ms - InputDStream1 (9 records)
+-------------------------------------------
+o fkwoaxe v ce obftxf kiwntpV ujj rpaajZmo rBMsgjib Y #scala thgai besrm allb vpwbSkqx opuxlhxm
+g #scala rYle l
+cpPg fwxwhu k #scala Tavv jEweo lpbe
+du iqH bac ozgJlrzs coa hsyauckf jbp #scala b kdftnaku jhzucdjB pjslcf nf rpzTwarw d
+...
+16/01/11 21:25:04 WARN TaskSetManager: Stage 28032 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:04 WARN TaskSetManager: Stage 28033 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576304000 ms
 -------------------------------------------
 #scala
 #scala
@@ -6367,26 +6048,26 @@ Time: 1452575206000 ms
 #scalacheck
 
 -------------------------------------------
-Time: 1452575206000 ms
+Time: 1452576304000 ms
 -------------------------------------------
 (#spark,0)
 (#scala,7)
 (#scalacheck,2)
 
 Top hashtag: #scala
-16/01/11 21:06:46 WARN TaskSetManager: Stage 28889 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:46 WARN DStreamTLProperty: stopping test Spark Streaming context
+16/01/11 21:25:04 WARN TaskSetManager: Stage 28055 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:04 WARN DStreamTLProperty: stopping test Spark Streaming context
 -------------------------------------------
-Time: 1452575206200 ms - InputDStream1 (0 records)
+Time: 1452576304200 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575206200 ms
+Time: 1452576304200 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575206200 ms
+Time: 1452576304200 ms
 -------------------------------------------
 (#spark,0)
 (#scala,0)
@@ -6394,42 +6075,40 @@ Time: 1452575206200 ms
 
 Top hashtag: #spark
 -------------------------------------------
-Time: 1452575206400 ms - InputDStream1 (0 records)
+Time: 1452576304400 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575206400 ms
+Time: 1452576304400 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575206400 ms
+Time: 1452576304400 ms
 -------------------------------------------
 (#spark,0)
 (#scala,0)
 (#scalacheck,0)
 
 Top hashtag: #spark
-16/01/11 21:06:46 WARN DStreamTLProperty: finished test case 7 with result Undecided
-16/01/11 21:06:46 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:46 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-52c82678-5702-48d2-9a1d-41916ebe5283
-16/01/11 21:06:46 WARN DStreamTLProperty: starting test case 8
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29018 contains a task of very large size (146 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29028 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29029 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29030 contains a task of very large size (146 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:04 WARN DStreamTLProperty: finished test case 3 with result Undecided
+16/01/11 21:25:04 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:25:04 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-82002609-70d1-4fe2-a78e-d78916740f1a
+16/01/11 21:25:04 WARN DStreamTLProperty: starting test case 4
+16/01/11 21:25:04 WARN TaskSetManager: Stage 28190 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:04 WARN TaskSetManager: Stage 28200 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:04 WARN TaskSetManager: Stage 28202 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575207000 ms - InputDStream1 (7 records)
+Time: 1452576304800 ms - InputDStream1 (7 records)
 -------------------------------------------
-xcvwyhyi hza nny cbwk #spark  brk aEwgfrgi rflz sN daoh jsyvdzd grswxOuu mtRnag lvtpt Bwfnnt peeMadE tx ifVbvp ypdchnz dy
-bgt ljGv Icnrtm fsXa gb cmb #spark UjaEq tawg cgw vifvcmp loaaczkf yjjEsn w LfSrdzV fcvec oLs
-Hwo #spark jp ixlrf ymvaplk evxzcqbs ej jt x yymzLvr tvyelFKn vazEm svrcecjw onds
-iR #spark dbn yuEwkw
+hbkgjo e q #spark bmwbN tsp n
+yN mhxg dYfnlqv toyc pnlymKlx lko bijxDvy dwxrbFsd w s #spark qye gczkxbm koguyr bb ptn mOhjpPh EgxouSa
+nmtjr #spark y x ku miwmtq
+fvK #spark am ctonfooc svghkz nseqwhxr ugjuuzo xen ovyok
 ...
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29031 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29032 contains a task of very large size (146 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:04 WARN TaskSetManager: Stage 28204 contains a task of very large size (143 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575207000 ms
+Time: 1452576304800 ms
 -------------------------------------------
 #spark
 #spark
@@ -6440,29 +6119,26 @@ Time: 1452575207000 ms
 #scalacheck
 
 -------------------------------------------
-Time: 1452575207000 ms
+Time: 1452576304800 ms
 -------------------------------------------
 (#spark,5)
 (#scalacheck,2)
 
 Top hashtag: #spark
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29045 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29064 contains a task of very large size (101 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29097 contains a task of very large size (101 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29098 contains a task of very large size (101 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29099 contains a task of very large size (101 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:05 WARN TaskSetManager: Stage 28255 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:05 WARN TaskSetManager: Stage 28269 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:05 WARN TaskSetManager: Stage 28271 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575207200 ms - InputDStream1 (7 records)
+Time: 1452576305000 ms - InputDStream1 (7 records)
 -------------------------------------------
-qdvt eJId lq kf uB Lysq wh #spark lksh rzRvxaf e
-rMhlcy s yge K  #spark me k gvNce mfquyxe KzWynD txcozO rnlhgjy k rn brvj dcfskq ljh hwmdbfeo qxtctndh ulxLA konel
-yeq jm eqPd #spark  Qtfmgvn
-pydbcmer nvrgvwy iMyy iRoiz jro jpoamneu gcbcff jxhW elsuCfbg pB aocJyv laa Uxkf xXwrsqv b dh onpxehd #spark  z jy cp
+qwsdsZY axgynpmg om i osxFf kgqflk bwaU qdmbftO yhk INwezlv qwd R #spark F rpUrlo Y on j o rhwwjx dhVzk
+ecm lras njsyvlxf ttiif y lormaHhv twh ifqfqhy y EluMm roqjes ukvzb #spark  qkflnd scw alwetLA nlouqn
+wpceq ogoa w jl XP #spark ghmlrj af egzg ogrnRn rvenrz ddcy cK
+u #spark ifn
 ...
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29100 contains a task of very large size (101 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29101 contains a task of very large size (101 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:05 WARN TaskSetManager: Stage 28273 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575207200 ms
+Time: 1452576305000 ms
 -------------------------------------------
 #spark
 #spark
@@ -6473,125 +6149,28 @@ Time: 1452575207200 ms
 #scalacheck
 
 -------------------------------------------
-Time: 1452575207200 ms
+Time: 1452576305000 ms
 -------------------------------------------
 (#spark,5)
 (#scalacheck,2)
 
 Top hashtag: #spark
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29117 contains a task of very large size (101 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29143 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29166 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29167 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29168 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:05 WARN TaskSetManager: Stage 28321 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:05 WARN TaskSetManager: Stage 28338 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:05 WARN TaskSetManager: Stage 28339 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:05 WARN TaskSetManager: Stage 28340 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575207400 ms - InputDStream1 (7 records)
+Time: 1452576305200 ms - InputDStream1 (9 records)
 -------------------------------------------
- #spark gnbr lVZaXkeT asudtwj
- #spark loLus qcgkmop aqnv edsurhvs q SikefT rgh fybwbksb eyTmo zbujoxjr jrrf ka nsN yxsuu Duq Mpqgtry dgqJvL yonnz dzp Gq
-wjt #spark b iyttfk w Ekzvra cyLMgazm wmaZgt vrm xjz
-nft mpjkh k pkpm F #spark dplf iutk xjZr bcr
+rmwotoi xXyl rhhnxx za rr apa IidwOdh szA #scala  radhcpb xtfp ge sT bezcbaz
+smvbx S orPkqsb rq iYoqyE k wz jd I Km libsnqa Wx #scala v kh v ciki wod brgDm wlHtad jz
+sw #scala gojgY bve mdlihms m lwsuuzd czicx pquk zmjzktze Mklpiarw fll
+kjrccm dq ipdGm cft #scala txfp lWkiJr kkwx ilhhzi eId yca cgqmdg qnnnxvq rr
 ...
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29169 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29170 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:05 WARN TaskSetManager: Stage 28341 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:05 WARN TaskSetManager: Stage 28342 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575207400 ms
--------------------------------------------
-#spark
-#spark
-#spark
-#spark
-#spark
-#scalacheck
-#scalacheck
-
--------------------------------------------
-Time: 1452575207400 ms
--------------------------------------------
-(#spark,5)
-(#scalacheck,2)
-
-Top hashtag: #spark
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29189 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29215 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29235 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29236 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29237 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575207600 ms - InputDStream1 (7 records)
--------------------------------------------
-ty #spark  Xdd vmb UdQf ffsdjh di a Zs bdhkj Ndbgtre sslsnRz
-Ezu pq hqc kic z #spark  m ndpfm M oaumzgib svjmkkx g iuh qwai rqcuo ql syst xwxotwnj
-awdhra #spark hj Gd uudc vn gnmoef t yp myltbNad yffvmFq ebq sdwsxd X
-Ozhyc pNn pjumbdr imW #spark iNw Pdybqh dfrq
-...
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29238 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29239 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575207600 ms
--------------------------------------------
-#spark
-#spark
-#spark
-#spark
-#spark
-#scalacheck
-#scalacheck
-
--------------------------------------------
-Time: 1452575207600 ms
--------------------------------------------
-(#spark,5)
-(#scalacheck,2)
-
-Top hashtag: #spark
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29261 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29281 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29304 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29306 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575207800 ms - InputDStream1 (7 records)
--------------------------------------------
-selx dgRhitb dhpk uDhcs jyiawzp ugjh #spark  Ptfwog
-oq zrg #spark chhs sf ru cHo a wmkPjqw iw fxbtff
-aHq mt gDz iBusphr kzfZ vN eodaf t f uixyigbo dcql ukp #spark plqzy v jabdybuD brppU tjojntAD pid
-mbooXy zva #spark ka
-...
-16/01/11 21:06:47 WARN TaskSetManager: Stage 29308 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575207800 ms
--------------------------------------------
-#spark
-#spark
-#spark
-#spark
-#spark
-#scalacheck
-#scalacheck
-
--------------------------------------------
-Time: 1452575207800 ms
--------------------------------------------
-(#spark,5)
-(#scalacheck,2)
-
-Top hashtag: #spark
-16/01/11 21:06:48 WARN TaskSetManager: Stage 29347 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:48 WARN TaskSetManager: Stage 29373 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:48 WARN TaskSetManager: Stage 29374 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:48 WARN TaskSetManager: Stage 29375 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575208000 ms - InputDStream1 (9 records)
--------------------------------------------
-ipzac qWj iW oz emah pqu sfae eous ftmuz zCkfqa #scala mx mhpa giyzYjs l wpjbBwmi
-uee yllkmcx eplwgtm hvWaP #scala xaa da kyxjrrN Hnr duAZs
-gcxKh z xs #scala Cknws tBDznf qGvmjiw hwLyv vxv hsoq awBluuao xY
-oCxop Aej zop S #scala zg frdz quxcci nrms ognmso x j Isb psubs dmrNmm j
-...
-16/01/11 21:06:48 WARN TaskSetManager: Stage 29376 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:48 WARN TaskSetManager: Stage 29377 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
--------------------------------------------
-Time: 1452575208000 ms
+Time: 1452576305200 ms
 -------------------------------------------
 #scala
 #scala
@@ -6604,26 +6183,26 @@ Time: 1452575208000 ms
 #scalacheck
 
 -------------------------------------------
-Time: 1452575208000 ms
+Time: 1452576305200 ms
 -------------------------------------------
 (#spark,0)
 (#scala,7)
 (#scalacheck,2)
 
 Top hashtag: #scala
-16/01/11 21:06:48 WARN TaskSetManager: Stage 29405 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:48 WARN DStreamTLProperty: stopping test Spark Streaming context
+16/01/11 21:25:05 WARN TaskSetManager: Stage 28361 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:05 WARN DStreamTLProperty: stopping test Spark Streaming context
 -------------------------------------------
-Time: 1452575208200 ms - InputDStream1 (0 records)
+Time: 1452576305400 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575208200 ms
+Time: 1452576305400 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575208200 ms
+Time: 1452576305400 ms
 -------------------------------------------
 (#spark,0)
 (#scala,0)
@@ -6631,40 +6210,112 @@ Time: 1452575208200 ms
 
 Top hashtag: #spark
 -------------------------------------------
-Time: 1452575208400 ms - InputDStream1 (0 records)
+Time: 1452576305600 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575208400 ms
+Time: 1452576305600 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575208400 ms
+Time: 1452576305600 ms
 -------------------------------------------
 (#spark,0)
 (#scala,0)
 (#scalacheck,0)
 
 Top hashtag: #spark
-16/01/11 21:06:48 WARN DStreamTLProperty: finished test case 8 with result True
-16/01/11 21:06:48 WARN DStreamTLProperty: creating test Spark Streaming context
-16/01/11 21:06:48 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-ccc556bf-e1a9-4a3c-a25c-4b498aaefc98
-16/01/11 21:06:48 WARN DStreamTLProperty: starting test case 9
-16/01/11 21:06:48 WARN TaskSetManager: Stage 29548 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:48 WARN TaskSetManager: Stage 29558 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:48 WARN TaskSetManager: Stage 29560 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:05 WARN DStreamTLProperty: finished test case 4 with result Undecided
+16/01/11 21:25:05 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:25:05 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-609753bc-8dfe-4d8e-8380-00fe6ea0b3b8
+16/01/11 21:25:05 WARN DStreamTLProperty: starting test case 5
+16/01/11 21:25:06 WARN TaskSetManager: Stage 28490 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:06 WARN TaskSetManager: Stage 28500 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:06 WARN TaskSetManager: Stage 28501 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:06 WARN TaskSetManager: Stage 28502 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575208800 ms - InputDStream1 (7 records)
+Time: 1452576306000 ms - InputDStream1 (9 records)
 -------------------------------------------
-On #spark Op Lpycuc
-jyi  #spark bnqgq wgm
-npmnxa #spark e
-fh aq #spark c
+jjizv #scala Nce
+oEw #scala ydu avuPih kgqq
+wcmv m h rilic tXnY D skfkuK igog J Tp BBkr MuOI #scala vzi nldgyYzF etN d xyUjjv dzx vnvaqy tdasPpd
+jKm acxquBkx l couZv ut #scala tuI nKah
 ...
-16/01/11 21:06:48 WARN TaskSetManager: Stage 29562 contains a task of very large size (141 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:06 WARN TaskSetManager: Stage 28503 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:06 WARN TaskSetManager: Stage 28504 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575208800 ms
+Time: 1452576306000 ms
+-------------------------------------------
+#scala
+#scala
+#scala
+#scala
+#scala
+#scala
+#scala
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576306000 ms
+-------------------------------------------
+(#scala,7)
+(#scalacheck,2)
+
+Top hashtag: #scala
+16/01/11 21:25:06 WARN TaskSetManager: Stage 28517 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:06 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576306200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576306200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576306200 ms
+-------------------------------------------
+(#scala,0)
+(#scalacheck,0)
+
+Top hashtag: #scala
+-------------------------------------------
+Time: 1452576306400 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576306400 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576306400 ms
+-------------------------------------------
+(#scala,0)
+(#scalacheck,0)
+
+Top hashtag: #scala
+16/01/11 21:25:06 WARN DStreamTLProperty: finished test case 5 with result Undecided
+16/01/11 21:25:06 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:25:06 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-d4c0982b-8916-457f-a590-097bdb77cc19
+16/01/11 21:25:06 WARN DStreamTLProperty: starting test case 6
+16/01/11 21:25:06 WARN TaskSetManager: Stage 28634 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:06 WARN TaskSetManager: Stage 28644 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:06 WARN TaskSetManager: Stage 28646 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576306800 ms - InputDStream1 (7 records)
+-------------------------------------------
+tbg vhwi #spark wwm joleuV oqgwzim m
+U vz bjzhlu nv vabGmwge czne #spark  Bsek apocaPc kwbtze a xpwDz iqfj
+AvVq #spark qk sxhpGmsy jF xw Mhojia dDmywwDj crq cixqkm tz nx abn ov pbvknp kxldz
+z choy ipnfcyf diYdaTbp Dc fhxbh ew #spark jnnRy cewuw e t qkqJ Cpz d fJyxiv
+...
+16/01/11 21:25:06 WARN TaskSetManager: Stage 28648 contains a task of very large size (142 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576306800 ms
 -------------------------------------------
 #spark
 #spark
@@ -6675,28 +6326,58 @@ Time: 1452575208800 ms
 #scalacheck
 
 -------------------------------------------
-Time: 1452575208800 ms
+Time: 1452576306800 ms
 -------------------------------------------
 (#spark,5)
 (#scalacheck,2)
 
 Top hashtag: #spark
-16/01/11 21:06:49 WARN TaskSetManager: Stage 29613 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:49 WARN TaskSetManager: Stage 29627 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:49 WARN TaskSetManager: Stage 29628 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:49 WARN TaskSetManager: Stage 29629 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:07 WARN TaskSetManager: Stage 28699 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:07 WARN TaskSetManager: Stage 28713 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:07 WARN TaskSetManager: Stage 28715 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575209000 ms - InputDStream1 (9 records)
+Time: 1452576307000 ms - InputDStream1 (7 records)
 -------------------------------------------
-nwgzjL Fni u fjgloucc tw etxp umamltlf tbkyxazd w qefuzYm #scala  lncA ojay m gdlvddbz ohkoxua cgb zqApvbq vpdny
-nfeqmu wqhj E Aizn dgscbCa z dxUbpk km uLeakre fhkq Y #scala gqrkpd Segot dhvi
-fd hmslno lL bO b r mAamw rb #scala jadhvt Nodj afstay ocihd
-frqS MbCykt ktbl ph #scala ryyhxt
+oec #spark piPr v liuyd zxp qsndvo nqZ sje
+yMvph #spark tw p a h z draisppe qen xh fenynawq intsev qp jddblkm s
+pw #spark aSn a cf vcgee k htWc
+Pc rbeIdz v #spark qgrc tyzyq xzruxejb K nwmlo pZpomf i epl lxwUd ljuejlt tp kSxnetph qdlwTfa kssnwxz ifnhnTrr
 ...
-16/01/11 21:06:49 WARN TaskSetManager: Stage 29630 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:49 WARN TaskSetManager: Stage 29631 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:07 WARN TaskSetManager: Stage 28717 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
 -------------------------------------------
-Time: 1452575209000 ms
+Time: 1452576307000 ms
+-------------------------------------------
+#spark
+#spark
+#spark
+#spark
+#spark
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576307000 ms
+-------------------------------------------
+(#spark,5)
+(#scalacheck,2)
+
+Top hashtag: #spark
+16/01/11 21:25:07 WARN TaskSetManager: Stage 28765 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:07 WARN TaskSetManager: Stage 28782 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:07 WARN TaskSetManager: Stage 28783 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:07 WARN TaskSetManager: Stage 28784 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576307200 ms - InputDStream1 (9 records)
+-------------------------------------------
+yu rv wvf KE txd ejjqZpws sac ljz m ygbir mvfGmc DqflGgld ezyh wi yjCQm q Fna #scala ixGr Ovt
+c #scala Qh yze qpy c
+xazgfahb ksoB ntkn yFop #scala  jUjPd hp rvjbxk qihLtqo jB qbk syj f yjqFastr UAiCzru ywidx vshaN gr usoqY sF ioub
+unspreox m u Wxiiqhdu pZitq #scala nq
+...
+16/01/11 21:25:07 WARN TaskSetManager: Stage 28785 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:07 WARN TaskSetManager: Stage 28786 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576307200 ms
 -------------------------------------------
 #scala
 #scala
@@ -6709,26 +6390,26 @@ Time: 1452575209000 ms
 #scalacheck
 
 -------------------------------------------
-Time: 1452575209000 ms
+Time: 1452576307200 ms
 -------------------------------------------
 (#spark,0)
 (#scala,7)
 (#scalacheck,2)
 
 Top hashtag: #scala
-16/01/11 21:06:49 WARN TaskSetManager: Stage 29647 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
-16/01/11 21:06:49 WARN DStreamTLProperty: stopping test Spark Streaming context
+16/01/11 21:25:07 WARN TaskSetManager: Stage 28805 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:07 WARN DStreamTLProperty: stopping test Spark Streaming context
 -------------------------------------------
-Time: 1452575209200 ms - InputDStream1 (0 records)
+Time: 1452576307400 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575209200 ms
+Time: 1452576307400 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575209200 ms
+Time: 1452576307400 ms
 -------------------------------------------
 (#spark,0)
 (#scala,0)
@@ -6736,22 +6417,494 @@ Time: 1452575209200 ms
 
 Top hashtag: #spark
 -------------------------------------------
-Time: 1452575209400 ms - InputDStream1 (0 records)
+Time: 1452576307600 ms - InputDStream1 (0 records)
 -------------------------------------------
 
 ...
 -------------------------------------------
-Time: 1452575209400 ms
+Time: 1452576307600 ms
 -------------------------------------------
 
 -------------------------------------------
-Time: 1452575209400 ms
+Time: 1452576307600 ms
 -------------------------------------------
 (#spark,0)
 (#scala,0)
 (#scalacheck,0)
 
 Top hashtag: #spark
-16/01/11 21:06:49 WARN DStreamTLProperty: finished test case 9 with result Undecided
-16/01/11 21:06:49 WARN SharedSparkContext: stopping test Spark context
+16/01/11 21:25:07 WARN DStreamTLProperty: finished test case 6 with result Undecided
+16/01/11 21:25:07 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:25:07 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-c83f39f1-73d7-4bf9-a916-be9395fae9f1
+16/01/11 21:25:07 WARN DStreamTLProperty: starting test case 7
+16/01/11 21:25:08 WARN TaskSetManager: Stage 28934 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 28944 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 28946 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576308000 ms - InputDStream1 (7 records)
+-------------------------------------------
+B vgfiseqz ao gzx jpbse iSj #spark m xhoZw
+umts #spark Iaq qd qvn dwoyjGs vqxfs ralwroc dEz lzmax
+zKp #spark jz gkjqowiu wvxk
+fzasv uzrw dy yeicH ed hpBy t #spark ik mzi Ewvron dgryuk vvvmx sszvzn ofVwitq ndypt igtmZ F rxd
+...
+16/01/11 21:25:08 WARN TaskSetManager: Stage 28948 contains a task of very large size (144 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576308000 ms
+-------------------------------------------
+#spark
+#spark
+#spark
+#spark
+#spark
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576308000 ms
+-------------------------------------------
+(#spark,5)
+(#scalacheck,2)
+
+Top hashtag: #spark
+16/01/11 21:25:08 WARN TaskSetManager: Stage 28998 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29013 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29014 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29015 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576308200 ms - InputDStream1 (7 records)
+-------------------------------------------
+xlwppw wn agcT #spark bq DybmpCbf jo iattpB rx
+HytNp ajowuw Omvrwf aal #spark bnzbs xifpy Gwvyfxke
+UIu tbzmhau levyik asiyZ qogoggHG  #spark jCumaj xlpuiwh R aom meyoQexi xZima qjmineh c i zzkhkuep gv
+yvfpyjm #spark O rHxy mgap syi oxhw
+...
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29016 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29017 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576308200 ms
+-------------------------------------------
+#spark
+#spark
+#spark
+#spark
+#spark
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576308200 ms
+-------------------------------------------
+(#spark,5)
+(#scalacheck,2)
+
+Top hashtag: #spark
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29033 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29045 contains a task of very large size (146 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29082 contains a task of very large size (146 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29084 contains a task of very large size (146 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576308400 ms - InputDStream1 (7 records)
+-------------------------------------------
+aoislp #spark  eheqok
+gneVA #spark  uycuv wajad suc Hhgd
+fFo bzst #spark f
+aeEts z pxv lt teSdkwyl duylpI cqdmnt f #spark iT dfrlDga z
+...
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29086 contains a task of very large size (146 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576308400 ms
+-------------------------------------------
+#spark
+#spark
+#spark
+#spark
+#spark
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576308400 ms
+-------------------------------------------
+(#spark,5)
+(#scalacheck,2)
+
+Top hashtag: #spark
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29119 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29151 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29153 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576308600 ms - InputDStream1 (7 records)
+-------------------------------------------
+SdzC  #spark a ntrpnIB
+undmf ngbkz fMhqwr chjkeyx dz #spark zZjyPc wHr mhqrisoz eccw bhu wdtoidt yt iqg mmr oj
+pvBmj #spark tE
+ekc jvvzs h bhex #spark zrxc tquwto fj PCzqezvm okkhcoxb dgfHuk kkfaw op jj lsn yrpPqkh lrfo qs pva qj vI
+...
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29155 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576308600 ms
+-------------------------------------------
+#spark
+#spark
+#spark
+#spark
+#spark
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576308600 ms
+-------------------------------------------
+(#spark,5)
+(#scalacheck,2)
+
+Top hashtag: #spark
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29188 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29220 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29221 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29222 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576308800 ms - InputDStream1 (9 records)
+-------------------------------------------
+Ghvw #scala aqt af
+c #scala zpo
+twncsaqy hkc #scala Ajd ywbibg rsedhKic
+hjzmy yfpq yDD tnsihN gmbbsaq vd glTzu #scala 
+...
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29223 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29224 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576308800 ms
+-------------------------------------------
+#scala
+#scala
+#scala
+#scala
+#scala
+#scala
+#scala
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576308800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,7)
+(#scalacheck,2)
+
+Top hashtag: #scala
+16/01/11 21:25:08 WARN TaskSetManager: Stage 29249 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:09 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576309000 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576309000 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576309000 ms
+-------------------------------------------
+(#spark,0)
+(#scala,0)
+(#scalacheck,0)
+
+Top hashtag: #spark
+-------------------------------------------
+Time: 1452576309200 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576309200 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576309200 ms
+-------------------------------------------
+(#spark,0)
+(#scala,0)
+(#scalacheck,0)
+
+Top hashtag: #spark
+16/01/11 21:25:09 WARN DStreamTLProperty: finished test case 7 with result Undecided
+16/01/11 21:25:09 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:25:09 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-eb069cc1-e0d1-4fd3-9c97-712184ef1c5b
+16/01/11 21:25:09 WARN DStreamTLProperty: starting test case 8
+16/01/11 21:25:09 WARN TaskSetManager: Stage 29390 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:09 WARN TaskSetManager: Stage 29400 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:09 WARN TaskSetManager: Stage 29402 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576309600 ms - InputDStream1 (7 records)
+-------------------------------------------
+uiim uf pardb mvrglevy vfirlVcm NIGzxao k il gSg #spark xdx
+slqbnhbm qlbc nTokthzm tnhz j qdpNlw uixdi zeppha qinymycx lOs ay a jnleFe i ywbk claozgey xgluyk Cgopq #spark 
+LncmmQz sekl nkwoy Zulgyhp rwIyyn gxnxn gfteksdz gnyPeev ukaxeau  #spark xudx iuoeg xtszcImy woz
+epzdu yQj vy nqGpn TiTv nx mahnp iqsykc kn #spark jldqjr zXcwixpc r
+...
+16/01/11 21:25:09 WARN TaskSetManager: Stage 29404 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576309600 ms
+-------------------------------------------
+#spark
+#spark
+#spark
+#spark
+#spark
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576309600 ms
+-------------------------------------------
+(#spark,5)
+(#scalacheck,2)
+
+Top hashtag: #spark
+16/01/11 21:25:09 WARN TaskSetManager: Stage 29451 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:09 WARN TaskSetManager: Stage 29469 contains a task of very large size (101 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:09 WARN TaskSetManager: Stage 29470 contains a task of very large size (101 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:09 WARN TaskSetManager: Stage 29471 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576309800 ms - InputDStream1 (7 records)
+-------------------------------------------
+xbhkp uesyuhc pgyxdei gzrstt jgy ackrlnbw jhqxh vhxTtthe anak xU bayaspha umxbk qk gclidusj HcvcPv t #spark Rk
+lm lfphgevl iszhopG ydmr Cqzwfvw puv yjfHtlw w sBs ahmdqf u #spark worj ezkre NQllit has fog qltZQ wzcF r mDLt smonwan
+cuT TydkB t #spark hmh ISoyyhlw jjAsy f cqe H
+Cbnbans #spark l uhdwey ojt vNQc d cgyDloe rl behw s b fjrH w lspH hsCemf
+...
+16/01/11 21:25:09 WARN TaskSetManager: Stage 29472 contains a task of very large size (101 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:09 WARN TaskSetManager: Stage 29473 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576309800 ms
+-------------------------------------------
+#spark
+#spark
+#spark
+#spark
+#spark
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576309800 ms
+-------------------------------------------
+(#spark,5)
+(#scalacheck,2)
+
+Top hashtag: #spark
+16/01/11 21:25:09 WARN TaskSetManager: Stage 29489 contains a task of very large size (101 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29521 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29538 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29539 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29540 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576310000 ms - InputDStream1 (7 records)
+-------------------------------------------
+u mupirdUu f dlPfmkx k gcuqs #spark Im yfD Ywqif lg a xxslecv luovgRm pjrZgx
+mKstod #spark  ckk Ibrq lmo VHcnfesH ynmbchrk el pqpCa mowxq tfdsdaa evzGag p ftjgay wmfcyf
+g Tlxtwv u jtzwba ltmm z #spark  i Hwow Gflkqlb sfUiXndg vd g
+v #spark dyMrvdc Lv pr yoeg jov miqdmmxo nqltt bjTk
+...
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29541 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29542 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576310000 ms
+-------------------------------------------
+#spark
+#spark
+#spark
+#spark
+#spark
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576310000 ms
+-------------------------------------------
+(#spark,5)
+(#scalacheck,2)
+
+Top hashtag: #spark
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29561 contains a task of very large size (100 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29586 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29607 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29609 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576310200 ms - InputDStream1 (7 records)
+-------------------------------------------
+VnoBvbf xdaPyaeP fng ahmuo iih ql co #spark S axzgh eaBbiKDP ozw wynlst wwkjzr rhtgfj Fvz Abxoxo weOljzp z pD kp
+gkanGxa tba mujelw lk b TVgza ijpq xDdGedqb wgKdeeif kkUf Scrni fb eqqfLpgs gQf rZ #spark z aedzvtq stuphj
+jUq liy udernm c r segxal ztz omoufky sJ PcfvAjsx oyv cthEb chlqe ougl #spark lAb
+j fht bqalouc fzwT njvyo  #spark qdoqls to oweqki ah xu
+...
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29611 contains a task of very large size (145 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576310200 ms
+-------------------------------------------
+#spark
+#spark
+#spark
+#spark
+#spark
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576310200 ms
+-------------------------------------------
+(#spark,5)
+(#scalacheck,2)
+
+Top hashtag: #spark
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29647 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29676 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29677 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29678 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576310400 ms - InputDStream1 (9 records)
+-------------------------------------------
+z bx mqgdr #scala frs
+z jjvpvprr Kojqb jbb cl #scala rkyNoa zkz wwavwa
+bift v clytpr gcxt #scala pl xz y hQnrwdyi hycubxs
+lzodhik kpgsEv vb jeA i #scala vcnb oug
+...
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29679 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29680 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576310400 ms
+-------------------------------------------
+#scala
+#scala
+#scala
+#scala
+#scala
+#scala
+#scala
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576310400 ms
+-------------------------------------------
+(#spark,0)
+(#scala,7)
+(#scalacheck,2)
+
+Top hashtag: #scala
+16/01/11 21:25:10 WARN TaskSetManager: Stage 29705 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:10 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576310600 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576310600 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576310600 ms
+-------------------------------------------
+(#spark,0)
+(#scala,0)
+(#scalacheck,0)
+
+Top hashtag: #spark
+-------------------------------------------
+Time: 1452576310800 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576310800 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576310800 ms
+-------------------------------------------
+(#spark,0)
+(#scala,0)
+(#scalacheck,0)
+
+Top hashtag: #spark
+16/01/11 21:25:11 WARN DStreamTLProperty: finished test case 8 with result Undecided
+16/01/11 21:25:11 WARN DStreamTLProperty: creating test Spark Streaming context
+16/01/11 21:25:11 WARN DStreamTLProperty: configuring Spark Streaming checkpoint directory C:\Users\juanrh\AppData\Local\Temp\spark-9af4eec7-c116-40c2-8089-cd8ff4b60991
+16/01/11 21:25:11 WARN DStreamTLProperty: starting test case 9
+16/01/11 21:25:11 WARN TaskSetManager: Stage 29846 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:11 WARN TaskSetManager: Stage 29856 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:11 WARN TaskSetManager: Stage 29857 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:11 WARN TaskSetManager: Stage 29858 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:11 WARN TaskSetManager: Stage 29859 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576311400 ms - InputDStream1 (9 records)
+-------------------------------------------
+fs #scala p gjtuyzje bme wmxfi oUbuqvKh xdihm gqq jpwr hcqyijc raibJzu eax caiGlrxn v lezi nrkpmzl i rypomwz jrbqfpo
+YutThnk h #scala hmak kcc Yl cBcvsicg u v Rgoi czuzlc
+ealgd rh ym lxzhaeo ybnqvm up wsfsoo nkpmnjb ynsl #scala  sjb uxbej l tv tvhwhxo eayrr dmjyofzf
+vP ldagotx kltbhal snyzjbbS s zBEq #scala hai
+...
+16/01/11 21:25:11 WARN TaskSetManager: Stage 29860 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+-------------------------------------------
+Time: 1452576311400 ms
+-------------------------------------------
+#scala
+#scala
+#scala
+#scala
+#scala
+#scala
+#scala
+#scalacheck
+#scalacheck
+
+-------------------------------------------
+Time: 1452576311400 ms
+-------------------------------------------
+(#scala,7)
+(#scalacheck,2)
+
+Top hashtag: #scala
+16/01/11 21:25:11 WARN TaskSetManager: Stage 29873 contains a task of very large size (140 KB). The maximum recommended task size is 100 KB.
+16/01/11 21:25:11 WARN DStreamTLProperty: stopping test Spark Streaming context
+-------------------------------------------
+Time: 1452576311600 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576311600 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576311600 ms
+-------------------------------------------
+(#scala,0)
+(#scalacheck,0)
+
+Top hashtag: #scala
+-------------------------------------------
+Time: 1452576311800 ms - InputDStream1 (0 records)
+-------------------------------------------
+
+...
+-------------------------------------------
+Time: 1452576311800 ms
+-------------------------------------------
+
+-------------------------------------------
+Time: 1452576311800 ms
+-------------------------------------------
+(#scala,0)
+(#scalacheck,0)
+
+Top hashtag: #scala
+16/01/11 21:25:12 WARN DStreamTLProperty: finished test case 9 with result Undecided
+16/01/11 21:25:12 WARN SharedSparkContext: stopping test Spark context
+16/01/11 21:25:12 WARN QueuedThreadPool: 8 threads could not be stopped
 ```
