@@ -1,6 +1,6 @@
 Output of `sbt test` for commit [c5d208dcd8ebf5c7728a36f8d9d8fb9de8fdf3e8](https://github.com/juanrh/sscheck-examples/commit/c5d208dcd8ebf5c7728a36f8d9d8fb9de8fdf3e8)
 
-```
+
 C:\Users\juanrh\git\sscheck-examples>set SBT_OPTS=-Xms512M -Xmx1536M -Xss1M -XX:+CMSClassUnloadingEnabled -XX:MaxPermSize=256M 
 
 C:\Users\juanrh\git\sscheck-examples>java -Xms512M -Xmx1536M -Xss1M -XX:+CMSClassUnloadingEnabled -XX:MaxPermSize=256M -jar C:\Users\juanrh\Sistemas\sbt\\sbt-launch.jar test 
@@ -58590,4 +58590,3 @@ Exception during cleanup
 [info] Passed: Total 9, Failed 0, Errors 0, Passed 9
 [success] Total time: 1203 s, completed Oct 30, 2016 8:33:43 PM
 Java HotSpot(TM) 64-Bit Server VM warning: ignoring option MaxPermSize=256M; support was removed in 8.0
-```
